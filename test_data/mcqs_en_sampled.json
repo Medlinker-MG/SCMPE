@@ -1,0 +1,1973 @@
+[
+  {
+    "question": "Which of the following is not an example of unilateral fixed space maintainer",
+    "exp": "Nance arch is a bilateral fixed space maintainer indicated when there is bilateral tooth loss in the maxilla.",
+    "correct_answer": "c",
+    "a": "Distal Shoe",
+    "b": "Band and loop",
+    "c": "Nance arch",
+    "d": "Crown and loop"
+  },
+  {
+    "question": "Oral screen:",
+    "exp": "The oral screen like structure enveloping the teeth buccally/ labially help in treating the mouth breathing or thumb sucking habits. This allows for the child to shift from oral to nasal breathing, which in turn allows the nasal passages to develop and the palate to descend.\nReference: Textbook of orthodontics, 2nd ed Gurkeerat Singh page no 574",
+    "correct_answer": "a",
+    "a": "Causes the child to breathe through the nose",
+    "b": "Allows for the passage of air through mouth",
+    "c": "Prevents passage of air through nares",
+    "d": "Allows the passage of air through mouth and nose"
+  },
+  {
+    "question": "Overall optimum degree of taper of tooth preparation for maxillary anterior tooth is:",
+    "exp": "For anterior preparations, 10 degree taper is recommended.\nFor cast preparations, 6 degree taper is optimum.\n\nRef: Stephen Rosenstiel, Martin Land, and Junhei Fujimoto, Contemporary Fixed Prosthodontics 5th Edition",
+    "correct_answer": "b",
+    "a": "6 degrees",
+    "b": "10 degrees",
+    "c": "14 degrees",
+    "d": "19 degrees"
+  },
+  {
+    "question": "Dummer's classification is associated with",
+    "exp": "Dummer’s classification of topography of apical constriction",
+    "correct_answer": "a",
+    "a": "Apical constriction",
+    "b": "Apical foramen",
+    "c": "Root canal Isthmus",
+    "d": "No of canals"
+  },
+  {
+    "question": "A 45 year old male patient complains of food lodgment and pain in lower right back teeth region. RCT was done with 46. Cast metal restoration was planned for 46. Defective carbon inclusions were seen on the casting. All of the following factors are responsible for this defect except:",
+    "exp": "CARBON INCLUSIONS\nCarbon from a crucible, an improperly adjusted torch, or a carbon-containing investment, can be absorbed by the alloy during casting. These particles may lead to the formation of carbides or even create visible carbon inclusions.\nPhillips’ Dental Material, pg- 225",
+    "correct_answer": "a",
+    "a": "Carbon-containing wax",
+    "b": "Carbon from crucible",
+    "c": "An improperly adjusted torch",
+    "d": "Carbon-containing investment"
+  },
+  {
+    "question": "The Y shaped central developmental groove is most likely found on which of the following premolars?",
+    "exp": "Y shaped central developmental groove is found on the mandibular second premolar.",
+    "correct_answer": "d",
+    "a": "Maxillary first.",
+    "b": "Mandibular first.",
+    "c": "Maxillary second.",
+    "d": "Mandibular second."
+  },
+  {
+    "question": "A 13 year old male patient complains about the discoloration of his teeth. His mother shows a similar discoloration of her teeth. Clinical findings reveal teeth with mottled, opaque white brown yellowish discoloration. Snowcapped appearance of teeth is appreciable. OPG reveals a thin layer of enamel over the cusp tips and interproximal surfaces. Probe test is positive. Based on the findings, the defective gene is:",
+    "exp": "A complex inheritance pattern gives rise to amelogenesis imperfecta (AI), a structural defect of the tooth enamel. It may be differentiated into three main groups: hypoplastic (HP), hypocalcified (HC), and hypomature (HM), depending on the clinical presentation of the defects and the likely stage of enamel formation that is primarily affected. Each main clinical group of AI may be further divided into several subgroups depending on the mode of inheritance, as well as the clinical appearance of the defective enamel, although in some cases, overlapping clinical features may make distinction difficult.",
+    "correct_answer": "a",
+    "a": "AMELX",
+    "b": "DSPP",
+    "c": "DMP-1",
+    "d": "RUNX-2"
+  },
+  {
+    "question": "Erythematous plaque with central scarring seen with?",
+    "exp": "Lupus Vulgaris (Most common type) - Erythemous/violaceous plaque with central scarring - On diascopy - Apple jelly nodules are seen at the periphery of lesionQ -Central clearing seen in : TineaQ -Central crusting seen in: LeishmaniasisQ -Central scarring seen in: Lupus vulgarisQ",
+    "correct_answer": "c",
+    "a": "Leishmaniasis",
+    "b": "Tinea corporis",
+    "c": "Lupus vulgaris",
+    "d": "Molluscum contagiosum"
+  },
+  {
+    "question": "Endodontic therapy is contraindicated for a single-rooted tooth that has:",
+    "exp": "The vertical fracture of teeth has poorer prognosis, in addition to this presence of periodontal problem contraindicates root canal therapy.",
+    "correct_answer": "c",
+    "a": "Discoloration",
+    "b": "An acute apical abscess",
+    "c": "A vertical fracture of the root and an associated deep periodontal defect",
+    "d": "A horizontal fracture of the root and an associated deep periodontal defect"
+  },
+  {
+    "question": "Which of the following statements is FALSE for Plaque Index?",
+    "exp": "PLAQUE INDEX (PlI):\nThe Plaque Index was described by Silness P and Loe H. in 1964 and more fully described by Loe H. in 1967. \nThe Plaque Index is unique among the indices used for assessment of plaque because it ignores the coronal extent of plaque on the tooth surface area and assesses only the thickness of plaque at the gingival area of the tooth. This index is one of the most widely used and has demonstrated good validity and reliability. It can be used as a full mouth index or as a simplified index.",
+    "correct_answer": "d",
+    "a": "It ignores the coronal extent of plaque on the tooth surface.",
+    "b": "Most widely used with good validity and reliability.",
+    "c": "It can be used as a full mouth index or as a simplified index.",
+    "d": "Was fully described by Loe H. in 1964"
+  },
+  {
+    "question": "Severe marginal breakdown is seen with a tooth restored with low copper amalgam filling. Which of the following could be responsible for this?",
+    "exp": "Creep is defined as the time dependent plastic strain of a material under a static load or constant stress. \nFor a given load at a given time, the low-copper amalgam has a greater strain. The implications and clinical importance of this are that the greater creep in the low-copper amalgam makes it more susceptible to strain accumulation and fracture, and also marginal breakdown, which can lead to secondary decay. The high creep behavior of low-copper amalgam contributed to its decline in popularity.\nStress relaxation is the reduction in stress in a material subjected to constant strain, whereas creep is the increase in strain in a material under constant stress.\n\nCraig’s Restorative dental materials. 14th edition page Pg-41",
+    "correct_answer": "a",
+    "a": "High creep",
+    "b": "Stress relaxation",
+    "c": "High tensile strength",
+    "d": "Low fracture toughness"
+  },
+  {
+    "question": "Type of external root resorption that occurs in concussion and subluxation:",
+    "exp": "Surface resorption: \n\nIt is non invasive process which occurs after luxation injury. \nSmall superficial resorption cavities occur within cementum and the outer dentin.\nIt is repair process of physical damage to calcified tissue by recruitment of  cells following removal of damaged tissues by macrophages.\n\nInflammatory resorption: \n\nThis resorption occurs as a result of the necrotic pulp becoming infected in the presence of severely damaged cementum. \nThis infected pulp allows bacterial toxins to migrate out through the dentinal tubules into the periodontal ligament causing resorption of both root and adjacent bone.\n\nReplacement resorption: \n\nReplacement resorption occurs when there is extensive damage to periodontal ligament and cementum. \nHealing occurs from the alveolar side creating a union between tooth and bone.\n\nTextbook of Endodontics Nisha Garg 3rd Ed P:",
+    "correct_answer": "a",
+    "a": "Surface resorption",
+    "b": "Replacement resorption",
+    "c": "Ankylosis resorption",
+    "d": "Inflammatory root resorption"
+  },
+  {
+    "question": "Which of the following is an occupational disease of dentist?",
+    "exp": "These include exposure to infections (including human immunodeficiency virus and viral hepatitis); percutaneous exposure incidents, dental materials, radiation, and noise; musculoskeletal disorders; psychological problems and dermatitis; respiratory disorders; and eye insults.",
+    "correct_answer": "d",
+    "a": "Syphilis",
+    "b": "HIV",
+    "c": "HBV",
+    "d": "All the above"
+  },
+  {
+    "question": "According to resistance apex locators, the resistance offered by periodontal ligament and oral mucous membrane is:",
+    "exp": "FIRST-GENERATION APEX LOCATORS (RESISTANCE APEX LOCATORS)\nThey are also known as resistance apex locators that measure opposition to the flow of direct current, that is, resistance. It is based on the principle that resistance offered by periodontal ligament and oral mucous membrane is the same, that is, 6.5 K ohms. Initially, Sono-Explorer was imported from Japan by Amadent, (Port Jefferson, New York) but nowadays, first-generation apex locators are off the practice. Blood, pus, chelating agents, irrigants, and other materials used within the canal can give false readings.",
+    "correct_answer": "a",
+    "a": "6.5 K ohms",
+    "b": "5.5 K ohms",
+    "c": "4.4 K ohms",
+    "d": "3.5 K ohms"
+  },
+  {
+    "question": "Base paste of polysulfide contains the following ﬁllers:",
+    "exp": "The base paste, is a polysulfide polymer that contains a multi-functional mercaptan (-SH) called a polysulfide polymer, a suitable filler (such as lithopone or titanium dioxide) to provide the required strength, a plasticizer (such as dibutyl phthalate) to confer the appropriate viscosity to the paste, and a small quantity of sulfur, approximately 0.5%, as an accelera-tor. The catalyst (or accelerator) paste contains lead dioxide, filler, and plasticizer as in the base paste, and oleic or stearic acid as a retarder to control the rate of the setting reaction. \nLead dioxide is the component that gives polysulfide impression material its characteristic brown color. The terms catalyst and accelerator used here and with other impression materials are actually misnomers. Reactor is a more appropriate term for the reactions associated with polysulfide and other types of impression materials.\nKey Concept:\n\nRef: Phillips Science of Dental Materials Ed 12 Pg 153",
+    "correct_answer": "c",
+    "a": "Silicon dioxide",
+    "b": "Ferric chloride",
+    "c": "Titanium dioxide",
+    "d": "Barium sulfate"
+  },
+  {
+    "question": "3rd generation of amalgam contains:",
+    "exp": "Generations of Amalgams",
+    "correct_answer": "c",
+    "a": "Ag+Sn",
+    "b": "Ag+Sn+Zn+Cu",
+    "c": "Ag-Sn+Ag-Cu",
+    "d": "Alloy+Indium"
+  },
+  {
+    "question": "Which factor among the following may play role in the bad odor from mouth,When the mucosal surface dry out.",
+    "exp": "For oral malodor, the unpleasant smell of the breath mainly originates from VSCs, especially hydrogen sulfide (H S), methylmercaptan (CH SH), and less important dimethyl sulfide , as first discovered by Tonzetich. However, in certain conditions (e.g., when the saliva dries out on the mucosal surfaces), other compounds in mouth air may also play a role such as diamines (e.g., putrescine, cadaverine), indole, skatole, and volatile organic acids like butyric or propionic acid. Most of these compounds result from the proteolytic degradation by oral microorganisms of peptides present in saliva (sulfur-containing or non–sulfurcontaining amino acids, shed epithelium, food debris, gingival crevicular fluid (GCF), interdental plaque, postnasal drip, and blood. In particular, gram-negative, anaerobic bacteria possess such proteolytic activity.",
+    "correct_answer": "b",
+    "a": "Methyl mercaptan",
+    "b": "Diamenes (Cadaverins)",
+    "c": "Dimethyl sulfide",
+    "d": "Hydrogen sulphide"
+  },
+  {
+    "question": "Which of the following is/are indication of full mouth rehabilitation",
+    "exp": "All the 3 are indications of full mouth rehabilitation.",
+    "correct_answer": "d",
+    "a": "Multiple missing, wornout, broken down or decayed teeth",
+    "b": "Replace improperly designed and executed crown and bridge framework",
+    "c": "Cautious Treatment of TMJ",
+    "d": "All of the above"
+  },
+  {
+    "question": "Immediately after eating, a man develops swelling of face and lips, respiratory distress, intense pruiritis, hypotension and feeling of impending doom. The most likely diagnosis is –",
+    "exp": "This patient has :-\n\n\nSwelling of face & lip    → can occur in both anaphylaxis or locally as angioneurotic edema.\nRespiratory distress → can occur in both anaphylaxis or angioneurotic edema.\nIntense pruritis    → Occurs in anaphylaxis but not in angioneurotic edema.\nHypotension  → Occurs in anaphylaxis but not in angioneurotic edema.\n\n\nSo, the diagnosis is anaphylaxis.",
+    "correct_answer": "b",
+    "a": "Angioneurotic edema",
+    "b": "Anaphylaxis",
+    "c": "Myocardial infarction",
+    "d": "Food stuck in throat"
+  },
+  {
+    "question": "The design of choice for endodontic microsurgery is the:",
+    "exp": "The design of choice for endodontic microsurgery is the sulcular full-thickness flap\nThe mucogingival flap or Luebke-Ochsenbein flap is preffered for crowned anterior teeth for esthetic reasons. This flap which includes scalloped horizontal incision provides a guide for meticulous repositioning of the flap.\nThe first known record for endodontic flaps was by Partsch. He is credited with the Partsch incision or semilunar incision. It is a submarginal curved flap. There is limited surgical access, proor wound healing, and laximum disruption of the blood supply to the adjacent tissues.",
+    "correct_answer": "c",
+    "a": "Sulcular flap.",
+    "b": "Sulcular partial-thickness flap.",
+    "c": "Sulcular full-thickness flap.",
+    "d": "Envelope flap."
+  },
+  {
+    "question": "True about certain lethal dose (CLD):",
+    "exp": "Fluoride toxicity:\n\nSafety recommended dose — Above 3 yrs old child is 1mg/day and adult 1.7 - 3.3 = 2.2 approx.\nSTD (safety tolerated dose) — 8 to 16 mgF/kg wt.\nCLD (certain lethal dose) — 32 to 64 mgF/kg wt (4 times of STD) = 56 g.\nProbable lethal dose = 5 mg/kg wt.\n\nEssentials of preventive and community dentistry \nSoben Peter \n5th edition",
+    "correct_answer": "b",
+    "a": "2 times of safely tolerated dose",
+    "b": "4 times of safely tolerated dose",
+    "c": "5 times of safely tolerated dose",
+    "d": "6 times of safely tolerated dose"
+  },
+  {
+    "question": "The most common concept of hard and soft substance is",
+    "exp": "The most common concept of hard and soft substances is their relative resistance to indentation. Hardness is therefore a measure of the resistance to plastic deformation and is measured as a force per unit area of indentation. Hardness may be broadly defined as the resistance to permanent surface indentation or penetration.",
+    "correct_answer": "a",
+    "a": "Relative resistance to indentation",
+    "b": "Relative resistance to abrasion",
+    "c": "Relative resistance to fracture",
+    "d": "All of the above"
+  },
+  {
+    "question": "All of the following are psychological approach of the behaviour management, except:",
+    "exp": "Non-pharmacological methods of behaviour management\n1. Communication \n2. Behaviour shaping (modification)\na) Desensitization\nb) Modeling\nc) Contingency management\n3. Behaviour management\na) Audio analgesia \nb) Biofeedback\nc) Voice control\nd) Hypnosis\ne) Humor\nf) Coping\ng) Relaxation\nh) Implosion therapy\ni) Aversive conditioning\nPharmacological method of behaviour management\n1 Pre-medication\na) Sedatives and hypnotics\nb) Anti-anxiety drugs\nc) Antihistamines\n2. Conscious sedation\n3. General anesthesia\nShobha Tandon 2nd Ed p:146",
+    "correct_answer": "d",
+    "a": "Desensitization",
+    "b": "Hypnosis",
+    "c": "Modeling",
+    "d": "Conscious sedation"
+  },
+  {
+    "question": "Wiggly appearance of the master cone in the root canal suggests:",
+    "exp": "If the cone goes to length and radiographically exhibits a wiggly or S-shaped appearance, the cone is too small for the canal and a larger cone must be selected.",
+    "correct_answer": "b",
+    "a": "Long cone in the canal",
+    "b": "Short cone in the canal",
+    "c": "Thick cone in the canal",
+    "d": "Thin cone in the canal"
+  },
+  {
+    "question": "All of the following histopathological changes are seen in psoriasis except?",
+    "exp": "Dyskeratosis is premature &abnormal keratinization below the level of stratum corneum,seen in Bowen's disease,SCC,Dyskeratosis congenita.",
+    "correct_answer": "c",
+    "a": "Hyperkeratosis",
+    "b": "Acanthosis",
+    "c": "Dyskeratosis",
+    "d": "Parakeratosis"
+  },
+  {
+    "question": "Addition of large amounts of platinum to a casting\ngold alloy will:",
+    "exp": "Platinum\nIt increases strength and corrosion resistance. It also increases melting point and has a whitening effect on the alloy. It helps to reduce the grain size.\nThe transformation between vapor, liquid, and solid is called the change of state. A change from the solid to the liquid state will require additional energy—kinetic energy—to break loose from the force of attraction. This additional energy is called the latent heat of fusion. The temperature at which this change occurs is known as the melting temperature or fusion temperature.\nMannapalli 3 ed page 274; Phillips 12th ed page 18",
+    "correct_answer": "c",
+    "a": "Decrease its strength and ability to be hardened",
+    "b": "Decrease its tarnish resistance",
+    "c": "Increase its fusion temperature",
+    "d": "Redden the alloy"
+  },
+  {
+    "question": "KRI paste consists of",
+    "exp": "KRI paste contains iodoform and camphor.\nIt resorbs rapidly and has no undesirable effects on succedaneous teeth, contains bactericidal action",
+    "correct_answer": "d",
+    "a": "Zinc oxide eugenol",
+    "b": "Calcium hydroxide",
+    "c": "Zinc oxide and calcium hydroxide",
+    "d": "Zinc oxide and iodoform"
+  },
+  {
+    "question": "Which of the following is not a clinical criterion to evaluate treatment outcome?",
+    "exp": "Endodontic treatment outcome predictors using PA radiographs and CBCT imaging have been shown to vary and also are influenced by patient inclusion and exclusion criteria. Historically, PA radiographs and physical examinations were used to determine the success of endodontic treatment, and the absence of posttreatment periradicular radiolucencies and symptoms was considered the criterion for success.\nThe clinical criteria to evaluate treatment outcome may be:\n\nNo evidence of a sinus tract \nNo swelling present \nNo response to percussion or palpation \nAbsence of a radiolucency may be a radiologic feature to evaluate the success of treatment.\n\nRef: Cohen pathways of Pulp 11th ed page no 56",
+    "correct_answer": "a",
+    "a": "Absence of a radiolucency",
+    "b": "No evidence of a sinus tract",
+    "c": "No swelling present",
+    "d": "No response to percussion or palpation"
+  },
+  {
+    "question": "Casting flux is used to",
+    "exp": "Fluxes are specifically used\n\nTo remove gas or prevent its absorption into the melt.\nTo reduce metal loss.\nTo remove specific impurities and nonmetallic inclusions\nTo refine metallic constituents, or to lubricate and control surface structure in the semi-continuous casting of metal alloys.\n\nKey concept\nFlux powder may be sprinkled over the molten metal to reduce the oxides and increase fluidity for casting.",
+    "correct_answer": "a",
+    "a": "Prevent the oxidation of material during melting.",
+    "b": "Increase the melting point of the flux.",
+    "c": "Prevent the contamination of the metal and theliner.",
+    "d": "All of the above."
+  },
+  {
+    "question": "Seibert’s class II defect is:",
+    "exp": "Seibert’s Classification\nClass 0 defects - No defect.\nClass I defects - Faciolingual loss of tissue width with normal ridge height.\nClass II defects - Loss of ridge height with normal ridge width.\nClass III defects - A combination of loss in both dimensions.",
+    "correct_answer": "b",
+    "a": "Faciolingual loss of tissues with normal ridge height",
+    "b": "Normal ridge width with loss of ridge height",
+    "c": "Loss of height and width",
+    "d": "None of the above"
+  },
+  {
+    "question": "The malleting force is directed:",
+    "exp": "First, hand pressure compaction is used to secure the pellet against the compacted E-Z Gold and spread it over the surface; next, mallet compaction is used. Likewise, each succeeding pellet is hand compacted, and then is compacted with the mallet. The condenser point is systematically stepped over the gold twice as malleting proceeds. Generally, the line of force is perpendicular to the pulpal floor in the center of the mass and at a 45-degree angle to the pulpal floor as the external walls are reached. \nRef: Sturdevant operative dentistry 7 ed page no e75",
+    "correct_answer": "c",
+    "a": "Perpendicular to the walls",
+    "b": "Parallel to long axis of crown",
+    "c": "45° to the wall",
+    "d": "None of the above"
+  },
+  {
+    "question": "Setting time of ZOE is best controlled by",
+    "exp": "The clinician can shorten setting time by adding a small amount of zinc acetate or additional accelerator or a drop of water in the paste before mixing or by extending the mixing time. Although these methods affect the property of the cement adversely, the use of a cool spatula and mixing slab is also effective in prolonging the setting time and is the recommended method to control setting time.\n \nReference: PHILLIPS’ SCIENCE OF DENTAL MATERIALS, 12th ed page no 179",
+    "correct_answer": "c",
+    "a": "Adding a drop of eugenol",
+    "b": "Adding a drop of water",
+    "c": "Cooling the glass slab",
+    "d": "Altering ratio of two pastes"
+  },
+  {
+    "question": "Babu, a 7½ years old child, reports with a fracture of\ncentral incisor with an open apex, there is large pulpal\nexposure. The treatment of choice is:",
+    "exp": "The Cvek Pulpotomy on Immature Permanent Teeth\nPulpotomy is an established technique for preserving vital pulp functions in immature teeth that have been subject to pulp-exposing trauma. Inflammation is confined to the surface 2 to 3 mm of the pulp, when it is traumatically exposed and left untreated for up to 168 hours. \nIn a classic report, Cvek described a pulpotomy technique in which only the superficial 2 to 3 mm of hyperplastic inflamed tissue was removed with a water-cooled, high-speed diamond bur to place the wound in a healthy site. Hemostasis was then secured before capping with an appropriate material. \nHemostasis was obtained with saline, and a pulp cap of calcium hydroxide was overlaid with a sealing coronal restoration.\nReference: Cohen Pathways of Pulp 11th ed page no e31",
+    "correct_answer": "c",
+    "a": "Smooth the edges and protect the exposed portion with ZOE dressing",
+    "b": "Pulpectomy and calcium hydroxide dressing",
+    "c": "Pulpotomy and calcium hydroxide dressing",
+    "d": "Direct pulp capping and calcium hydroxide dressing"
+  },
+  {
+    "question": "A 5 year old female patient complains of pain and bleeding in  upper front teeth region and gives a history of fall while playing 30 minutes ago. Patient brought the avulsed tooth in milk. Intra-oral examination reveals bleeding and avulsion of maxillary right central incisor. What would be the appropriate management for this patient?",
+    "exp": "If a parent calls to report that a tooth has been avulsed, and it can be determined that the injury is without other oral,  neurologic,  or  higher-priority  physical  complications, the dentist may instruct the parent to do the following (primary teeth should not be replanted):    \n 1.   Keep the patient calm.\n 2.   Find the tooth and pick it up by the crown (the white part). Avoid touching the root.\n 3.   If the tooth is dirty, wash it briefly (10 seconds) under cold running water and reposition it. Try to encourage the patient/parent to replant the tooth. Bite on a handkerchief to hold the tooth in position.\n 4.   If repositioning is not possible, place the tooth in a suitable storage medium.\n 5.   Seek emergency dental treatment immediately, unless the patient was knocked unconscious. If the child was unconscious for a period of time, first seek emergency medical evaluation for a concussion.",
+    "correct_answer": "b",
+    "a": "Immediate repositioning with stabilization",
+    "b": "Bleeding control and pain management without replantation",
+    "c": "Replantation and endodontic intervention",
+    "d": "If repositioning is not possible, place the tooth in a suitable storage medium"
+  },
+  {
+    "question": "TMJ is lined by:",
+    "exp": "Usually joints are lined by hyaline cartilage but TMJ is lined by fibrocartilage.",
+    "correct_answer": "b",
+    "a": "Hyaline cartilage",
+    "b": "Fibrocartilage.",
+    "c": "Both.",
+    "d": "None."
+  },
+  {
+    "question": "Implant tooth interface in light microscopy will appear as?",
+    "exp": "At light miscroscope level magnification direct contact b/w living bone and a functionally loaded implant surface is interpreted as osteointegration",
+    "correct_answer": "a",
+    "a": "Osteointegration",
+    "b": "Osteosynthesis",
+    "c": "Osteogenesis",
+    "d": "Osseoinduction"
+  },
+  {
+    "question": "The modulus of elasticity is defined as:",
+    "exp": "Modulus OF Elasticity\nIt is also referred to as 'elastic modulus' or 'Young's modulus'. It represents the relative stiffness or dity of the material within the elastic range. Young's modulus is the ratio of stress to strain. Since stress is proportional to strain (up to the proportional limit), the stress to strain ratio would be constant.\nModulus of elasticity\nor\nYoung's modulus",
+    "correct_answer": "c",
+    "a": "The stress at the proportional Limit",
+    "b": "The strain at the proportional limit",
+    "c": "The stress to strain ratio within the proportional limit",
+    "d": "None of the above"
+  },
+  {
+    "question": "For a tooth with open apex, treated with calcium hydroxide for apexiﬁcation, the most reliable sign before obturation is:",
+    "exp": "Weine recommends that the apexiﬁcation procedure be completed in two appointments. After instrumentation, irrigation and drying of the canal during the ﬁrst appointment, he advises sealing a sterile, dry, cotton pellet in the pulp chamber for 1 to 2 weeks. Placing a calcium hydroxide dressing in the canal is optional at the ﬁrst appointment. \nDuring the second appointment, the debridement procedures are repeated before the canal is ﬁlled with a thick paste of calcium hydroxide and CMCP or calcium hydroxide in a methylcellulose paste. Whether the tooth is ﬁlled in one or two appointments (or more) should be determined to a large extent by the clinical signs and symptoms present and to a lesser extent by operator convenience.\nAll signs and symptoms of active infection should be eliminated before the canal is ﬁlled with the treatment paste. \nAbsence of tenderness to percussion is an especially good sign before the canal is obturated.\nBecause of the wide-open access to periapical tissues, it is not always possible to maintain complete dryness in the root canal. \nIf the canal continues to weep but other signs of infection seem to be controlled after two or three appointments, the dentist may elect to proceed with the calcium hydroxide paste treatment.",
+    "correct_answer": "d",
+    "a": "Electric pulp testing",
+    "b": "Thermal pulp testing",
+    "c": "Tooth mobility",
+    "d": "Tenderness on percussion"
+  },
+  {
+    "question": "Type of joint TMJ has:",
+    "exp": "TMJ is condylar or diarthrodal or ginglymo-arthroidal joint as it has both hinge and sliding movements.",
+    "correct_answer": "d",
+    "a": "Condylar",
+    "b": "Diarthrodal",
+    "c": "Ginglymo-arthroidal joint",
+    "d": "All of the above"
+  },
+  {
+    "question": "The heights of contour of the distal surfaces of permanent mandibular central incisors are located in which coronal third?",
+    "exp": "Height of contour on distal surface of permanent mandibular central incisors is at the incisal third).",
+    "correct_answer": "d",
+    "a": "Middle.",
+    "b": "Cervical.",
+    "c": "Occlusal.",
+    "d": "Incisal."
+  },
+  {
+    "question": "Most abundant nerve fibers in the dental pulp are:",
+    "exp": "CGRP-containing or CGRP-immunoreactive (CGRPIR) nerve fibers are the most abundant in the dental pulp. It is three to four times more abundant than SP. CGRP-IR fibers enter the pulp via the apical foramen in bundles either surrounding the blood vessels or individually and ramify into a network of fine fibers in the coronal pulp. Coronally, individual fibers penetrate the odontoblast layer and predentin to terminate in the inner 100 mm of the dental tubules. Radicular pulp fibers run parallel to the long axis of the tooth with little arborization and little penetration of the odontoblast layer. SP is commonly found in C fibers with similar distribution to CGRP. NKA fibers have similar distribution to SP-IR nerve fibers. CGRP, SP and NKA have been shown to coexist in the same nerve fibers in the dental pulp. NPY is usually found in sympathetic nerves and its distribution varies from the sensory neuropeptides. It enters the pulp mainly surrounding the blood vessels and terminates in the floor or the midcoronal part of the pulp chamber. It is more numerous in the radicular than in the coronal pulp.",
+    "correct_answer": "a",
+    "a": "CGRP IR",
+    "b": "SP-IR",
+    "c": "Both",
+    "d": "None"
+  },
+  {
+    "question": "According to Finn, the best method of brushing for mixed dentition:",
+    "exp": "The four basic methods of tooth brushing are:\n\nHorizontal reciprocating (Scrub method)\nVertical sweeping (Roll and physiologic methods)\nCircular (Fones method)\nVibratory (Charters, Bass and Stillman methods)\n\nKey Concept:\nBrushing Technique used commonly in children \nThe circular brushing method or Fone’s technique is a natural brushing method to use with young children who want to do their own brushing, but do not have the muscle development for techniques that require more co-ordination.",
+    "correct_answer": "c",
+    "a": "Scrub",
+    "b": "Vertical",
+    "c": "Fones",
+    "d": "Vibratory"
+  },
+  {
+    "question": "In an anterior tooth to be restored with composite restoration, which of the following regarding the primary resistance form is false?",
+    "exp": "Weakened, friable tooth structure always should be removed at this step (Primary resistance form) in the preparation. Unsupported but not friable enamel may be left for esthetic reasons in anterior teeth, where stresses are minimal and a bonded composite restoration is anticipated.​\nNOTE: Rounding of axiopulpal line angle, rounding of internal line angles and horizontal pulpal and gingival walls are primary resistance forms.\nReference: Sturdevant operative dentistry. 7th EDITION, Page No:128",
+    "correct_answer": "b",
+    "a": "Horizontal pulpal and gingival walls",
+    "b": "All unsupported enamel need not be removed",
+    "c": "Rounding of internal line angles",
+    "d": "None of the above"
+  },
+  {
+    "question": "Target lesions are characteristic of",
+    "exp": "Target lesions- Iris lesions: these are pathognomic of erythema multiforme. commonly found on the extremities especially hands. there are three zones of color change: 1. central dark or sometimes blistered area 2.surrounded by pale odematous zone 3.inturn rimmed by another zone of odema IADVL textbook of dermatology, principles of clinical diagnosis,page 106.",
+    "correct_answer": "d",
+    "a": "Dermatitis herpetiformis",
+    "b": "Sulpha drug reaction",
+    "c": "Lichen planus",
+    "d": "Erythema multiformae"
+  },
+  {
+    "question": "Who gave the concept of well adapted crown?",
+    "exp": "- The smallest crown that completely covers the preparation should be chosen.\n- Spedding has advocated adhering to two important principles that will help consistently to produce well-adapted stainless steel crowns.\na. The operator must establish the correct occluso-gingival crown length; and\nb. The crown margins should be shaped circumferentially to follow the natural contours of the tooth’s marginal gingivae.",
+    "correct_answer": "b",
+    "a": "Winkler",
+    "b": "Spedding",
+    "c": "Webber",
+    "d": "Wilkinson"
+  },
+  {
+    "question": "ADA specification number for Resin Based Restorative material is:",
+    "exp": "ANSI/ADA Specification No. 27—Resin-Based Filling Materials: 1997.\nThis standard specifies requirements for dental resin-based restorative materials supplied in a form suitable for mechanical mixing, hand mixing, or external energy activation.\nRef: Philip’s Science of Dental Materials , Anusavice , 11th edition",
+    "correct_answer": "b",
+    "a": "26",
+    "b": "27",
+    "c": "28",
+    "d": "30"
+  },
+  {
+    "question": "Ugly duckling stage affects",
+    "exp": "The Broadbent's Phenomenon - Ugly Duckling Stage (8-11 years)\nAround the age of 8 years, a midline diastema is commonly seen in the upper arch, which is usually misinterpreted by the parents as a malocclusion. Crowns of canines in young jaws impinge on developing lateral incisor roots, thus driving the roots medially and causing the crowns to flare laterally. The roots of the central incisors are also forced together, thus causing a maxillary midline diastema. The period from the eruption of lateral incisor to canine is termed as the Ugly Duckling stage. It is an unaesthetic metamorphosis, which eventually leads to an aesthetic result. With eruption of canines, the impingement from the roots shifts incisally, thus driving the incisor crowns medially, resulting in closure of the diastema.\nTextbook of Orthodontics, Gurkeerat Singh, 2nd Ed, pg-46",
+    "correct_answer": "a",
+    "a": "Maxillary anterior teeth",
+    "b": "Mandibular anterior teeth",
+    "c": "Both maxillary and mandibular teeth",
+    "d": "Vertical height of face"
+  },
+  {
+    "question": "Which of the following diagnostic  tools is more predictive in permanent teeth?",
+    "exp": "The Cariogram has been evaluated and found to be more predictive in permanent teeth than with preschool children. \nThe “Cariogram” is a computed caries-risk program that records several data points including past caries experience, diet, oral hygiene habits, ﬂuoride exposures, and analysis of saliva.\nThe program then produces the results as a colored graph. This was well described by Gonzalez and Okunseri in 2010. \nThe diﬀerent colors are as follows: red for bacteria, dark blue for diet, light blue for susceptibility-related factors, and yellow for the circumstance.",
+    "correct_answer": "d",
+    "a": "CAMBRA",
+    "b": "ADA",
+    "c": "AAPD",
+    "d": "Cariogram"
+  },
+  {
+    "question": "Most common area where prism-less or structure-less enamel is found:",
+    "exp": "Most common area where prism less or structure less enamel found – Cervical area.\nLeast common area where prism less or structure less enamel found – Cusp tip.",
+    "correct_answer": "a",
+    "a": "Cervical area.",
+    "b": "Cusp tip.",
+    "c": "Incisal edge.",
+    "d": "All of the above."
+  },
+  {
+    "question": "Neonatal lines are found in all of the following except:",
+    "exp": "In deciduous teeth and in permanent molars and lower incisors, in which the enamel and dentin are formed partly before and partly after birth, the prenatal and postnatal enamel and dentin, are separated by the neonatal line or ring.\nNote:\nAccording to some authors, neonatal line is not seen in permanent lower incisors.",
+    "correct_answer": "b",
+    "a": "Enamel of primary incisors",
+    "b": "Enamel of permanent canines",
+    "c": "Enamel and dentin of permanent first molars",
+    "d": "Dentin of permanent mandibular incisors"
+  },
+  {
+    "question": "In crown down technique:",
+    "exp": "Crown-Down Pressureless Technique: This technique was suggested by Marshall and Pappin. Early coronal flaring with Gates-Glidden drills is followed by an incremental removal of dentin from coronal to apical direction, and hence called “Crown-down technique. Straight K-files are then used in a large to small sequence with a reaming motion and no apical pressure – hence called “Pressureless” technique.",
+    "correct_answer": "b",
+    "a": "K file is used without reaming motion pressure.",
+    "b": "K file is used with a reaming motion and no apical pressure.",
+    "c": "Both can be done.",
+    "d": "None of the above."
+  },
+  {
+    "question": "Reduction of overbite can be accomplished most readily by which of the following tooth movements?",
+    "exp": "Intruding incisors would decrease overbite while uprighting teeth and using a high-pull headgear could make overbite correction more difficult. A lip bumper would likely have little effect on overbite.",
+    "correct_answer": "a",
+    "a": "Intruding maxillary incisors",
+    "b": "Uprighting maxillary and mandibular incisors",
+    "c": "Using a high-pull headgear to the maxillary molars",
+    "d": "Using a lip bumper"
+  },
+  {
+    "question": "During cap stage signalling in the odontogenic epithelium is done by:",
+    "exp": "Recent studies have shown that enamel knot acts as a signaling center as many important growth factors are expressed by the cells of the enamel knot and thus they play an important part in determining the shape of the tooth.",
+    "correct_answer": "a",
+    "a": "Enamel knot.",
+    "b": "Enamel cord.",
+    "c": "Enamel septum.",
+    "d": "Enamel navel."
+  },
+  {
+    "question": "Implants used in orthodontics are",
+    "exp": "Anchorage is the most critical aspect of orthodontics. The anchorage savers do offer extra assistance to anchorage, most recent armamentarium in orthodontics was the introduction of mini screw implants (MSI) and skeletal anchorage system (SAS). Their small size has led to them being called- \"mini-implants, micro-implants, mini-screws or mini-pins\".\nTextbook of Orthodontics, Gurkeerat Singh 2nd ed page 299",
+    "correct_answer": "c",
+    "a": "Endo-osseous implants",
+    "b": "Trans-osseous implants",
+    "c": "Micro implants",
+    "d": "Bioresorbable implants"
+  },
+  {
+    "question": "A 45 years old male presents with complain of black spots on his tooth surface. He gives a history of multiple gold restorations and insists on getting the same for this tooth.The intraoral examination reveals pit and fissure caries in relation to 16. During the condensation of the restorative material, the compacted surface should be",
+    "exp": "Generally the line of force is perpendicular to the pulpal floor in the center of the mass and at a 45-degree angle to the pulpal floor as the external walls are reached. At this stage and during all building of the restoration, the compacted surface should be saucer shaped, with the compaction of gold on the external walls slightly ahead of the center. The surface should never be convex in the center because this may result in voids in the gold and poor adaptation of the gold  along the external walls when the condenser nib is “crowded out” along the wall by the center convexity. The operator continues building the restoration until the cavosurface margin is covered with foil. One needs to exercise extreme care that gold is always present between the condenser face and the cavosurface margin; otherwise the condenser may injure (i.e., fracture) the enamel margin. The central area of the restoration’s surface is filled in to the desired level. Tooth surface contour of the gold is created to simulate the final anatomic form, and a slight excess of gold is compacted on the surface to allow for the finishing and polishing procedures.\nSturdevant operative dentistry  7th EDITION, Page No:131",
+    "correct_answer": "a",
+    "a": "Saucer shaped, with the compaction on the external walls slightly ahead of the center",
+    "b": "Convex in the center with the compaction on the external walls slightly ahead of the center",
+    "c": "Flat in the center with the compaction on the external walls slightly ahead of the center",
+    "d": "Flat throughout the floor"
+  },
+  {
+    "question": "The theory of impression making that presumes that interfacial surface tension is the only factor responsible for retention.",
+    "exp": "Non pressure or mucostatic theory was given by Page, who wrote that, interfacial surface tension was the best way to retain dentures.",
+    "correct_answer": "a",
+    "a": "Mucostatic technique",
+    "b": "Mucocompressive technique",
+    "c": "Selective pressure technique",
+    "d": "All of the above"
+  },
+  {
+    "question": "Standard light-curing tip has a diameter of:",
+    "exp": "Standard light curing tip of QTH light has a diameter of 11mm.",
+    "correct_answer": "d",
+    "a": "3 mm.",
+    "b": "5 mm.",
+    "c": "8 mm.",
+    "d": "11 mm."
+  },
+  {
+    "question": "The main reason behind heating the powdered gold is to ensure complete elimination of:",
+    "exp": "Powdered gold must be heated in a flame to ensure the complete elimination of the wax. When heating in bulk on a tray, an excessive amount of gold should be avoided because of the difficulties that prolonged and repeated heating can create. Care should be taken to handle pieces with stainless steel wire points or similar instruments that will not contaminate the gold.\nRef:Phillip’s Science of Dental Materials ed 12 pg 414",
+    "correct_answer": "a",
+    "a": "Wax",
+    "b": "Oxide layer",
+    "c": "Other contaminants",
+    "d": "None of the above"
+  },
+  {
+    "question": "Which of the following facial expressions indicate the rest position",
+    "exp": "Facial expression: \nThe following indicates rest position:\n\nLips are even anteroposteriorly with slight contact.\nSkin around the eyes and chin is relaxed.\nRelaxation around the nostrils with unobstructed breathing.\n\nWith experience the dentist learns to recognize, these features depicting rest position and will make measurements accordingly.",
+    "correct_answer": "d",
+    "a": "Lips are even anteroposteriorly with slight contact.",
+    "b": "Skin around the eyes and chin is relaxed.",
+    "c": "Relaxation around the nostrils with unobstructed breathing.",
+    "d": "All of the above"
+  },
+  {
+    "question": "Green strength with reference to plaster means",
+    "exp": "Two strength properties of gypsum are reported:\n\nWet strength (also known as green strength),.\nDry strength.\n\nThe wet strength is the strength that is determined when water in excess of that required for hydration of the hemihydrate remains in the test specimen. When such excess water is removed by drying, the strength obtained is the dry strength. The dry strength may be two or more times as high as the wet strength. Consequently, the distinction between the two is of considerable importance.\nPhillips Science of Dental Materials ed 12 pg 188",
+    "correct_answer": "d",
+    "a": "Dry strength",
+    "b": "Compressive strength",
+    "c": "Strength of dental stone due to green colour",
+    "d": "The wet strength"
+  },
+  {
+    "question": "Water fluoridation depends upon:",
+    "exp": "Water fluoridation depends on the temperature in that area and body weight.\nGalagan formula for ﬂuoride: \nThis is usually calculated by the formula given by Galagan and Vermillion in 1957.\nPpm of F ‾= - 0.038 +0.0062 t temperature in Fahrenheit.\n‘E’ is the estimated daily water intake for children in ounces per pound of body weight.\n‘t’ is the yearly mean of the daily maximum temperature in Fahrenheit.\nEssentials of preventive and community dentistry \nSoben Peter \n5th edition",
+    "correct_answer": "c",
+    "a": "The temperature in that area",
+    "b": "Body weight",
+    "c": "Both",
+    "d": "None"
+  },
+  {
+    "question": "Most favourable soft palatal form for denture retention is?",
+    "exp": "Class I type (Horizontal) of soft palate is most favourable of complete retention.",
+    "correct_answer": "c",
+    "a": "Soft palate makes an angle of 700",
+    "b": "Soft palate makes an angle of 450",
+    "c": "Soft palate is horizontal with minimal muscular activity",
+    "d": "All are equally favourable"
+  },
+  {
+    "question": "Zinc oxide eugenol cement- type IV is used as:",
+    "exp": "Zinc oxide−eugenol (ZOE) cement—A cement that is based on the reaction between zinc oxide and eugenol, formulated for use in 4 types.\n\nType I - Temporary material\nType II - Long-term luting agent for fixed prostheses\nType III - Base or a temporary filling\nType IV - Iintermediate restoration\n\nf: Phillip’s Science of Dental Materials ed 12 pg 309",
+    "correct_answer": "d",
+    "a": "Temporary material",
+    "b": "Long term luting agent for fixed prosthesis",
+    "c": "A base or a temporary filling",
+    "d": "An intermediate restoration"
+  },
+  {
+    "question": "The closest speaking space was suggested by:",
+    "exp": "The space between the teeth during casual repetition of the sound “s”. It is considered the closest relationship of the occlusal surfaces and incisal edges of the mandibular teeth to the maxillary teeth during function and rapid speech.\nThis phonetic method is one of the several techniques to determine vertical dimension of occlusion in dentate and edentate patients. This method was proposed by Silverman.",
+    "correct_answer": "d",
+    "a": "Pound",
+    "b": "McGrane",
+    "c": "Neswonger",
+    "d": "Silverman"
+  },
+  {
+    "question": "A male 65 years old wants a denture made. He is on oral hypoglycaemics. Intraoral examination reveals edentulous arches with firm ridges and good alveolar height. Impression is made with Alginate. In which of the following materials used, time is inadequate for disinfection?",
+    "exp": "Key concept: Short-term glutaraldehyde has been shown to be acceptable, but time is inadequate for disinfection.\nReference: Phillips’ science of dental materials / Kenneth J. Anusavice, Chiayi Shen, H. Ralph Rawls.—12th ed.Page no 166",
+    "correct_answer": "a",
+    "a": "Short term glutaraldehydes",
+    "b": "Chlorine compounds",
+    "c": "Iodophors",
+    "d": "All of the above"
+  },
+  {
+    "question": "A 45 year old male presents to the dental clinic with an abraded tooth. He wants a gold restoration. On examination it is revealed that the tooth has cervical abrasion and class V inlay is placed. What percentage of gold is present in the restoration placed?",
+    "exp": "There are four types of gold alloy, Types I, II, III, and IV.\nType I gold alloy has the highest concentration of gold at 98%; it is considered a “soft” gold and is indicated in non–stress-bearing situations such as Class V inlays.\nType II gold contains approximately 77% gold and is typically used with gold inlays and restorations with finishable margins, as these alloys can be burnished to attain maximum marginal integrity.\nType III gold, with a concentration of 72% gold, is the most commonly used gold alloy in dentistry; it is used to fabricate crowns and fixed partial dentures.\nType IV gold has the lowest concentration of gold (69%) and was used for the fabrication of removable partial denture frameworks at one time, but rarely for that purpose now. It is still used for the fabrication of custom cast dowel and cores, as it is the strongest of the gold alloys and is less expensive due to the lower concentration of gold.",
+    "correct_answer": "a",
+    "a": "98%",
+    "b": "72%",
+    "c": "77%",
+    "d": "79%"
+  },
+  {
+    "question": "Down's syndrome is associated with all of the following except:",
+    "exp": "Skeletal ﬁnding is an underdeveloped mid-face, creating a prognathic occlusal relationship. \nOral ﬁndings include mouth breathing, open bite, appearance of macroglossia, ﬁssured lips and tongue, angular cheilitis, delayed eruption times, missing and malformed teeth, oligodontia, small roots, microdontia, crowding, and a low level of caries. \nChildren with Down syndrome experience a high incidence of rapid, destructive periodontal disease, which may be related to local factors such as tooth morphology, bruxism, malocclusion, and poor oral hygiene. \n\nPediatric Dentistry / Shobha Tandon - 2nd Ed",
+    "correct_answer": "a",
+    "a": "Retrognathia",
+    "b": "Periodontal disease",
+    "c": "Premature exfoliation of teeth",
+    "d": "Retained deciduous teeth"
+  },
+  {
+    "question": "The mucogingival junction can be demonstrated by",
+    "exp": "Lugols iodine (or) schillers solution is used to stain keratinized gingival.",
+    "correct_answer": "b",
+    "a": "Gention boiler",
+    "b": "Schiler's potassium solution.",
+    "c": "Disclosing solution.",
+    "d": "Chlorhexidine."
+  },
+  {
+    "question": "Which of the following conditions does not require any treatment unless it becomes symptomatic",
+    "exp": "Pulp fibrosis is a result of senile changes or low grade trauma to the tooth and is usually asymptomatic.it is more evident in the radicular portion of the pulp than elsewhere.\ngrossman..12th ed pg 34",
+    "correct_answer": "c",
+    "a": "Subacute pulpitis",
+    "b": "Chronic pulpitis",
+    "c": "Pulp fibrosis",
+    "d": "Apical cyst"
+  },
+  {
+    "question": "Dose of acyclovir in a patient suffering from herpes labialis:",
+    "exp": "Herpes labialis by HSV-I - T/t Acyclovir 200mg 5 times a day for 5-7 days Recurrent H.labialis (i.e. >6 episodes 1yr) - prophylactic therapy Acyclovir 400mg BDx 6 Months Herpes genitalis HSV-II - T/t Acyclovir 400mg TDS for 5-7 days",
+    "correct_answer": "a",
+    "a": "200 mg, five times a day for 5 days",
+    "b": "400 mg, five times a day for 3 days",
+    "c": "600 mg, five times a day for 5 days",
+    "d": "800 mg, five times a day for 7 days"
+  },
+  {
+    "question": "Tissue contact of modified ridge lap on gingiva resembles:",
+    "exp": "This pontic is designed with a slight bucco-lingual concavity wherein food entrapment can occur. Food entrapment is avoided by designing a convex mesiodistal surface. The mesiodistal surface should be more convex to avoid food entrapment. Tissue surface of the pontic shows a ‘T’ shaped contact. The vertical arm of the ‘T’ ends at the crest of the ridge. The horizontal arms form the contact along the buccal surface of the ridge. Contact with the facial/buccal surface of the ridge is essential to provide a natural appearance.",
+    "correct_answer": "c",
+    "a": "O shape",
+    "b": "Y shape",
+    "c": "T shape",
+    "d": "C chape"
+  },
+  {
+    "question": "Dennie-Morgan fold is seen in -",
+    "exp": "dennie morgan fold-accentuated grooves or lines below the lower eyelid margins. seen in atopic dermatitis. Ref Harrison20th edition pg 2534",
+    "correct_answer": "d",
+    "a": "Dermotomyositis",
+    "b": "SLE",
+    "c": "Psoriasis vulgaris",
+    "d": "Atopic dermatitis"
+  },
+  {
+    "question": "A patient gives a history of recurrent oral ulcers. The ulcers are small with a yellow floor surrounded by an erythematous halo on the lips. He also has multiple, tender nodules on the skin. He most likely has-",
+    "exp": "This patient has : -\n\n\nRecurrent oral ulcers\nUlcers are small with yellow floor surrounded by an erythematous halo aphthous ulcers.\nTender nodules on skin  → Erythema nodosum.\n\n\nDiagnosis is Behcet's syndrome.",
+    "correct_answer": "a",
+    "a": "Behcet's syndrome",
+    "b": "Herpes labialis",
+    "c": "Fixed drug eruption",
+    "d": "Pemphigus vulgaris"
+  },
+  {
+    "question": "Most accurate technique for taking intraoral radiograph:",
+    "exp": "Paralleling Technique\n\nThis is the most accurate technique for taking intraoral radiographs. \nThe image receptor should be positioned parallel to the long axis of the teeth, while the X-ray beam is directed perpendicular to the image receptor. Ideally, image receptor holders that enable one to aim easily and correctly should be used.\nThis means that the aiming device must firmly grip the image receptor and that there is an extraoral component that allows the X-ray beam to be positioned correctly in both the vertical and horizontal planes. \nIt can produce either elongation or foreshortening of the image, if the vertical angulation is incorrect or overlapping of proximal surfaces, if the horizontal angulation is incorrect. \n\nMcDonald's 10th Ed P:23",
+    "correct_answer": "b",
+    "a": "Bitewing technique",
+    "b": "Paralleling technique",
+    "c": "Occlusal technique",
+    "d": "Bisecting angle technique"
+  },
+  {
+    "question": "Casting flux is used to:",
+    "exp": "It is desirable to use a flux for gold crown and bridge alloys to aid in minimizing porosity. When properly used, the flux increases the fluidity of the alloy and the film of flux formed on the surface of the molten alloy helps prevent oxidation. \nReducing fluxes containing powdered charcoal are often used, but small bits of carbon may be carried into the mold and cause a deficiency at a critical margin. Although such reducing fluxes are excellent for cleaning old alloy, a better flux for the casting procedure may be made from equal parts of fused borax powder ground with boric acid powder. The boric acid aids in retaining the borax on the surface of the alloy. The flux is added when the alloy is completely melted and should be used with both old and new alloy. Old sprues and buttons from the same alloy may be recast if they are not contaminated.\nReference: PHILLIPS’ SCIENCE OF DENTAL MATERIALS, 12th ed page no 222",
+    "correct_answer": "a",
+    "a": "Prevent the oxidation of the metal during melting",
+    "b": "Increase the melting point of the flux",
+    "c": "Prevent the contamination of the metal and the liner",
+    "d": "All of the above"
+  },
+  {
+    "question": "The centre of rotation for bodily movement of tooth is located at:",
+    "exp": "Bodily Movement\nThis is the most desirable type of tooth movement. In bodily movement, crown and root move the same distance either lingually or labially.\nFeatures of Bodily Movement:\n\nCenter of rotation is at infinity.\nForce applied: 70–120 g.\nMoment to force ratio: 10:1.\nLoading pattern: Uniform stress pattern in the periodontal ligament.",
+    "correct_answer": "b",
+    "a": "Apical 1/3rd of root",
+    "b": "At infinity",
+    "c": "Apical 2/3rd of root",
+    "d": "Middle 1/3rd of root"
+  },
+  {
+    "question": "Which of the following is also known as collateral ligament?",
+    "exp": "The collateral ligaments attach the medial and lateral borders of articular disc to the poles of condyles and are commonly called as discal ligaments.",
+    "correct_answer": "b",
+    "a": "Sphenomandibular ligament",
+    "b": "Discal ligament",
+    "c": "Stylomandibular ligament",
+    "d": "Lateral ligament"
+  },
+  {
+    "question": "Wagon wheel effect is due to:",
+    "exp": "When buccal crown torque is incorporated in the wire, the roots of anterior teeth tend to converge towards centre like spokes of wheel. It has been often called wagon wheel effect. Following final space closure required torque is attained by incorporation of active root torque in the anterior segment. Due to wagon wheel effect, incorporation of palatal root/buccal crown torque during retraction causes loss of tip.\n \nOrthodontics: Diagnosis and Management of Malocclusion and Dentofacial Deformities\nTHIRD EDITION Om P. Kharbanda",
+    "correct_answer": "a",
+    "a": "Less tip more torque",
+    "b": "Less torque more tip",
+    "c": "More tip and torque",
+    "d": "Tipping and retraction of anterior teeth"
+  },
+  {
+    "question": "In posterior teeth, cusp tip is the best site for EPT. The response is best at which of the following cusp:",
+    "exp": "Highest density of A delta fibers is at pulp horn.",
+    "correct_answer": "b",
+    "a": "Distobuccal.",
+    "b": "Mesiobuccal.",
+    "c": "Mesiolingual.",
+    "d": "Distolingual."
+  },
+  {
+    "question": "All of the following features can be given in a grossly carious tooth to strengthen the tooth structure except:",
+    "exp": "In the preparation of a tooth that has been grossly weakened by caries or previous filling material and is judged to be prone to fracture under occlusal loads, the resistance form that cusp capping provides should be augmented by the use of skirts, collars, or facial (lingual) surface groove extensions.\nWhen properly placed, these features result in onlays that distribute the occlusal forces over most or all of the tooth and not just a portion of it, reducing the likelihood of fractures of teeth.\nThe lingual “skirt” extension, the lingual “collar” preparation or the lingual surface groove extension on a maxillary molar protects the facial cusps from fracture.\nThe facial skirt extension, the facial collar preparation, or the facial surface groove extension on a mandibular molar protects the lingual cusp from fracture.\n\nSturdevant operative dentistry 7th Edition, Page No:e122",
+    "correct_answer": "c",
+    "a": "Skirt extension",
+    "b": "Collar preparation",
+    "c": "Dovetail preparation",
+    "d": "Surface groove extension"
+  },
+  {
+    "question": "Fluid flow in and out of the dentinal tubules is proportional to the tubule diameter by:",
+    "exp": "Fluid flow in dentin tubules follows Poiseuille’s law as all tubular structures:",
+    "correct_answer": "d",
+    "a": "Third power of the diameter",
+    "b": "Sixth power of the diameter",
+    "c": "Square of diameter",
+    "d": "Fourth power of diameter"
+  },
+  {
+    "question": "Gold restoration cemented with zinc polycarboxylate usually fractures at which interface?",
+    "exp": "Zinc polycarboxylate has ability to bond chemically with tooth structure so less chance of failure at tooth cement inteface\nIn case of gold restorations usually adhesive failure occurs at the interface b/w gold & cement\nIn case of non-precious metals usually cohesive failure occurs b/w cement layer itself.",
+    "correct_answer": "a",
+    "a": "Cement-prosthesis",
+    "b": "Cement itself",
+    "c": "Tooth structure - cement",
+    "d": "Prosthesis failure"
+  },
+  {
+    "question": "Arrange the following preparations in increasing order of their resisting area",
+    "exp": "The resisting area decreases as the preparation taper increases.\n\nFor a cylinder with no taper, the resisting area would cover half the axial walls (A).\nFor an deafly-tapered tooth preparation, the resisting area covers somewhat less than half the axial walls (B).\nAn over-tapered (20 degrees) preparation has only a small resisting area near the occlusal surface (C).",
+    "correct_answer": "c",
+    "a": "A < B < C",
+    "b": "B < A < C",
+    "c": "C < B < A",
+    "d": "C < A < B"
+  },
+  {
+    "question": "The device is used for",
+    "exp": "Power point (maximum biting force): \nBoos (1940) demonstrated that the maximum biting force in an  individual is registered at vertical dimension at rest. \n\nThe method involved attaching a pressure indicating gauge which displayed the biting pressure, to a central bearing plate and screw on the occlusal rims as previously described. \nThe device is called bimeter and the maximum biting point is termed as power point. \nThe screw is adjusted to increase or decrease the vertical dimension and the bite force is recorded with each insertion. Boos stated that the vertical dimension of  occlusion is the rest position or maximum force minus 2 mm.",
+    "correct_answer": "a",
+    "a": "Vertical dimension",
+    "b": "Horizontal dimension",
+    "c": "Orientation jaw relation",
+    "d": "All of the above"
+  },
+  {
+    "question": "A 41 year old male complains of pain in lower right back tooth region. Intraoral examination reveals deep caries in relation to 47 and IOPA examination reveals deep dentinal caries not involving the pulp. Dentist excavates the caries and restored it with zinc oxide eugenol. Which of the following substance can be used to clean this cement from the instruments?",
+    "exp": "MANIPULATION \nPowder/liquid system:\nPowder/liquid ratio - 4:1 to 6:1 by weight.\nThe bottles are shaken gently. Measured quantity of powder and liquid is dispensed onto a cool glass slab. The bulk of the powder is incorporated into the liquid and spatulated thoroughly in a circular motion with a stiff bladed stainless steel spatula. Zinc oxide eugenol exhibits pseudothickening. Although it appears to thicken early during spatulation, further vigorous spatulation or stropping loosens the mix. Smaller increments are then added, until the mix is complete.\nFor temporary restorations, a thick putty-like consistency is recommended.\nOil of orange is used to clean eugenol cement from instruments.\nReference – Manappallil p; 101",
+    "correct_answer": "d",
+    "a": "Essential oil",
+    "b": "White rosin",
+    "c": "Clove oil",
+    "d": "Oil of orange"
+  },
+  {
+    "question": "Which of the following implant design is suitable for Division–C bone",
+    "exp": "Seven implant treatment options are available for Division C bone: \n\nOsteoplasty (C-w bone) before implant insertion \nRoot-form implants \nSubperiosteal implants (C-h and C-a bone in mandible) \nAugmentation procedures \nDisk design implants (posterior mandible or anterior maxilla) \nRamus frame implants (C-h bone, completely edentulous mandible) \nTransosteal implants (C-h bone anterior).",
+    "correct_answer": "d",
+    "a": "Subperiosteal bone",
+    "b": "Disk design implants",
+    "c": "Ramus frame implant",
+    "d": "All of the above"
+  },
+  {
+    "question": "If a claw hand develops in a patient with Leprosy, the deformity is –",
+    "exp": "Deformities in leprosy\nThe findings of the examination are first noted in the disability assessment form separately for right and left eyes, hands and feet. Thereafter each eye, each hand and each foot is given its own grade. Deformities are classified into three grades. The criteria are as follows :",
+    "correct_answer": "c",
+    "a": "Grade 0",
+    "b": "Grade I",
+    "c": "Grade II",
+    "d": "Grade III"
+  },
+  {
+    "question": "A localized gingival recession between two teeth in an otherwise healthy 7 year old child, may be due to:",
+    "exp": "Any localized gingival recession between two teeth in an otherwise healthy child may give rise to suspicion about abnormal oral habit. \nMany children have habit of stripping the gingival tissue or keeping the nail between two teeth.\nThis activity will cause gingival recession with respect to that tooth and if it is maintained for long duration has an adverse effect on the tooth-supporting structures.",
+    "correct_answer": "b",
+    "a": "ANUG",
+    "b": "Abnormal oral habit",
+    "c": "Chronic gingivitis",
+    "d": "Herpes simplex"
+  },
+  {
+    "question": "The cause of pseudoclass III malocclusion is:",
+    "exp": "Functional class III or Pseudo class III\nThis condition requires special mention because treatment of this class of malocclusion is entirely different from the true class III situation. The differentiating feature of this condition is that the dental occlusion is class III in maximum intercuspation or habitual occlusion, while it is actually class I in centric occlusion. Here the disturbance is a functional one, where as a result of dental interference, the mandible is deviated anteriorly to achieve a ‘bite of convenience’. Thus, a static evaluation will give a class III reading, but functional examination at postural rest and at first dental contact shows that the mandible is closing in a normal class I way.\nRef:Orthodontics: Diagnosis and Management of Malocclusion and Dentofacial Deformities\nTHIRD EDITION Om P. Kharbanda  Pg- e328",
+    "correct_answer": "c",
+    "a": "Developmental deficiency",
+    "b": "Increased mandibular growth",
+    "c": "Functional abnormality",
+    "d": "Hormonal disturbance"
+  },
+  {
+    "question": "A 7-year-old has a 4-mm maxillary midline diastema. Which of the following should be done?",
+    "exp": "When a large diastema greater than 2 mm is present, it will probably not close on its own. Diagnostic tests, such as a radiograph, should be accomplished to rule out the presence of a supernumerary tooth, usually a mesiodens.",
+    "correct_answer": "b",
+    "a": "Brackets should be placed to close it.",
+    "b": "A radiograph should be taken to rule out the presence of a supernumerary tooth.",
+    "c": "Nothing should be done. It will close on its own.",
+    "d": "Nothing should be done. Treatment should be deferred until the rest of the permanent dentition erupts."
+  },
+  {
+    "question": "Radiographic angulation recommended by the IADT:",
+    "exp": "It is of importance to take radiographs in more than one angle to ascertain the extent of the injury. Radiographs of the cheek and lip lacerations are also indicated to search for embedded tooth fragments. The three radiographic angulations recommended by the International Association of Dental Traumatology (IADT) are as follows:\n\nNinety-degree horizontal angle, with central beam through the tooth.\nOcclusal view.\nLateral view from the mesial or distal aspect of the tooth.",
+    "correct_answer": "d",
+    "a": "90° horizontal angle with the central beam through the tooth",
+    "b": "Occlusal view",
+    "c": "Lateral view from the medial or distal aspect of the tooth",
+    "d": "All of the above"
+  },
+  {
+    "question": "As a general rule in borderline crowding cases of a broad facial type:",
+    "exp": "Key comment:\nIn broad face type(brachycephalic) patient with mild crowding, if expansion is possible, it is the first line of treatment of choice rather than extraction.",
+    "correct_answer": "a",
+    "a": "An expansion treatment should be carried out",
+    "b": "Extraction therapy, should be considered",
+    "c": "No treatment required",
+    "d": "Only surgical treatment required"
+  },
+  {
+    "question": "A 13 year old male patient complains about the discoloration of his teeth. His mother shows a similar discoloration of her teeth. Clinical findings reveal teeth with mottled, opaque white brown yellowish discoloration. Snowcapped appearance of teeth is appreciable. OPG reveals a thin layer of enamel over the cusp tips and interproximal surfaces. Probe test is positive. Based on the Pedigree chart for the inheritance of this disorder, which of the following gene may be affected?",
+    "exp": "A complex inheritance pattern gives rise to amelogenesis imperfecta (AI), a structural defect of the tooth enamel. It may be differentiated into three main groups: hypoplastic (HP), hypocalcified (HC), and hypomature (HM), depending on the clinical presentation of the defects and the likely stage of enamel formation that is primarily affected. Each main clinical group of AI may be further divided into several subgroups depending on the mode of inheritance, as well as the clinical appearance of the defective enamel, although in some cases, overlapping clinical features may make distinction difficult. \nNote:\n\nENAM gene has autosomal dominant inheritance.\nAMELX has an X-linked recessive inheritance.",
+    "correct_answer": "a",
+    "a": "ENAM",
+    "b": "AMELX",
+    "c": "DMP-1",
+    "d": "DSPP"
+  },
+  {
+    "question": "The maximum carbon content of steel used in dentistry is:",
+    "exp": "Carbon steels can be described simply as iron-carbon binary alloys that contain less than 2.1% of carbon by weight.\nComposition (percent by weight) of three types of stainless steel by crystal structure of iron",
+    "correct_answer": "c",
+    "a": "19%",
+    "b": "2%",
+    "c": "1.70%",
+    "d": "4%"
+  },
+  {
+    "question": "Which of the following is not a modification for the class III cavity preparation to receive direct filling gold restorations?",
+    "exp": "Class V with unilateral or bilateral “moustache” extensions occlusally:\nSometimes surface defects occlusal to the height of contour are continuous with a gingival third lesion, necessitating their involvement in the Class V cavity preparation and their restorations. So one or two occlusal extensions are added to the basic trapezoidal Class V cavity preparation.",
+    "correct_answer": "d",
+    "a": "Ferrier design",
+    "b": "Loma Linda design",
+    "c": "Ingraham design",
+    "d": "Moustache extensions"
+  },
+  {
+    "question": "Number of films required for full mouth radiographs of a child aged 10 years:",
+    "exp": "Full mouth survey radiographs:",
+    "correct_answer": "c",
+    "a": "4 films",
+    "b": "12 films",
+    "c": "14 films",
+    "d": "20 films"
+  },
+  {
+    "question": "A 16 year old male patient presents with a complaint of gaps between his front teeth. He gives a history of digit sucking till 9 years. On examination anterior open bite is seen along with flaring of incisors. Which of these physiologic adaptation can result in malocclusion eventually",
+    "exp": "When there is an anterior open bite and/or upper incisor protrusion , as often occurs from sucking habits, it is more difficult to seal off the front of the mouth during swallowing to prevent food or liquids from escaping. Bringing the lips together and placing the tongue between the separated anterior teeth is a successful maneuver to close off the front of the mouth and form an anterior seal. In other words, a tongue thrust swallow is a useful physiologic adaptation if you have an open bite, which is why an individual with an open bite usually also has a tongue thrust swallow, but protruding the tongue between the anterior teeth during swallowing is often present in children with good anterior occlusion. After sucking habit stops, the anterior open bite tends to close spontaneously , but the position of the tongue between the anterior teeth persists for a while as the open bite closes. Until the open bite disappears, an anterior seal by the tongue tip remains necessary.",
+    "correct_answer": "a",
+    "a": "Tongue thrust",
+    "b": "Thumb sucking",
+    "c": "Bruxism",
+    "d": "Mouth breathing"
+  },
+  {
+    "question": "Submucosa is absent in which part of hard palate?",
+    "exp": "Submucosa is absent in the medial portion of the hard palate; thus the tissue has a firmer feeling when palpated. This firm feeling is enhanced as a result of the firmness with which the lamina propria is attached to the underlying bone; thus the lamina propria serves as a mucoperiosteum. The landmarks on the hard palate, the palatal rugae and the median palatal raphe, have histological features similar to those of the medial portion of the hard palate.",
+    "correct_answer": "b",
+    "a": "Lateral and medial portion of hard palate",
+    "b": "Only medial portion of hard palate",
+    "c": "Anterior part of the lateral portion of hard palate",
+    "d": "Posterior part of the lateral portion of hard palate"
+  },
+  {
+    "question": "Twelve year old boy with vesicle over lip. Investigation to be done is",
+    "exp": "Tzanck smear is a bed side test made by scrapping either floor of bulla( after deroofing). Or floor of erosion ( after removing crust). Or mucosal ( usually oral ) erosion . Stained with Giemsa stain. Acantholytic cells - rounded keratinocytes with relatively large nucleus and a condensed cytoplasm- seen in pemphigus group of disorders-pemphigus vulgaris and pemphigus foliaceous balloning degeneration and multinucleated gaint cells - seen in herpes simplex, herpes zoster and varicella iadvl textbook of dermatology, page 110",
+    "correct_answer": "a",
+    "a": "Tzank smear",
+    "b": "Woods lamp",
+    "c": "Diascopy",
+    "d": "KOH mount"
+  },
+  {
+    "question": "Which of the following properties of dental materials is time dependant?",
+    "exp": "If metal is held at a temperature near its melting point and is subjected to constant applied stress, the resulting strain will increase over time. Creep is defined as the time-dependent plastic strain of a material under a static load or constant stress.\nReference: PHILLIPS’ SCIENCE OF DENTAL MATERIALS, 12th ed page no 33",
+    "correct_answer": "a",
+    "a": "Creep",
+    "b": "Resilience",
+    "c": "Elastic limit",
+    "d": "Ultimate strength"
+  },
+  {
+    "question": "The “Shoe Leather Survey” was given by",
+    "exp": "Fluoride was established as the causative factor for mottling of enamel through the historical studies conducted by Trendley H. Dean, known  as the \"Shoe Leather Survey\".",
+    "correct_answer": "a",
+    "a": "Trendley H. Dean",
+    "b": "Frederick McKay",
+    "c": "Greene Black",
+    "d": "J. M. Eager"
+  },
+  {
+    "question": "The fourth dimension of habit as described by Pinkham:",
+    "exp": "Triad of a Habit\nThe deleterious effects produced by a habit depends upon the three factors – Duration, Frequency & Intensity.\n a. Duration: The amount of time spent indulging in the habit. \n b. Frequency: The number of times the habit is activated in a day.\n c. Intensity: The vigor with which the habit is performed.\nKey Concept:\nPinkham has added a fourth dimension to oral habits, ie., Direction.",
+    "correct_answer": "a",
+    "a": "Direction",
+    "b": "Frequency",
+    "c": "Intensity",
+    "d": "Duration"
+  },
+  {
+    "question": "The primary tooth which erupts at 6-8 months of age:",
+    "exp": "Sequence of eruption of primary teeth\n\nA – 4-6 months\nB – 6-8 months\nD – 12-16 months\nC – 16-20 months\nE – 20-30 months",
+    "correct_answer": "b",
+    "a": "Central incisor.",
+    "b": "Lateral incisor.",
+    "c": "Canine.",
+    "d": "1st molar."
+  },
+  {
+    "question": "Which tray is more suitable for final impression, when conventional immediate denture is to be fabricated?",
+    "exp": "Sectional tray method or two tray method for final impression can be employed, only when posterior teeth has been removed. It cannot be used when interim immediate denture is used, as posterior teeth are usually present at stage of final impression making.",
+    "correct_answer": "b",
+    "a": "Single full arch custom impression tray",
+    "b": "Sectional custom tray",
+    "c": "Perforated full arch custom tray",
+    "d": "None of the above"
+  },
+  {
+    "question": "Initial movement of developing tooth within the bony crypt is:",
+    "exp": "Initial movement of developing tooth within the bony crypt - bodily and eccentric.\nFinal movement of developing tooth for appearing in oral cavity - Axial.",
+    "correct_answer": "a",
+    "a": "Bodily and eccentric.",
+    "b": "Bodily and centric.",
+    "c": "Axial.",
+    "d": "None."
+  },
+  {
+    "question": "The first porcelain tooth material was introduced by:",
+    "exp": "The first porcelain tooth material was patented in 1789 by de Chemant, a French dentist in collaboration with Duchateau, a French pharmacist. This product, an improved version of the “mineral paste teeth” produced in 1774 by Duchateau, was introduced in England soon thereafter by de Chemant. However, this baked compound was not used to produce individual teeth, since there was no effective way at that time to attach the teeth to a denture base material.\nReference: PHILLIPS’ SCIENCE OF DENTAL MATERIALS, 12th ed page no 424",
+    "correct_answer": "a",
+    "a": "de Chemant",
+    "b": "Ash",
+    "c": "Plateau",
+    "d": "McClean"
+  },
+  {
+    "question": "Composition of Sodium hypochlorite in this product is",
+    "exp": "Constituents of Carisolv\n\nSyringe one: sodium hypochlorite  (0.5%).\nSyringe two: three amino acids (glutamic acid, leucine, lysine).\nGel substance: carboxymethylcellulose.\nSodium chloride / sodium hydroxide.\nSaline solution coloring indicator (red).\nAvailable as single mix or multi mix syringes.\nNew gel formulation.",
+    "correct_answer": "b",
+    "a": "2% w/v",
+    "b": "0.5% w/v",
+    "c": "1.5% w/v",
+    "d": "5% w/v"
+  },
+  {
+    "question": "The epidermal turn over time is",
+    "exp": "Epidermal turn over time or skin doubling time includes:- Transit time from basal layer to stratum corneum = 14 days; transit through the stratum corneum/desquamation = 14 days (total = 28 days from basal layer to desquamation. Ref:- Review of Dermatology by Alikhan; pg num:-2",
+    "correct_answer": "b",
+    "a": "14 days",
+    "b": "28 days",
+    "c": "40 days",
+    "d": "None of the above"
+  },
+  {
+    "question": "A 26 year old female patient complains of discoloured teeth. Intra-oral examination reveals generalized intrinsic tetracycline stains. Which of the following is an effective and esthetic treatment in this case?",
+    "exp": "Bleaching tetracycline-stained teeth is difficult, some clinicians advocate intentional endodontic therapy along with the use of an intracoronal nonvital bleaching technique to overcome this problem. Although the esthetic result appears much better than that obtained from external bleaching, this approach involves all the inherent risks otherwise associated with endodontic treatment. External bleaching techniques offer a safer alternative, although they may not be as rapid or effective. \nPatients who have darkly stained teeth always should be informed that although porcelain (or composite) veneers can result in improved esthetics, they may not entirely eliminate or mask extremely dark stains. Because of the limited thickness of the veneers and the absolute necessity of incorporating intrinsic opacity, the realistic translucency or esthetic vitality of veneered teeth may never be comparable with that of natural, unaffected teeth. Full porcelain coverage with all-ceramic crowns may be indicated in some patients with severe discoloration because of the crown’s greater capacity to restore esthetic vitality.\nReference- Sturdevant 7th ed Pg-281",
+    "correct_answer": "d",
+    "a": "External bleaching",
+    "b": "Intracoronal bleaching",
+    "c": "Veneers",
+    "d": "Full coverage crowns"
+  },
+  {
+    "question": "Successional dental lamina is responsible for :",
+    "exp": "From the successional lamina come permanent teeth, which replace the primary teeth except for the permanent molars.",
+    "correct_answer": "b",
+    "a": "Elongation of the Jaw.",
+    "b": "Development of permanent incisors canines and premolars.",
+    "c": "Development of molar tooth only.",
+    "d": "None of the above."
+  },
+  {
+    "question": "Range of OHI is:",
+    "exp": "The Oral Hygiene Index (OHI) was developed in 1960 by John C. Greene and Jack R. Vermillion to classify and assess oral hygiene status.\nTo calculate the OHI, the DI and CI are summed: OHI = DI + CI \nThe DI and CI values range from 0 to 6.\nOHI value ranges from 0 to 12.\n\nEssentials of preventive and community dentistry\nSoben Peter\n5th edition\npage no. 318",
+    "correct_answer": "d",
+    "a": "0-4",
+    "b": "3-Jan",
+    "c": "0-6",
+    "d": "0-12"
+  },
+  {
+    "question": "Highest pH of the given Root end conditioning material is of:",
+    "exp": "citric acid pH=1.\nDoxycycline pH= 1.8\nEDTA pH= 7.3",
+    "correct_answer": "c",
+    "a": "Citric acid.",
+    "b": "Doxycycline.",
+    "c": "EDTA.",
+    "d": "None."
+  },
+  {
+    "question": "Certainly Lethal Dose of fluoride in case of children:",
+    "exp": "The Certainly Lethal Dose(CLD) of fluorides is 32-64 mg per kg of body weight i.e, approximately 2.5-5 gms of fluoride in cases of children and 5-10 gms, one single related dose, in case of adults.",
+    "correct_answer": "c",
+    "a": "1-1.5 grms",
+    "b": "1.5-2.5 grms",
+    "c": "2.5-5 grms",
+    "d": "5-10 grms"
+  },
+  {
+    "question": "Simple retraction of maxillary incisors using maxillary molars as anchorage is an example of:",
+    "exp": "Dental anchorage in which the manner and application of force tend to displace the anchorage unit bodily in the plane of space in which the force is being applied is termed stationary anchorage. If a tooth can be grasped with an appliance in such a manner that any movement requires the tooth to move without any change in its axial inclination, this resistance is considerably greater than a tipping force. A good example of this type of anchorage is the retraction of maxillary incisors, using the first molars as the anchorage unit.",
+    "correct_answer": "c",
+    "a": "Simple anchorage",
+    "b": "Reciprocal anchorage",
+    "c": "Stationary anchorage",
+    "d": "Intermaxillary anchorage"
+  },
+  {
+    "question": "The suckling reflex and infantile swallow normally disappear by the age of:",
+    "exp": "Tongue–to–lower lip apposition is so common in infants that this  posture is usually adopted at rest, and it is frequently possible to gently move the infant’s lip and note that the tongue tip moves with it, almost as if the two were glued together.\nAs the infant matures, there is increasing activation of the elevator muscles of the mandible as the child swallows. As semisolid and eventually solid foods are added to the diet, it is necessary for the child to use the tongue in a more complex way to gather up a bolus, position it along the middle of the tongue, and transport \nit posteriorly.\nReference: Contemporary orthodontics, Proffit 6th ed page no 64",
+    "correct_answer": "a",
+    "a": "First year",
+    "b": "Second year",
+    "c": "Sixth year",
+    "d": "Eight year"
+  },
+  {
+    "question": "Which of the following is not a true statement regarding dentin",
+    "exp": "Option D is incrorrect as 1st convexity from pulp face towards root and 2nd convexity from pulp face towards incisal/occlusal direction.",
+    "correct_answer": "d",
+    "a": "Dentinal tubules are not secretory products of the odontoblast",
+    "b": "Dentinal tubules are the path taken by Odontoblasts",
+    "c": "Dentinal tubules represent path taken by odontoblast from DEJ to pulp",
+    "d": "1st convexity from pulp face towards incisal direction."
+  },
+  {
+    "question": "A 40 year old male patient complains of decayed teeth. Class II cavity preparation was done under rubber dam isolation. Who introduced this method of isolation in dentistry?",
+    "exp": "In 1864, S.C. Barnum, a New York City dentist, introduced the rubber dam into dentistry.​\nReference: Sturdevant’s Art and Science of Operative Dentistry, Mosby, 4th Edition, Page No: 445",
+    "correct_answer": "a",
+    "a": "Sanford Barnum",
+    "b": "S. S. White",
+    "c": "Delous Palmer",
+    "d": "Jones and Reid"
+  },
+  {
+    "question": "A 60 year old male presents with a creamy curd like white patch on the tongue. The probable diagnosis is -",
+    "exp": "creamy curd like white patch on tongue is diagnostic of candidiasis. In lichen planus ,Classic lesion- small polygonal shaped, and red/ violet, flat topped papule. Four Ps- purple polygonal pruritic papule. In histoplasmosis-lesions are erythema nodosum like lesions,erythema multiforme like lesions and non specific lesions appear as papules,pustules and nodules. Candidiasis/ moniliasis Superficial infection of skin and mucous membranes by yeast Candida. albicans. Sometimes systemic spread occurs causing systemic disease. Candida is yeast that produces budding cells, pseudohyphae and hyphae. Most common species: Candida albicans and Candida tropicalis. Sites of carriage: Cutaneous: body orifices and fingers, moist interigenous areas. Gastrointestinal: oral cavity,rectal other pas of GIT yeast forms are present. Vaginal : health vagina colonise yeasts Pathogenic forms: pseudohyphae and hyphae Predisposing factors for Candida infection: Extremes of age Illness Tissue damage diabetes Immunodeficiency Antibiotics Cushings Addisons Hypothyroidism HIV CLinical presentation Cutaneous candidiasis: Flexural candidiasis/ interigo-involves skin folds. Minor erythematous exudates fringed edge and satellite pustules are characteristic. Perleche is candidiasis at corners of mouth, erosio interdigitalis blastonycetia candidiasis of web spaces. Napkin candidiasis Candidal miliria Candidal paronychia- swelling and redness of nail folds Neonatal candidiasis: presents after 6th day as diaper dermatitis or thrush Oral candidiasis: Oral thrush: curry white patches covered by pseudo membrane Candidal leukoplakia Median rhomboid glossitis Angular chelates/perleche Vulvovaginal candidiasis: presents as white discharge curdy white with erythema Candidal balanitis: linear fissures, erythematous areas with circinate borders Chronic mucocutaneous candidiasis systemic candidiasis- esophageal, bronchial type Investigations Direct determination of pseudohyphae and yeasts: KOH Mount and grams stain Culture:saborouse dextrose agar Reynolds braude phenomenon:when Candida grown in human or sheep serum at 37 c for 3 hrs, forms germ tubes. It is positive for Candida albicans and Candida dubiliniensis. Treatment: antifungals azole group of drugs Iadvl textbook of dermatology page 254",
+    "correct_answer": "a",
+    "a": "Candidiasis",
+    "b": "Histoplasmosis",
+    "c": "Lichen planus",
+    "d": "Aspergillosis"
+  },
+  {
+    "question": "Sprue former should be attached to the bulkiest portion of wax because:",
+    "exp": "The sprue former should be attached to the bulkiest part of the wax pattern because of the following reasons:\n\nThis will minimize the effect of released residual stresses by the heat of attaching the sprue.\nIt will ensure that the thinner cross-section of the mold will be filled completely.\nThe melt will always be fluid enough and available until all lesser dimension sections are adequately filled.",
+    "correct_answer": "d",
+    "a": "Minimizes the effect of released residual stresses",
+    "b": "To ensure that thinner cross section of the mold will be filled",
+    "c": "Melt will be fluid enough for all lesser dimension sectors to be adequately filled",
+    "d": "All of the above"
+  },
+  {
+    "question": "Which type of composite is most useful in class V lesions in bruxism patients?",
+    "exp": "The low modulus of elasticity of microfilled composites allow them to flex with tooth and protect the bonding interface. This is most useful in bruxism, clenching and stressful occlusion where flexure forces are high.",
+    "correct_answer": "b",
+    "a": "Packable composites due to increased viscosity",
+    "b": "Microfilled due to low modulus of elasticity",
+    "c": "Macrofilled due to low filler content",
+    "d": "None of the above"
+  },
+  {
+    "question": "Which of the muscles show least EMG activity, when mandible is in centric relation?",
+    "exp": "The anatomic attachments of posterior and middle parts of temporalis, masseter and medial pterygoid muscle are actively involved in holding mandible in its centric relation. Most relaxed muscle out of given options is lateral pterygoid muscle and hence it will show least EMG activity.",
+    "correct_answer": "d",
+    "a": "Posterior fibres of temporalis",
+    "b": "Middle fibres of temporalis",
+    "c": "Medial pterygoid muscle",
+    "d": "Lateral pterygoid muscle"
+  },
+  {
+    "question": "For making temporary restorations, the impression material preferred is:",
+    "exp": "The technique involves making a preoperative impression with elastic impression material. Alginate impression materials may be used and are relatively inexpensive. The preoperative impression may be made with polyvinyl siloxane (PVS) impression material, if additional accuracy, stability and durability are required.\nSturdevant operative dentistry 7th Edition, Page No:120",
+    "correct_answer": "c",
+    "a": "Alginate",
+    "b": "Polyvinyl siloxane",
+    "c": "Both",
+    "d": "None of the above"
+  },
+  {
+    "question": "Who described that P. intermedia is responsible for pregnancy gingivitis?",
+    "exp": "Kornman and Loesche reported that the subgingival flora changes to a more anaerobic flora as pregnancy progresses; the only microorganism that increases significantly during pregnancy is P. intermedia.",
+    "correct_answer": "c",
+    "a": "Loesche",
+    "b": "Kornman",
+    "c": "Both",
+    "d": "None"
+  },
+  {
+    "question": "All of these are true for home bleaching technique, except:",
+    "exp": "HOME BLEACHING TECHNIQUE/NIGHT GUARD BLEACHING\nCommonly used solution for night guard bleaching \n\n10% carbamide peroxide with or without carbopol. \n15% carbamide peroxide.\nHydrogen peroxide (1-10%). \n\nKey concept: \nBleaching would be done only one arch at a time.",
+    "correct_answer": "c",
+    "a": "Dentist prescribed home technique",
+    "b": "It contains 10-15% carbamide peroxide",
+    "c": "Bleaching both arches at one time is preferred",
+    "d": "Patient compliance is needed"
+  },
+  {
+    "question": "Which of the following is the functionally generated occlusal registration in an indirect gold casting technique?",
+    "exp": "An interocclusal record can be made using wax or elastomeric bite registration material of the dynamic occlusion for indirect restorations to minimise occlusal discrepancy.",
+    "correct_answer": "d",
+    "a": "Centric relation",
+    "b": "Anatomic registration",
+    "c": "Registration of the envelope of occlusion",
+    "d": "Static registration of dynamic occlusion"
+  },
+  {
+    "question": "Mature swallow pattern is characterized by all of the following, except:",
+    "exp": "Humans show 2 types of swallow patterns:\n\nInfantile and neonates swallow\nMature/adult swallow.\n\nInfantile swallow  is characterized by:\n\nActive contractions of the lip muscles.\nTongue is placed between the gum pads and tongue tip is brought forward into contact with the lower lip.\nLittle posterior tongue activity /pharyngeal muscle activity.\nTongue-to-lower lip posture adopted by infants at rest.\nContraction of lips and facial muscles helps to stabilize the mandible.\nVigorous mandibular thrust.\n\nPhysiologic transition of swallow begins during the 1st year of life and continues for several years. Mature swallow is seen usually by 4-5 years. Maturation of swallow pattern occurs with the addition of semisolid and solid food to the diet. Increasing activation of the elevator muscles of mandible is seen. When sucking activity stops, a continued transition of swallow leads to acquisition of adult pattern of swallow.\nThis swallow is characterized by:\n\nCessation of lip activity, i.e, lips relaxed.\nPlacement of tongue tip against the palate and behind upper incisors.\nPosterior teeth into occlusion during swallow.\nDownward and forward mandibular growth increases intraoral volume and vertical growth of the alveolar process changes tongue posture.\nMandible stabilized by contraction of muscles of mastication.\n\nRef: Textbook of orthodontics 2nd ed Gurkeerat Singh page no 595,596",
+    "correct_answer": "d",
+    "a": "Relaxation of lips",
+    "b": "Placement of tongue behind the maxillary incisors",
+    "c": "Placement of the mandible until posterior teeth are in contact",
+    "d": "Relaxation of the elevator muscles of mandible"
+  },
+  {
+    "question": "Which of the following materials is not suitable to be used to sharpen a dental instrument?",
+    "exp": "Silicon carbide (SiC) is widely used as an industrial abrasive. It is the most commonly used material for grinding wheels and \"sandpapers,\" as well as for sharpening stones. It is hard enough to cut steel effectively, but not hard enough to sharpen carbide instruments. SiC stones are available in many shapes in coarse and medium grits, but not in fine grits. As a result, they are not as suitable as other materials for final sharpening of dental instruments.\nRef: Sturdevant's art and science of operative dentistry. 4th edition page 317",
+    "correct_answer": "b",
+    "a": "Arkansas stone",
+    "b": "Silicon carbide",
+    "c": "Aluminium oxide",
+    "d": "Diamond"
+  },
+  {
+    "question": "All of the following is true about physical properties of dentin except",
+    "exp": "Non collagenous proteins of dentin are\nDecorin and Biglycans ----Prevents premature mineralization\nDentin Phosphoprotein-----Acidic protein, helps in nucleation and crystal growth\nDentin Sialoprotein-----it is ameloblastin like protein containing 10% sialic acid and helps in crystal growth.",
+    "correct_answer": "d",
+    "a": "Dentin has limited ability to distort and regain its shape",
+    "b": "Inorganic component comprises of plate shaped hydroxyapatite crystals of diameter 35nm and thickness 10 nm",
+    "c": "90% of the organic collagenous component mainly consists of Type 1 collagenous fiber",
+    "d": "Non collagenous protein comprises of amelogenin"
+  },
+  {
+    "question": "Considering the growth of the face in all three planes, growth ceases last in which direction?",
+    "exp": "For the three planes of space in both the maxilla and mandible, there is a definite sequence in which growth is \"completed\". Growth in width is completed first, then growth in length, and finally growth in height. Growth in width of both jaws, including the width of the dental arches, tends to be completed before the adolescent growth spurt and is affected minimally if at all by adolescent growth changes.\nIn both sexes, growth in vertical height of the face continues longer than growth in length, with the late vertical growth primarily in the mandible. Increases in facial height and concomitant eruption of teeth continue throughout life, but the decline to the adult level.\nRef: Contemporary orthodontics 4th ed Proffit, page no 113",
+    "correct_answer": "d",
+    "a": "Anteroposterior",
+    "b": "Sagittal",
+    "c": "Transverse",
+    "d": "Vertical"
+  },
+  {
+    "question": "Triturating a dental amalgam will _____.",
+    "exp": "Triturating (mixing) the amalgam particle with the mercury is intended to result in coating the particles with a surface of mercury and creating the desirable phases in the set amalgam. All of the alloy particle is not dissolved in the mercury, nor is the size significantly reduced.",
+    "correct_answer": "b",
+    "a": "Reduce the size of the alloy particles.",
+    "b": "Coat the alloy particles with mercury.",
+    "c": "Reduce the crystal sizes as they form.",
+    "d": "Dissolve the alloy particles in mercury."
+  },
+  {
+    "question": "If the extension of a cavity from a primary groove towards the cusp tip is more than 2/3 then:",
+    "exp": "If the extension of a cavity from a primary groove towards the cusp tip is",
+    "correct_answer": "c",
+    "a": "No cusp capping.",
+    "b": "Consider capping.",
+    "c": "Cusp capping mandatory.",
+    "d": "None"
+  },
+  {
+    "question": "An otherwise healthy male presents with a creamy curd like white patch on the tongue. The probable diagnosis is –",
+    "exp": "While creamy curd like patches over oral mucosa / tongue are characteristic of oral thrush.\nOral candidiasis (thrush) may be seen in otherwise healthy individuals but the occurance of thrush in such individuals should prompt an investigation for underlying HIV infection.",
+    "correct_answer": "a",
+    "a": "Candidiasis",
+    "b": "Histoplasmosis",
+    "c": "Lichen planus",
+    "d": "Aspergillosis"
+  },
+  {
+    "question": "Over closure of jaws is accentuated muscle activity:",
+    "exp": "Hyperactive mentalis activity and abnormal buccinator activity is seen in class-II division-1 cases.\nOver closure of jaws is associated with accentuated temporatis muscle activity.",
+    "correct_answer": "c",
+    "a": "Buccinator",
+    "b": "Lateral pterygoid",
+    "c": "Temporalis",
+    "d": "medial pterygoid"
+  },
+  {
+    "question": "Provided that the growth pattern of a child is normal, which of the following deciduous molar relation is most likely to remain in an end on molar relation?​",
+    "exp": "Only a modest change in molar relationship can be produced by this combination of differential growth of the jaws and differential forward movement of the lower molar. It must be kept in mind that the changes described here are those that happen to a child experiencing a normal growth pattern. \nThe transition in molar relationship from the mixed to the early permanent dentition are summarized. Note that the transition is usually accompanied by a one-half cusp (3 to 4 mm) relative forward movement of the lower molar, accomplished by a combination of differential growth and tooth movement. A child's initial distal step relationship may change during the transition to an end-to-end (one-half cusp Class II) relationship in the permanent dentition but is not likely to be corrected all the way to Class I.",
+    "correct_answer": "c",
+    "a": "Mesial step",
+    "b": "Flush terminal plane",
+    "c": "Distal step",
+    "d": "None of the above"
+  },
+  {
+    "question": "Basal cell degeneration seen in -",
+    "exp": "Lichen planus is an inflammatory T cell mediated autoimmune disorder affecting skin, hair, nails and mucous membranes. Lichen planus triggers T cell mediated autoimmune damage to basal keratinocytes that manifest as altered self antigens on their surface. Ref Harrison20th edition pg 1256",
+    "correct_answer": "a",
+    "a": "Lichen Planus",
+    "b": "Psoriasis",
+    "c": "pemphigus",
+    "d": "Pemphigoid"
+  },
+  {
+    "question": "Frankel appliance is a:",
+    "exp": "Frankel appliance is a removable myofunctional appliance.",
+    "correct_answer": "a",
+    "a": "Myofunctional appliance",
+    "b": "Removable appliance",
+    "c": "Fixed appliance",
+    "d": "None of the above"
+  },
+  {
+    "question": "An adult patient with a Class II molar relationship and a cephalometric ANB angle of 2 degrees has which type of malocclusion?",
+    "exp": "The molars are Class II but the skeletal relationship described by a normal ANB measurement is normal, so the malocclusion is dental in origin.",
+    "correct_answer": "a",
+    "a": "Class II dental malocclusion",
+    "b": "Class II skeletal malocclusion",
+    "c": "Class I dental malocclusion",
+    "d": "Class II skeletal malocclusion"
+  },
+  {
+    "question": "Among the following first teeth to erupt in the oral cavity is:",
+    "exp": "Eruption timing for\nMandibular central incisor: 6 yrs.\nMandibular lateral incisor and maxillary central incisor: 7-8 yrs.\nMaxillary lateral incisor: 8-9 yrs.",
+    "correct_answer": "b",
+    "a": "Maxillary central incisor",
+    "b": "Mandibular central incisor.",
+    "c": "Maxillary lateral incisor.",
+    "d": "Mandibular lateral incisor."
+  },
+  {
+    "question": "On an OPG evaluation of a child, the following features were noted. \n\n\nCompletion of the roots of the mandibular incisor teeth and near completion of the roots of the maxillary lateral incisors.\nGreat amount of root resorption of the primary canines and molars and root development of their permanent successors. \nApproximately one half of the roots of the mandibular canine and mandibular first premolar have been completed.\nNearly half the root of the upper first premolar was complete. \nSignificant root development of the mandibular second premolar, maxillary canine, and maxillary second premolar.\n \nWhat is the dental age of this patient ?",
+    "exp": "Dental age 10 is characterized by a greater amount of both root resorption of the primary canines and molars, and root development of their permanent successors. At dental age 10, approximately one half of the roots of the mandibular canine and mandibular first premolar have been completed; nearly half the root of the upper first premolar is complete; and there is significant root development of the mandibular second premolar, maxillary canine, and maxillary second premolar. Teeth usually emerge when three fourths of their roots are completed. Thus a signal that a tooth should be appearing in the mouth is root development approaching this level. It takes 2 to 3 years for roots to be completed after a tooth has erupted into occlusion. Another indicator of dental age 10, therefore, would be completion of the roots of the mandibular incisor teeth and near completion of the roots of the maxillary laterals.",
+    "correct_answer": "c",
+    "a": "7 years",
+    "b": "9 years",
+    "c": "10 years",
+    "d": "12 years"
+  },
+  {
+    "question": "An 18 year old male patient is unhappy with his smile. Which is the best modality of treatment to address the chief complaint of this patient?",
+    "exp": "Lateral negative space is the buccal corridor between the posterior teeth and the corner of the mouth during smiling. Orthodontists refer to buccal corridors as “negative” spaces to be eliminated by transverse maxillary expansion.\nExcessively wide buccal corridors are unesthetic, and orthodontists have noted that widening the maxillary arch can improve the appearance of the smile if cheek drape is significantly wider than the dental arch.",
+    "correct_answer": "b",
+    "a": "Crown lengthening",
+    "b": "Arch expansion",
+    "c": "Lip lengthening",
+    "d": "Mandibular arch contraction"
+  },
+  {
+    "question": "Recording centric relation is important for all of the following reasons except:",
+    "exp": "Centric Relation: “The maxillomandibular relationship in which the condyles articulate with the thinnest avascular portion of their respective discs with the complex in the anterior-superior position against the slopes of the articular eminences. This position is independent of tooth contact. This position is clinically discernible when the mandible is directed superior and anteriorly. It is restricted to a purely rotary movement about the transverse horizontal axis” (GPT-5) (most accepted definition). Centric Occlusion: It is the maximum intercuspation between the upper and lower teeth. The latest terminology for centric occlusion is inter-cuspal position (ICP) or maximal intercuspal position.\nKey Concept:\n​Centric relation serves as a reference point and is used as a starting point for developing occlusion. In  natural dentition centric relation is a little behind the centric occlusion.",
+    "correct_answer": "d",
+    "a": "Its required for stability of denture",
+    "b": "It’s a starting point for developing occlusion",
+    "c": "It serves as a reference point",
+    "d": "Centric relation should always coincide with centric occlusion in natural dentition"
+  },
+  {
+    "question": "Which of the following statements is false regarding overdentures",
+    "exp": "Scrupulous hygiene accompanied by biannual professional monitoring is mandatory to ensure continued abutment health.",
+    "correct_answer": "c",
+    "a": "Biting force and neuromuscular control of patients is better than complete denture patients",
+    "b": "Stability and retention are enhanced",
+    "c": "Requires simple oral hygiene procedures",
+    "d": "Gives immense psychological support to the patient"
+  },
+  {
+    "question": "Epidemiology is primarily concerned with the:",
+    "exp": "Epidemiology: \nEpidemiology is defined as the study of the distribution and determinants of health related states or events in specified populations, and the application of this study to the control of health problems. - John M. Last\nSoben Peter \nEssentials of preventive and community dentistry \n4th edition",
+    "correct_answer": "b",
+    "a": "Identification of the agent causing disease in the host",
+    "b": "Occurrence and distribution of disease in the population",
+    "c": "Predisposing factors to disease",
+    "d": "Relationship between organisms and their environment"
+  },
+  {
+    "question": "Function of the maxillary sinus is:",
+    "exp": "Functional Importance and Clinical Considerations\nMany functions are attributed to maxillary sinus. Being an air space it lessens the weight of skull, gives resonance to the voice and protects the skull against mechanical shock. It warms and moistens the inspired air. The lysozyme it produces is bactericidal and thus contributes to the defense against bacterial infections.",
+    "correct_answer": "d",
+    "a": "Protects the skull against mechanical shock.",
+    "b": "Defence against bacterial infection.",
+    "c": "It warms and moistens the inspired air.",
+    "d": "All of the Above."
+  },
+  {
+    "question": "Approximately how many enamel rods will be present in a maxillary molar?",
+    "exp": "The number of enamel rods ranges from 5 million in Lateral incisor and 12 million in upper 1st molar.",
+    "correct_answer": "d",
+    "a": "5 million",
+    "b": "7 million",
+    "c": "9 million",
+    "d": "12 million"
+  },
+  {
+    "question": "An 8 year old male patient complains of food lodgement with a history of previous restoration of the same tooth. Intra-oral examination reveals fractured Class II amalgam restoration with mandibular molar. Which of the following is not responsible for the fracture of restoration?",
+    "exp": "Moisture contamination of an amalgam restoration can promote failure. If zinc is present in the alloy, it will react with water, and hydrogen gas will be formed. As this gas builds up within the amalgam, a significant delayed expansion  can  occur  and  may  cause  protrusion  of  the amalgam  from  the  cavity  preparation,  which  enhances the possibility of fracture at the margins. If the restoration is improperly finished by the dentist, a thin ledge of amalgam may be left that extends slightly over the enamel at the margins. These thin edges of such a brittle material cannot support the forces of mastication. In time they fracture, leaving an opening at the margins. Poor cavity design resulting in an insufficient bulk of material across the isthmus can lead to failure of even a high-strength alloy.\nUnlike a resin matrix composite, amalgam gains strength slowly over the first 24 hours. Premature loading can result in minute fractures that are not apparent for weeks or even months. The use of a rapid-setting amalgam with a high 1-hour compressive  strength  should  be  considered  during  the treatment  of  a  pediatric  patient,  in  whom  compliance with instructions to refrain from biting down hard on the freshly placed amalgam is in question.",
+    "correct_answer": "b",
+    "a": "Poor cavity design resulting in an insufficient bulk of material across the isthmus can lead to failure of even a high-strength alloy",
+    "b": "Avoiding moisture contamination of amalgam",
+    "c": "Non-compliance of the child with instructions to refrain from biting down hard on the freshly placed amalgam",
+    "d": "Thin edges of restoration"
+  },
+  {
+    "question": "In dentifrices, concentration of fluoride is:",
+    "exp": "Topical fluoride products can be divided into 2 broad categories:\n\nProfessionally applied products\n\tProfessionally applied fluoride products are those medicaments typically dispensed by dental professionals in the dental office and usually involve the use of high fluoride concentration products, ranging from 5000 and 19000 ppm, which is equivalent to 5-19 mgF/ml.\nSelf-applied products\n\tSelf-applied fluoride products are usually bought and dispensed by the individual patient, but at the recommendation of dental personnel. These products include fluoride dentifrices, mouthrinses and gels and typically are low fluoride concentration products ranging from 200 to 1000 ppm or 0.2 -1.0 mg fluoride/ml.\n\nEssentials of preventive and community dentistry\nSoben Peter\n5th edition\npage no. 252",
+    "correct_answer": "c",
+    "a": "800 ppm",
+    "b": "2000 ppm",
+    "c": "1000 ppm",
+    "d": "600 ppm"
+  },
+  {
+    "question": "Parents  of a 7 year old girl are concerned about the spacing between her front teeth. She has a habit of thumb sucking till date. Intra Oral Findings are skeletal Class I relation, overjet present & spacing in the anterior teeth. This child is expected to show which type of swallowing pattern",
+    "exp": "The mature or adult swallow pattern appears in some normal children as early as age 3 but is not present in the majority until about age 6 and is never achieved in 10% to 15% of a typical population. \nTongue thrust swallowing in older patients superficially resembles the infantile swallow and sometimes children or adults who place the tongue between the anterior teeth are spoken of as having a retained infantile swallow. This is clearly incorrect. Only brain damaged children retain a truly infantile swallow in which the posterior part of the tongue has little or no role .Because coordinated movements of the posterior tongue and elevation of the mandible tend to develop before protrusion of the tongue tip between the incisor teeth disappears, what is called “tongue thrusting” in young children is often a normal transitional stage in swallowing. During the transition from an infantile to a mature swallow, a child can be expected to pass through a stage in which the swallow is characterized by muscular activity to bring the lips together, separation of the posterior teeth, and forward protrusion of the tongue between the teeth. This is also a description of the classic tongue thrust swallow. A delay in the normal swallow transition can be expected when a child has a sucking habit.",
+    "correct_answer": "c",
+    "a": "Retained infantile swallow",
+    "b": "Mature or adult swallow",
+    "c": "Classic tongue thrust swallow",
+    "d": "Complex tongue thrust swallow"
+  },
+  {
+    "question": "Which of the following are the most important proteinases involved in destruction of the periodontal tissues?",
+    "exp": "Matrix metalloproteinases are the most important proteinases involved in the destruction of periodontal tissues.",
+    "correct_answer": "b",
+    "a": "Hylauronidase",
+    "b": "Matrix metalloproteinases",
+    "c": "Glucuronidase",
+    "d": "Serine proteinases"
+  },
+  {
+    "question": "Parents of a 6 month old baby are worried about the swollen gums of their child. The baby seems to have a loss of appetite and there is increased drooling. The maximum number of topical lignocaine application that can be used in this situation is?",
+    "exp": "Inflammation of the gingival tissues before complete emergence of the crown may cause a temporary painful condition that subsides within a few days. The surgical removal of the tissue covering the tooth to facilitate eruption is not indicated. If the child is having extreme difficulty, the application of a nonirritating topical anesthetic may bring temporary relief. The parent can apply the anesthetic to the affected tissue over the erupting tooth three or four times a day. Several low-dose products specifically formulated for infants are available without prescription. Caution must be exercised, however, when one is prescribing topical anesthetics, especially for infants, because systemic absorption of the anesthetic agent is rapid, and toxic doses can occur if the product is misused. The parent must clearly understand the importance of using the drug only as directed. The eruption process may be hastened if the child is allowed to chew on a piece of toast or a clean teething object.",
+    "correct_answer": "c",
+    "a": "Once a day",
+    "b": "Twice a day",
+    "c": "Three or four times a day.",
+    "d": "Topical lignocaine cannot be used."
+  },
+  {
+    "question": "Passivating alloys are",
+    "exp": "A thin surface oxide forms on chromium, which is a good example of a passivating metal. The most common example is stainless steel, which contains sufficient amounts of chromium added to iron and its alloys to passivate the alloy.\nTitanium (Ti) also forms a passivating titanium oxide film, which is of interest, since both commercially pure Ti and alloys in which Ti is a major component are used for a variety of dental applications, such as cast restorations, orthodontic wires, endodontic instruments and implants.\nPhillips 12th edition page 45",
+    "correct_answer": "a",
+    "a": "Cr, Al, Ti",
+    "b": "Cr, Mo, Ti",
+    "c": "Cr, Fe, Mo",
+    "d": "Cr, Gold, Ti"
+  },
+  {
+    "question": "Orthodontic closure of a midline diastema in a patient with thick maxillary frenum:",
+    "exp": "Orthodontic closure of a midline diastema is accomplished prior to the periodontal surgery. If a frenectomy is performed prior to orthodontic treatment, it is possible that scar tissue could form in the area, which may impede orthodontic tooth movement.",
+    "correct_answer": "a",
+    "a": "Is accomplished prior to the frenum surgery",
+    "b": "Is accomplished after the frenum surgery",
+    "c": "After orthodontic closure, frenum surgery is typically not indicated",
+    "d": "After frenum surgery, orthodontic closure is typically not indicated"
+  },
+  {
+    "question": "Water tree phenomenon is seen in",
+    "exp": "Water tree phenomenon is microscopic appearance in cured layer of dentin adhesive due to incomplete water evaporation. Seen in 7th generation Dentin Bonding Agent.",
+    "correct_answer": "d",
+    "a": "Generation 1 DBA",
+    "b": "Generation 4 DBA",
+    "c": "Generation 6 DBA",
+    "d": "Generation 7 DBA"
+  },
+  {
+    "question": "The various habits of the lips can be divided into following, except:",
+    "exp": "The various habits of the lips can be divided into following:\n\nLip sucking \nLip thrust\nLip insuﬃciency",
+    "correct_answer": "d",
+    "a": "Lip sucking",
+    "b": "Lip thrust",
+    "c": "Lip insufficiency",
+    "d": "None of the above"
+  },
+  {
+    "question": "All of the following are effects seen when mercury phase exceeds the volume limit EXCEPT?",
+    "exp": "The mercury phase is the weakest phase in the product mass, and when it exceeds a certain volume limit, there will be a drastic drop in the strength and hardness properties of amalgam, in addition to increase in flow and creep of the restoration.\nReference: Marzouk Operative dentistry, pg-106",
+    "correct_answer": "c",
+    "a": "Decrease in strength",
+    "b": "Decrease in hardness",
+    "c": "Decrease in flow",
+    "d": "Increase in creep"
+  },
+  {
+    "question": "Pulpotomy is not indicated in-",
+    "exp": "If the patient is seen within an hour or two after the injury, if the vital exposure is small, and if  suﬃcient crown remains to retain a temporary restoration to support the capping material and  prevent the ingress of oral ﬂuids, the treatment of choice is direct pulp capping.\n If the pulp exposure in  a traumatized, immature permanent (open apex) tooth is large, if even a small pulp exposure exists  and the patient did not seek treatment until several hours or days after the injury, or if there is  insuﬃcient crown remaining to hold a temporary restoration, the immediate treatment of choice is a  shallow pulpotomy or a conventional pulpotomy. \nA shallow or partial pulpotomy is preferable if  coronal pulp inﬂammation is not widespread and if a deeper access opening is not needed to help  retain the coronal restoration.\n Pulpotomy is also indicated for immature permanent teeth if necrotic  pulp tissue is evident at the exposure site with inﬂammation of the underlying coronal tissue, but a  conventional or cervical pulpotomy would be required. \nYet another indication is trauma to a more  mature permanent (closed apex) tooth that has caused both a pulp exposure and a root fracture. In  addition, a shallow pulpotomy may be the treatment of choice for a complicated fracture of a tooth  with a closed apex when deﬁnitive treatment can be provided soon after the injury.",
+    "correct_answer": "a",
+    "a": "Small pulp exposure since 1 hour",
+    "b": "Pulp exposure in permanent tooth with open apex",
+    "c": "Pulp exposure in permanent tooth with closed apex treated immediately after injury",
+    "d": "Insufficient crown structure remaining"
+  },
+  {
+    "question": "A child of 5 year age reported to the clinic with fracture of deciduous incisor that is involving the pulp, it is considered as",
+    "exp": "Trauma to primary teeth is included in Ellis class 9 fracture.",
+    "correct_answer": "d",
+    "a": "Ellis class 1",
+    "b": "Ellis class 2",
+    "c": "Ellis class 3",
+    "d": "Ellis class 9"
+  },
+  {
+    "question": "How long before obturation should the calcium hydroxide paste be allowed to remain in canal, if the apexiﬁcation of open apex is intended?",
+    "exp": "As a general rule, the treatment paste is allowed to remain for 6 months. The root canal is then reopened to determine whether the tooth is ready for a conventional gutta-percha ﬁlling, as determined by the presence of a “positive stop” when the apical area is probed with a ﬁle. Often, there is also radiographic evidence of apical closure. \nFrank has described four successful results of apexiﬁcation treatment:\n\nContinued closure of the canal and apex to a normal appearance.\nA dome-shaped apical closure with the canal retaining a blunderbuss appearance.\nNo apparent radiographic change, but a positive stop in the apical area.\nA positive stop and radiographic evidence of a barrier coronal to the anatomic apex of the tooth.",
+    "correct_answer": "d",
+    "a": "2 weeks",
+    "b": "4 weeks",
+    "c": "3 months",
+    "d": "6 months"
+  },
+  {
+    "question": "Ideal media to transport the avulsed tooth is:",
+    "exp": "IDEAL media to transport avulsed tooth is → in SOCKET \nNATURAL media → MILK (low fat) is the best media for storage of avulsed tooth.",
+    "correct_answer": "a",
+    "a": "Socket.",
+    "b": "Milk",
+    "c": "Water.",
+    "d": "Saline."
+  },
+  {
+    "question": "How much is the safely tolerated value of fluoride (mg F/Kg)",
+    "exp": "Certainly lethal dose (CLD) - 32-64 mg F /Kg body weight\nSafely tolerated dose (STD) - 8-16 mg F / kg body weight (1/4th of CLD)\n\nAlso note these two important values \n\nProbable toxic dose (PTD)- 2mg F/ Kg body weight\nMinimum toxic dose (MTD)- 5-6 mg F/ Kg body weight.",
+    "correct_answer": "c",
+    "a": "4-Feb",
+    "b": "8-Apr",
+    "c": "16-Aug",
+    "d": "32-64"
+  },
+  {
+    "question": "Defective neutrophil function is seen in all except:",
+    "exp": "Severe periodontitis occurs in patients with neutrophil defects.\nDefective neutrophil function is seen in: \n\nPapillon Lefeure syndrome.\nChediak Higashi syndrome.\nJuvenile periodontitis.\nNeutropenia\nAgranulocytosis\nDiabetes",
+    "correct_answer": "d",
+    "a": "Juvenile periodontitis",
+    "b": "Diabetes",
+    "c": "Papillon lefeure syndrome.",
+    "d": "Gingivitis"
+  },
+  {
+    "question": "Shag Carpet appearance is associated with",
+    "exp": "Microscopic appearance of substrate dentin and etchant is known as Shag Carpet Appearance.",
+    "correct_answer": "b",
+    "a": "MTA",
+    "b": "Dentin Bonding agent",
+    "c": "Amalgam",
+    "d": "Composite"
+  },
+  {
+    "question": "Maryland bridge was first developed by:",
+    "exp": "Based on the work of Tanaka et al. on pitting corrosion for retaining acrylic resin facings and the metal etching studies of Dunn and Reisbick, Thompson and Livaditis at the University of Maryland developed a technique for the electrolytic etching of Ni-Cr and Cr-Co alloys.",
+    "correct_answer": "a",
+    "a": "Thompson",
+    "b": "Dunn",
+    "c": "Tanaka",
+    "d": "Rochette"
+  },
+  {
+    "question": "Articulator based on Theory of an equilateral triangle is:",
+    "exp": "Bonwill's theory articulators \n• This articulator was designed by WGA Bonwill.\n• According to the Bonwill's theory of occlusion, the teeth move in relation to each other as guided by the condylar and the incisal guidances.\n• Bonwill's theory is also known as the Theory of equilateral triangle, according to which, the distance between the condyles is equal to the distance between the condyle and the midpoint of the mandibular incisors (incisal point).",
+    "correct_answer": "a",
+    "a": "Bonwill's theory articulator.",
+    "b": "Conical theory articulator.",
+    "c": "Spherical theory articulator.",
+    "d": "None"
+  },
+  {
+    "question": "What is the treatment in a child having laterally luxated teeth which are not in occlusion?",
+    "exp": "Depends on the severity, luxated teeth will come to their original position, if the trauma/ impact is of less severe. \nRepositioning and splinting can be done, if the teeth don’t come to its original position.",
+    "correct_answer": "a",
+    "a": "Wait and watch",
+    "b": "Grind the opposite teeth",
+    "c": "Extraction of that tooth",
+    "d": "Immediate repositioning of the tooth"
+  },
+  {
+    "question": "The remnants of Hertwig's epithelial root sheath is known as:",
+    "exp": "When root dentin formation is completed, this portion of the basement membrane also disintegrates, as does the entire HERS. After this disintegration of the root sheath, its cells may become the epithelial rests of Malassez. These groups of epithelial cells become located in the mature periodontal ligament and can become cystic, presenting future problems.",
+    "correct_answer": "d",
+    "a": "Epithelial pearls.",
+    "b": "Epithelial knots.",
+    "c": "Epithelial island.",
+    "d": "Epithelial cell rests."
+  },
+  {
+    "question": "ADA specification number for gypsum product is:",
+    "exp": "ADA Specification No. 25 classifies five types of gypsum products, with the property requirement for each type.",
+    "correct_answer": "b",
+    "a": "20",
+    "b": "25",
+    "c": "15",
+    "d": "7"
+  },
+  {
+    "question": "A 25 year old female comes to OPD with history of spots, red bumps that are located principally on the proximal cheeks, central chin, nose and central forehead. It gets aggravated on sun exposure. On examination, telangiectasia is seen on cheeks. What is the most probable cause ?",
+    "exp": "The given clinical scenario is of Rosacea as it gets aggravated on exposure to sunlight, redness seen on face convexities and telangiectasia Rosacea has 4 subtypes : Subtype 1: Erythematotelangiectatic rosacea (ETTR). Subtype 2: Papulopustular rosacea (PPR). Subtype 3: Phymatous rosacea (PR). Subtype 4: Ocular rosacea (OR). In SLE, rash spares Nasolabial fold",
+    "correct_answer": "d",
+    "a": "Polymorphic light eruption",
+    "b": "SLE",
+    "c": "Acne vulgaris",
+    "d": "Rosacea"
+  },
+  {
+    "question": "Vertuccis type III canal configuration is represented as",
+    "exp": "Type I…1; type II….2-1; Type III 1-2-1; type IV …2; type V..1-2, Type vi…2-1-2, type VII..1-2-1-2; type VIII…3",
+    "correct_answer": "a",
+    "a": "1/2/2001",
+    "b": "2/1/2002",
+    "c": "1-Feb",
+    "d": "1-2-1-2"
+  },
+  {
+    "question": "Which of the following is false regarding conventional immediate dentures (CID)",
+    "exp": "As conventional immediate denture is intended as definitive prosthesis, esthetics once achieved cannot be altered. There is no second set where changes can be made.",
+    "correct_answer": "c",
+    "a": "It is intended as definitive or long term prosthesis",
+    "b": "Generally indicated when only anterior teeth are present",
+    "c": "Esthetics of CID can be altered during fabrication of second denture",
+    "d": "It is indicated when two extraction visits are feasible."
+  },
+  {
+    "question": "During an emergency dental visit in which a tooth is to be extracted due to extensive pulpal involvement, a moderately mentally challenged 5-year-old child becomes physically combative. The parents are unable to calm the child. What should the dentist do?",
+    "exp": "For any child patient, it is imperative to discuss any kind of physical restraint with the parent to obtain an informed consent. An informed consent includes recommended treatment, reasonable alternatives to that treatment, and the risk of no treatment. If the dentist wants to use a firm voice control, it is recommended that a discussion take place beforehand, as well.",
+    "correct_answer": "a",
+    "a": "Discuss the situation with the parents.",
+    "b": "Force the nitrous oxide nosepiece over the child’s mouth and nose.",
+    "c": "Use the hand over mouth exercise (HOME).",
+    "d": "Use a firm voice control."
+  },
+  {
+    "question": "More than normal posterior angle indicate:",
+    "exp": "Rakosi- Jarabak analysis\nThe sum of  posterior angles i.e. the cranial base (N–S–Ar), articular (S–Ar–Go), and gonial angles (Ar–Go–Me)> 396 degrees indicates clockwise direction of growth i.e. vertical growth.\nThe sum of  posterior angles i.e. the cranial base (N–S–Ar), articular (S–Ar–Go), and gonial angles (Ar–Go–Me)< 396 degrees indicates anticlockwise direction of growth i.e. horizontal growth.",
+    "correct_answer": "b",
+    "a": "Horizontal growth",
+    "b": "Vertical growth",
+    "c": "Sagittal growth",
+    "d": "No significance"
+  },
+  {
+    "question": "Cephalometrics is useful in:",
+    "exp": "USES OF CEPHALOGRAMS\nCephalometrics has established itself as one of the pillars of comprehensive orthodontic diagnosis. It is also a valuable tool in treatment planning and follow up of patients undergoing orthodontic treatment.\nThe following are some of the applications of cephalometrics in orthodontics,\n\nCephalometrics helps in orthodontic diagnosis by enabling the study of skeletal, dental and soft tissue structures of the cranio-facial region.\nIt helps in classification of the skeletal and dental abnormalities and also helps in establishing facial type.\nCephalometrics helps in planning treatment for an individual.\nIt helps in evaluation of the treatment results by quantifying the changes brought about by treatment.\nCephalometrics helps in predicting the growth related changes and changes associated with surgical treatment.\nCephalometrics is a valuable aid in research work involving the cranio-dento facial region.\n\nRef: Bhalaji orthodontics 5th ed page no 190",
+    "correct_answer": "c",
+    "a": "Treatment of malocclusion",
+    "b": "Diagnosis and case study",
+    "c": "Diagnosis and treatment plan",
+    "d": "All of the above"
+  },
+  {
+    "question": "Who developed the complete pulpectomy technique for primary molars?",
+    "exp": "Starkey developed the complete pulpectomy technique for primary molars.",
+    "correct_answer": "b",
+    "a": "Pinkham",
+    "b": "Starkey",
+    "c": "McDonald",
+    "d": "Finn"
+  },
+  {
+    "question": "According to Schilder, mechanical objective of cleaning and shaping is/are:",
+    "exp": "Schilder’s Mechanical Objectives of Cleaning and Shaping:\n\nThe root canal preparation should develop a continuously tapering cone.\nMaking the preparation in multiple planes which introduces the concept of “flow”.\nMaking the canal narrower apically and widest coronally.\nAvoid transportation of the foramen.\nKeep the apical opening as small as possible.",
+    "correct_answer": "d",
+    "a": "Canal should continuously taper",
+    "b": "Canal should be prepared in multiple plane",
+    "c": "Apical construction should be as small as possible",
+    "d": "All of the above"
+  },
+  {
+    "question": "Butt joint is seen in:",
+    "exp": "Similarly gap joint at CEJ is seen in 10% of cases.",
+    "correct_answer": "d",
+    "a": "80%",
+    "b": "50%",
+    "c": "20%",
+    "d": "30%"
+  },
+  {
+    "question": "The integration of the fluoride-releasing capability of glass ionomers with the durability of resin composites is seen in:",
+    "exp": "Compomer is a polyacid-modiﬁed composite made by incorporating glass particles of GIC in water-free polyacid liquid monomer with appropriate initiator. \nThe rationale for using this material is the integration of the ﬂuoride-releasing capability of glass ionomers with the durability of resin composites. \nCompomers possess properties distinctly diﬀerent from those of resin composites and glass ionomers.\n\n \nRef: Phillip’s Science of Dental Materials ed 12 pg 328",
+    "correct_answer": "b",
+    "a": "Cermet",
+    "b": "Compomer",
+    "c": "Hybrid ionomer",
+    "d": "All of the above"
+  },
+  {
+    "question": "Mandibular movement resulting from occlusal contacts of the teeth from retruded contact position (CRC) to intercuspal position (slide in centric) may show all except one of the following directional components when viewed only in the horizontal plane. Which is the exception?",
+    "exp": "Vertical component not seen on horizontal tracing.",
+    "correct_answer": "a",
+    "a": "Vertical component.",
+    "b": "Horizontal component.",
+    "c": "Lateral component.",
+    "d": "Protrusive component."
+  },
+  {
+    "question": "In orthodontic treatment, in order to avoid injuries to the\ntissues, the forces applied generally should not exceed:",
+    "exp": "It has been stated by Oppenheim and Schwarz, a result of their experiments, that optimum orthodontic force would be equivalent to the capillary pulse pressure or 20–26 g/cm2 of root surface. \nWith this light force, tooth movement would be by direct osteoclastic activity in the area of greatest pressure; undermining resorption would not occur. \nThe optimum force should be one that moves the tooth most rapidly in the desired attitude and direction with the least tissue damage and the slightest amount of pain.",
+    "correct_answer": "a",
+    "a": "Capillary blood pressure",
+    "b": "Diastolic arterial blood pressure",
+    "c": "Masticatory forces",
+    "d": "Systolic arterial blood pressure"
+  },
+  {
+    "question": "You have a patient who has a large number of cervical restorations made of resin-modified glass ionomer. The patient’s restorations and teeth were recently cleaned with an ultrasonic scaler. What should you be concerned about?",
+    "exp": "The creation of a rough restoration surface by abrasion, erosion, air polishing, or ultrasonic instrumentation has been associated with increased biofilm formation. The restorations could be repolished or coated with a surface sealant (liquid polish) to rectify the roughening of the surfaces. The restorations should be monitored periodically because clinical studies have not clearly demonstrated that fluoride- releasing dental biomaterials significantly reduce the incidence of secondary caries, and because secondary caries most commonly occur at the gingival margin of restorations.",
+    "correct_answer": "b",
+    "a": "Tooth cement adhesion issue",
+    "b": "Biofilm formation",
+    "c": "Exposure of dentinal tubules",
+    "d": "None of the above"
+  },
+  {
+    "question": "Colorimetric caries activity test was developed by?",
+    "exp": "LACTOBACILLUS COLONY COUNT TEST \nThis caries activity test was introduced by Hadley in 1933. \nCOLORIMETRIC SNYDER TEST \nSnyder devised this Colorimetric caries activity test in 1951.\nTHE SWAB TEST \nGrainger et al developed this test in 1965. It has an advantage over other tests in that no collection of saliva is necessary. So it is valuable in evaluating caries activity in very young children. \nORA TEST \nThis test was developed by Rosenberg et al in 1989 for estimating oral microbial levels.\nEssentials of preventive and community dentistry \nSoben Peter \n5th edition",
+    "correct_answer": "a",
+    "a": "Snyder",
+    "b": "Hadley",
+    "c": "Grainger",
+    "d": "Rosenberg"
+  },
+  {
+    "question": "A thicker rubber dam is recommended for……………cavity",
+    "exp": "A thicker dam is more effective in retracting tissue and more resistant to tearing; it is especially recommended for isolating Class V lesions in conjunction with a cervical retainer",
+    "correct_answer": "d",
+    "a": "Class 1",
+    "b": "Class 2",
+    "c": "Class 4",
+    "d": "Class 5"
+  },
+  {
+    "question": "A male 25 years old presents to the dental clinic with a black spot. He also gives the history of previous dental treatments of other teeth as well and wants gold to be filled in his tooth. On examination, it is revealed that 16 no. tooth has pit and fissure caries. Which preparation is used for retention in this restoration?",
+    "exp": "Skirts.\n  Skirts are preparation features used in cast gold restorations that extend the preparation around some, if not all, of the line angles of the tooth. When properly prepared, skirts provide additional, opposing vertical walls that increase retention of the restoration. The placement of skirts also enables increased resistance to fracture by allowing the envelopment of the remaining compromised tooth structure with the restorative material.\nSturdevant operative dentistry  7th  E D I T I O N, Page No:131",
+    "correct_answer": "d",
+    "a": "Vertically oriented grooves",
+    "b": "Horizontally oriented grooves",
+    "c": "Coves",
+    "d": "Skirts"
+  },
+  {
+    "question": "Which of the following factors of balanced occlusion is given by the patient?",
+    "exp": "Condylar guidance\nDefinition: The mechanical form located in the upper posterior region of an articulator that controls movement of its mobile member (GPT8).\nCondylar guide inclination: The angle formed by the inclination of a condylar guide control surface of an articulator and a specified reference plane (GPT8).\n\nThis is the mandibular guidance generated by the condyles traversing the contours of the glenoid fossa.\nIt is duplicated in the articulator. The extent of duplication depends on the articulator’s capability, whether it is semi-adjustable or fully adjustable.\nProtrusive condylar guidance is obtained using protrusive records,while the lateral condylar guidance is obtained using Hanau’s formula or lateral records \nIt is designated as an inclination or angle – condylar guidance angle or inclination – and is expressed in degrees.\nThis is the only factor that is obtained from the patient and is not under the dentist’s control.\nA shallow condylar guidance will cause less posterior tooth separation in protrusion and requires teeth with shorter cusps and flatter fossa to achieve balanced occlusion, than a steep guidance.\n\nKey Concept:\nOut of the ﬁve factors of balanced occlusion, only condylar guidance is recorded from the patient by the means of protrusive records.",
+    "correct_answer": "a",
+    "a": "Condylar guidance",
+    "b": "Incisal guidance",
+    "c": "Inclination of the cusps",
+    "d": "Orientation of the occlusal plane"
+  },
+  {
+    "question": "A 25 year old female patient is unhappy with her smile. Which of the following could be the reason for the patient’s chief complaint?",
+    "exp": "The smile arc is defined as the contour of the incisal edges of the maxillary anterior teeth relative to the curvature of the lower lip during a social smile. For best appearance, the contour of these teeth should match that of the lower lip. If the lip and dental contours match, they are said to be consonant. In a “nonconsonant” smile arc, the maxillary incisal edges are either flat or reversed relative to the curvature of the lower lip. A flattened smile arc is less attractive in both males and females.",
+    "correct_answer": "a",
+    "a": "Reverse smile arc",
+    "b": "Narrow buccal corridor",
+    "c": "Roll of esthetic line",
+    "d": "Both 1 and 3"
+  },
+  {
+    "question": "What is primary G.P. point:",
+    "exp": "The primary G.P. point used to seal the canal is called Master point or primary emulsion.",
+    "correct_answer": "a",
+    "a": "Master point",
+    "b": "Paper point",
+    "c": "Initial file taken for working length determination.",
+    "d": "None of the above."
+  },
+  {
+    "question": "All of the following belongs to gene family of desmosomal protein except :",
+    "exp": "Clathrin doesn't belong to gene family of desmosomal protein Desmosomal protein Gene family are Cadherin Plakin Armadillo Eg : Desmoglein in pemphigus Desmocollin Desmoplakin Plakoglobin Plakophilin",
+    "correct_answer": "b",
+    "a": "Cadherin",
+    "b": "Clathrin",
+    "c": "Plakin",
+    "d": "Armadillo"
+  },
+  {
+    "question": "Substances such as substance P, 5-hydroxytryptamine, vasoactive intestinal peptide, somatostatin, and prostaglandins, as well as acetylcholine and norepinephrine function as:",
+    "exp": "Recently a great deal of information has been reported regarding the types of potential neurotransmitters that are present in the nerves of the dental pulp. Substances such as substance P, 5-hydroxytryptamine, vasoactive intestinal peptide, somatostatin, and prostaglandins, as well as acetyl-choline and norepinephrine have been found throughout the pulp. The majority of these putative transmitters have been shown to affect vascular tone and subsequently modify the excitability of the nerve endings",
+    "correct_answer": "c",
+    "a": "Modify excitability of nerve ending",
+    "b": "Affect vascular tone",
+    "c": "Both",
+    "d": "None"
+  },
+  {
+    "question": "Agar is prepared from:",
+    "exp": "Agar, a polysaccharide extracted from certain types of seaweed, is the main active ingredient in the material, while water is the major constituent in the agar impression material.\nReference: PHILLIPS’ SCIENCE OF DENTAL MATERIALS, 12th ed page no 170",
+    "correct_answer": "c",
+    "a": "Bullock heart",
+    "b": "Chemicals",
+    "c": "Seaweed",
+    "d": "Chick cells"
+  },
+  {
+    "question": "Neurological menifestations of fluorosis occur , when the duration of ingestion is:",
+    "exp": "The fluoride dosage necessary to produce pathological skeletal fluorosis is estimated to be 20-80 mg/day for a period of 10 to 20 years. In India, it is most commonly seen in Punjab. Neurological Manifestations of fluorosis occur if the duration of ingestion is more than 20 years.",
+    "correct_answer": "d",
+    "a": "10 years",
+    "b": "15 years",
+    "c": "20 years",
+    "d": "25 years."
+  },
+  {
+    "question": "Pure gold has a density of 19.3 g/cm3. The apparent density of the direct filling gold restoration after condensation is most often:",
+    "exp": "The maximal density of gold is 19.3 g/cm3. The density values shown in Table indicates the presence of voids in all direct gold restorations. Apparently, voids are inevitable, but they should be kept to a minimum to achieve the maximal strength attainable.",
+    "correct_answer": "c",
+    "a": "Equal to 19.3 g/cm3",
+    "b": "More than 19.3 g/cm3",
+    "c": "Less than 19.3 g/cm3",
+    "d": "Can be more or less than 19.3 g/cm3"
+  },
+  {
+    "question": "The temperature (in °F) of the mixing slab for silicate cements should be",
+    "exp": "Mixing Silicate Cement:\nStarting with the large segment, the powder is incorporated in the liquid one segment at a time, using the spatula in a rapid folding manner and using light pressure. Each segment is mixed only until wet throughout and the next segment is then immediately added. Since the gel structure is almost completely formed after 1 minute, the total mixing time should not exceed 60 seconds. The normal setting time of silicate cement is between 3 and 8 minutes. The only safe way to maintain and prolong the setting reaction is to lower the temperature of the mixing slab. Slabs are usually cooled between 65º and 76º F for mixing, if this is not below the point where moisture condenses on the slab. To avoid disturbing the gel, the mix must be completed in 1 minute, so the reaction will occur when the material is confined and conformed in the cavity preparation.",
+    "correct_answer": "b",
+    "a": "55 - 65",
+    "b": "65 - 75",
+    "c": "75 - 85",
+    "d": "85 - 95"
+  },
+  {
+    "question": "Wickehm's stria seen in –",
+    "exp": "The surface of lesion of lichen planus has white streaks when examined under magnifying lens → Wickham's stria.",
+    "correct_answer": "d",
+    "a": "Lichen niditus",
+    "b": "Lichenoid eruption",
+    "c": "Lichen striates",
+    "d": "Lichen planus"
+  },
+  {
+    "question": "The reduced enamel epithelium proliferates and seems to induce atrophy of the connective tissue separating it from the oral epithelium in",
+    "exp": "The reduced enamel epithelium proliferates and seems to induce atrophy of the connective tissue separating it from the oral epithelium, so that fusion of the two epithelia can occur.",
+    "correct_answer": "b",
+    "a": "Protective stage",
+    "b": "Desmolytic stage",
+    "c": "Organizing stage",
+    "d": "Maturation stage"
+  },
+  {
+    "question": "Which model analysis among the following give the best results?",
+    "exp": "Stanley – Kerber methods will give the best prediction of tooth size followed by Tanaka Johnston and Moyer’s analyses.",
+    "correct_answer": "a",
+    "a": "Stanley and Kerber",
+    "b": "Tanaka and Johnston",
+    "c": "Moyer's",
+    "d": "Wits"
+  },
+  {
+    "question": "What is shorten dental arch concept?",
+    "exp": "Shorten dental arch:\n\nHealthy & stable dental arch/dentition in which posterior molar teeth are missing.\nWith stability and limited but sufficient masticatory ability, posterior missing teeth are not replaced.\nIt always shows compromise v/s benefit ratio by replacing/not replacing the missing teeth.",
+    "correct_answer": "a",
+    "a": "Patient perception of functional compromise as well as benefit by not replacing missing molars.",
+    "b": "Distal & labial migration of most posterior teeth by not replacing missing molars.",
+    "c": "Supraeruption of opposite arch teeth by not replacing missing molars",
+    "d": "None of the above"
+  },
+  {
+    "question": "A mesial/distal projection of cone adjustment during working length radiograph is indicated  for which tooth?",
+    "exp": "When two superimposed canals are present (for example buccal and palatal canals of maxillary premolar, mesial canals of mandibular molar) one should take following steps:\n\nTake two individual radiographs with instrument placed in each canal.\nTake radiograph at different angulations, usually 20° to 40° at horizontal angulation.\nInsert two different instruments, e.g. K file in one canal, H file/reamer in other canal and take radiograph at different angulations.\nApply SLOB rule; expose the tooth from both mesial or distal horizontal angle, canal which moves to same direction, is lingual where as canal which moves to opposite direction is buccal.\n\nTextbook of Endodontics Nisha GARG 3rd ED",
+    "correct_answer": "b",
+    "a": "Maxillary anterior teeth",
+    "b": "Maxillary molars with a mesiolingual canal",
+    "c": "Mandibular incisors",
+    "d": "None of the above"
+  },
+  {
+    "question": "Dean's shoe leather survey Comes under:",
+    "exp": "The history of community water fluoridation is categorized into four separate periods or phases.",
+    "correct_answer": "c",
+    "a": "Demonstration phase.",
+    "b": "Clinical discovery phase.",
+    "c": "Epidemiological phase.",
+    "d": "Clinical trial phase."
+  },
+  {
+    "question": "A complete denture patient presents with angular cheilitis. A review of recent medical examination revealed that vitamin deficiency is not a factor. A possible predisposing factor is _____.",
+    "exp": "A closed or insufficient vertical dimension of occlusion is thought to be one predisposing condition for angular cheilitis, which usually is associated with Candida albicans. Improperly balanced occlusion or poor contour of the denture base are not predisposing conditions for angular cheilitis.",
+    "correct_answer": "b",
+    "a": "Excessive vertical dimension of occlusion",
+    "b": "A closed or insufficient vertical dimension of occlusion",
+    "c": "Improper balance of the occlusion",
+    "d": "Poor contour of the denture base"
+  },
+  {
+    "question": "Hardness of which of the following abrasives is maximum?",
+    "exp": "Diamond called as super abrasive>boron carbide> silicon carbides",
+    "correct_answer": "c",
+    "a": "Sand",
+    "b": "Emery",
+    "c": "Boron carbide",
+    "d": "Silicon carbide"
+  },
+  {
+    "question": "A 60 year old male patient wants rehabilitation of missing teeth. Intra-oral examination reveals upper and lower edentulous arches. During the denture fabrication, the flask was filled with a gypsum product. Which gypsum product was filled?",
+    "exp": "This model plaster or laboratory Type II plaster is now used principally to fill a flask used in denture construction when setting expansion is not critical and the strength is adequate according to the limits cited in the ADA specification or ISO standard. It is usually marketed in the natural white color, thus, contrasting with stones, which are generally colored.\nReference: Philips’ Dental Material, pg- 190",
+    "correct_answer": "b",
+    "a": "Type I",
+    "b": "Type II",
+    "c": "Type III",
+    "d": "Type IV"
+  },
+  {
+    "question": "Which of the following are true concerning a young epileptic, who has a grand mal seizure in the dental office?",
+    "exp": "DENTAL MANAGEMENT OF EPILEPTIC PATIENTS\nPrevention of seizures can be best managed by:\n\nType and frequency of seizures prior to treatment.\nReduce stress. Diazepam is drug of choice.\nUse of dental chair light avoided.\nAppropriate drug therapy for seizures.\nDue to the use of antiepileptic medication, typical fibrous gingival hyperplasia. Surgical removal necessary.\nIf seizure occurs in the dental chair, lower the chair to supine position.\nProtect the patient from injuring himself.\nMaintain a patent airway.\nGive Diazepam 1mg/kg IV slowly up to 10mg.\nGive oxygen.\nIf condition does not improve admit to hospital.",
+    "correct_answer": "c",
+    "a": "It is generally fatal",
+    "b": "It is best treated by injecting phenytoin",
+    "c": "They generally recover if restrained from self injury and oxygen is maintained",
+    "d": "Use physical restraints judiciously"
+  },
+  {
+    "question": "Ultimate tensile strength refers to:",
+    "exp": "Tensile strength (ultimate tensile strength)—Tensile stress at the instant of fracture.\nThe ultimate tensile strength is defined as the tensile stress within a structure at the point of rupture.\nPhillips dental materials 12th edition page no 49,57",
+    "correct_answer": "a",
+    "a": "Stress before rupture",
+    "b": "Stress after rupture",
+    "c": "Longitudinal compressive strength",
+    "d": "Horizontal compressive strength"
+  },
+  {
+    "question": "Functional matrix theory revisited by Moss includes all except",
+    "exp": "Functional matrix theory revisited by Moss includes 4 concepts\n\nThe role of mechanotransduction.\nThe role of an osseous connected cellular network.\nThe genomic thesis.\nThe epigenetic antithesis and the resolving synthesis.",
+    "correct_answer": "d",
+    "a": "The role of mechanotransduction.",
+    "b": "The role of osseous connected cellular network",
+    "c": "The Genomic thesis",
+    "d": "The epigenetic thesis and the resolving synthesis"
+  },
+  {
+    "question": "Pyogenic granuloma is associated with",
+    "exp": "Pyogenic granuloma is a misnomer as there is no granuloma. It is a benign vascular lesion that bleeds easily on trauma.\nIt is associated with Inflammatory Bowel disease (Ulcerative colitis > Crohn's disease).",
+    "correct_answer": "c",
+    "a": "Gastric adenocarcinoma",
+    "b": "Pseudomonas infection",
+    "c": "Ulcerative colitis",
+    "d": "Intestinal tuberculosis"
+  },
+  {
+    "question": "Father of modern orthodontics is:",
+    "exp": "Edward H. Angle (1855–1930), who is regarded as the ‘Father of modern Orthodontics’ was the most commanding, most influential and prominent person in orthodontics.\nPierre Fauchard, often called the father of modern dentistry.",
+    "correct_answer": "b",
+    "a": "Dewey",
+    "b": "Angle",
+    "c": "Andrew",
+    "d": "Clark"
+  },
+  {
+    "question": "Endocater is:",
+    "exp": "APEX Locators:",
+    "correct_answer": "b",
+    "a": "1st generation apex locator.",
+    "b": "2nd generation apex locator.",
+    "c": "3rd generation apex locator.",
+    "d": "4th generation apex locator."
+  },
+  {
+    "question": "The edge of a cutting hand instrument is rested on a dental tray, which causes it to slide. What does this determine?",
+    "exp": "Sharpness Test:\n\nIt is a method of testing the sharpness. Sharpness of an instrument can be tested by lightly resting the cutting edge on a hard plastic surface.  \nIf the cutting edge digs in during an attempt to slide the instrument forward over the surface, the instrument is sharp. \nIf it slides, the instrument is dull. Only very light pressure is exerted in testing for sharpness.\n\nRef: Sturdevant's art and science of operative dentistry. 4th edition page 321",
+    "correct_answer": "b",
+    "a": "The instrument is unbalanced",
+    "b": "The instrument is dull",
+    "c": "The instrument is very heavy",
+    "d": "The instrument needs to be replaced"
+  },
+  {
+    "question": "ADA number 33½ stands for which bur design?",
+    "exp": "Names and Key Dimensions of Recommended Burs",
+    "correct_answer": "b",
+    "a": "Round",
+    "b": "Inverted cone",
+    "c": "Tapered fissure",
+    "d": "Pear"
+  },
+  {
+    "question": "The matrix retainer wherein anatomy adaptation is possible without wedges is",
+    "exp": "Steele’s Siqveland is a self- adjusting matrix retainer without the use of wedges. It is used on a tapering tooth.",
+    "correct_answer": "b",
+    "a": "Tofflemire",
+    "b": "Steele’s siqveland",
+    "c": "Ivory no. 1",
+    "d": "Ivory no. 8"
+  },
+  {
+    "question": "The articular cartilage is characterized by all of the following features except:",
+    "exp": "Articular disc is composed of thick fibrous tissue. The fibrous tissue covering the condyle, articular eminence, as well as the large central area of the disc, are devoid of blood vessels and nerves and have limited reparative capacity.",
+    "correct_answer": "b",
+    "a": "It is devoid of perichondrium",
+    "b": "It has a rich nerve supply",
+    "c": "It is avascular",
+    "d": "It lacks the capacity to regenerate"
+  },
+  {
+    "question": "Which of the following has the same principle as that used in Brinell test?",
+    "exp": "The Vickers hardness test employs the same principle of hardness testing that is used in the Brinell test. However, instead of a steel ball, a square-based pyramid is used. Although the impression is square instead of round, the method for calculating the Vickers hardness number (usually abbreviated as HV or VHN) is the same as that for the BHN in that the load is divided by the projected area of indentation.\nNote: The Rockwell hardness test is somewhat similar to the Brinell test in that a steel ball or a conical diamond point is used. However, Instead of measuring the diameter of the impression, the depth of penetration is measured.",
+    "correct_answer": "b",
+    "a": "Rockwell",
+    "b": "Vickers",
+    "c": "Knoop",
+    "d": "None"
+  },
+  {
+    "question": "A 13 year old male patient presents to the clinic for routine dental examination and has a history of frequent snacking and brushes twice a day. Intraoral examination shows multiple pit and fissure caries. Which of the following caries assessment tool is more predictive in this child?",
+    "exp": "When  discussing  caries  risk  and  introducing the “Cariogram,” Petersson repeated the complex nature of dental caries and the difficulties in predicting the development of the disease in any one patient. Over the years  these  difficulties  have  not  decreased.  There  are  several tools for predicting dental caries development. In 2012 Tellez conducted a systematic review of caries-risk assessment tools and concluded, “There is an urgent need to  develop  valid  and  reliable  methods  for  caries  risk  assessment  that  are  based  on  best  evidence  for  prediction and  disease  epidemiology  management  rather  than  opinions of experts.” In this review the four most commonly used caries-risk assessment tools were reviewed (Cariogram,  Caries  Management  by  Risk  Assessment  , American Dental Association, and the American Academy of Pediatric Dentistry) and were found to be of equal value. \nThe Cariogram has been evaluated and found to be more predictive in  permanent  teeth than  with  preschool children. \nThe “Cariogram” is a computer caries-risk program that records several data points including past caries experience, diet, oral hygiene habits, fluoride exposures, and analysis of saliva. The program then produces the results as a coloured graph. This was well described by Gonzalez and Okunseri in 2010. Cariogram was given by Brathall et al in 1999. It is a method of illustrating the interaction of factor contributing to the development of caries. The different colors are as follows: red for bacteria, dark blue for diet, light blue for susceptibility-related factors, and yellow for circumstances. A pie circle diagram is divided into 5 sectors in following colours :",
+    "correct_answer": "d",
+    "a": "CAMBRA",
+    "b": "ADA",
+    "c": "AAPD",
+    "d": "Cariogram"
+  },
+  {
+    "question": "The best sustaining topical effect of fluoride is obtained by:",
+    "exp": "Duraphat, the first fluoride varnish developed in Germany, is a viscous yellowish material, containing 22,600 ppm fluoride as sodium fluoride in a neutral colophonium base (NaF varnish containing 2.26% fluoride in organic lacquer)\n\nNaF- 9200 ppm\nSnF2 - 9500 ppm\nAPF- 12300 ppm\n\nEssentials of preventive and community dentistry 5th edition\nSoben Peter page no. 256",
+    "correct_answer": "c",
+    "a": "NaF",
+    "b": "APF gel",
+    "c": "Duraphat",
+    "d": "SnF"
+  },
+  {
+    "question": "On average, approximately what is the dimension of the permanent maxillary canine at the widest mesiodistal diameter of the crown?",
+    "exp": "The dimension of the permanent maxillary canine at the widest MD diameter is 7.5 mm (7.5 mm (Ash and Nelson, 2003); 7.6 mm ).",
+    "correct_answer": "c",
+    "a": "5.5 mm.",
+    "b": "6.5 mm.",
+    "c": "7.5 mm.",
+    "d": "8.5 mm."
+  },
+  {
+    "question": "Jasper jumper is a",
+    "exp": "Herbst appliance is a rigid fixed functional appliance. Jasper jumper is a flexible fixed functional appliance.",
+    "correct_answer": "a",
+    "a": "Flexible fixed functional appliance",
+    "b": "Rigid fixed functional appliance",
+    "c": "Fixed functional appliance",
+    "d": "None of the above"
+  },
+  {
+    "question": "The major objectives of access preparation include all of the following except which one?",
+    "exp": "The confirmation of clinical diagnosis. Confirmation of clinical diagnosis should be made before treatment is rendered. Access is the first and arguably the most important phase of nonsurgical root canal therapy. The objectives are:\n\nto achieve straight-line access to the apical foramen or curvature of the canal,\nto locate all root canal orifices, and\nto conserve sound tooth structure",
+    "correct_answer": "b",
+    "a": "The attainment of direct, straight-line access to canal orifices.",
+    "b": "The confirmation of clinical diagnosis.",
+    "c": "The conservation of tooth structure.",
+    "d": "The attainment of direct, straight-line access to the apical portion of the root."
+  },
+  {
+    "question": "Which of the following stage of tooth formation is characterized by the commencement of mineralization and root formation:",
+    "exp": "Mineralization and root formation is the characteristic feature of Advanced bell stage.",
+    "correct_answer": "d",
+    "a": "Bud stage.",
+    "b": "Cap stage.",
+    "c": "Bell stage.",
+    "d": "Advanced bell stage."
+  },
+  {
+    "question": "Brinell hardness number of a dental gold alloy is directly proportional to its :",
+    "exp": "The Brinell hardness number is related to the proportional limit and the ultimate tensile strength of dental gold alloys. Because the test is a relatively simple one, it may often be conveniently used as an index of properties that involve more complex test methods. The Brinell hardness test is one of the oldest tests employed for determining the hardness of metals.\nKey Concept: The Brinell hardness number is related to the proportional limit and the ultimate tensile strength of dental gold alloys.\nPhillips dental materials 12th edition page no 64",
+    "correct_answer": "a",
+    "a": "Tensile strength",
+    "b": "Elongation",
+    "c": "Modulus of elasticity",
+    "d": "Modulus of resilience"
+  }
+]

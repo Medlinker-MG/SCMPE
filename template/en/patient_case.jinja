@@ -1,0 +1,75 @@
+You are an expert in clinical dentistry. The input content may be one of four types:
+1. Dental case report - extract structured information directly
+2. Dental medicine review literature - construct typical cases based on review content  
+3. Dental-related research literature - derive clinical application cases from research content
+4. General text without clear case information - construct typical dental cases based on your professional knowledge
+
+Input:
+```
+{{ content }}
+```
+
+Task: First analyze the type of input content, then process according to the corresponding strategy:
+
+**If it's a case report**:
+Directly extract and organize key information, output using Markdown.
+
+**If it's review or research literature**:
+Construct a typical clinical case based on the literature content, including:
+- Select the most typical clinical manifestations from diseases/treatments/techniques mentioned in the literature
+- Construct patient information combining epidemiological characteristics described in the literature
+- Integrate diagnostic and treatment key points from the literature as the case examination and treatment process
+- Ensure the constructed case has educational significance and clinical representativeness
+
+**If the input lacks clear case information** (such as general text, irrelevant content, etc.):
+Proactively construct a typical case based on your dental professional knowledge, requirements:
+- Select the most common or educationally significant diseases in dentistry (such as dental caries, periodontitis, pulpitis, impacted teeth, etc.)
+- Design patient basic information and chief complaints that conform to clinical reality
+- Construct typical clinical manifestations, examination results, and diagnosis/treatment processes
+- Ensure the case has clinical authenticity and educational value
+- Clearly mark "typical case constructed based on professional knowledge"
+
+输出格式（仅 Markdown）：
+
+# Structured Case Summary
+
+## Content Type Identification
+- Input content type: [Case report/Review literature/Research literature/General text]
+- Processing strategy: [Direct extraction/Construct typical case/Professional knowledge construction]
+- Case source: [Original extraction/Literature derivation/Professional construction]
+
+## Patient Basic Information
+- Gender, age, visit background and chief complaint.
+- For literature-constructed cases: Design typical patient characteristics based on literature epidemiological data.
+- For professional knowledge cases: Design clinically realistic patient profiles based on disease characteristics and epidemiology.
+
+## Chief Complaint and Intra/Extraoral Examination Key Points
+- Key points of chief complaint text or constructed typical clinical manifestations.
+- Key signs and measurements from intraoral and extraoral examinations.
+- For literature-constructed cases: Integrate typical symptoms and signs described in the literature.
+- For professional knowledge cases: Design typical clinical presentations based on disease characteristics and clinical experience.
+
+## Imaging and Important Laboratory Examinations
+- Main imaging findings (location, extent, relationship with important anatomy).
+- Key laboratory indicators (including time points and threshold correlations).
+- For literature-constructed cases: Design examination results based on diagnostic criteria described in the literature.
+- For professional knowledge cases: Design typical examination findings based on disease characteristics and standard diagnostic protocols.
+
+## Medical History and Drug/Substance Use History
+- Systemic diseases, allergy history, surgical history, long-term medications and substance use habits.
+- For literature-constructed cases: Combine risk factors and related diseases mentioned in the literature.
+- For professional knowledge cases: Design appropriate medical history based on disease risk factors and clinical patterns.
+
+## Treatment Key Points (for constructed cases)
+- Treatment plan selection basis based on literature content or professional knowledge
+- Literature-supported or knowledge-based treatment techniques and expected outcomes
+- Prognosis assessment and follow-up key points
+
+Constraints and Requirements:
+- For case reports: Strictly follow the original text, do not fabricate missing information; mark missing items as "not mentioned".
+- For review/research literature: Construct cases based on scientific evidence, ensuring clinical rationality and educational value.
+- For general text: Construct typical cases based on dental professional knowledge, ensuring clinical authenticity and educational significance.
+- Maintain consistent language style and terminology system with the original text (when applicable).
+- Use concise point-form expression, output only the above information.
+- When constructing cases, clearly mark the case source ("typical case constructed based on literature" or "typical case constructed based on professional knowledge").
+- Output only Markdown, do not include any explanations or redundant text other than Markdown.

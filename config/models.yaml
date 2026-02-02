@@ -1,0 +1,28 @@
+models:
+  qwen3-max-preview:
+    base_url: https://your-llm-endpoint.example.com
+    path: /v1/chat/completions
+  qwen3-max:
+    base_url: https://your-llm-endpoint.example.com
+    path: /v1/chat/completions
+  gpt41:
+    base_url: https://your-llm-endpoint.example.com
+    path: /v1/chat/completions
+  gpt52:
+    base_url: https://your-llm-endpoint.example.com
+    path: /v1/chat/completions
+  vertex-claude:
+    base_url: https://your-llm-endpoint.example.com
+    path: /v1/chat/completions
+  ds32:
+    base_url: https://your-llm-endpoint.example.com
+    path: /v1/chat/completions
+  gemini-3-pro-preview:
+    base_url: https://your-llm-endpoint.example.com
+    path: /v1/chat/completions
+  m2:
+    base_url: https://your-llm-endpoint.example.com
+    path: /v1/chat/completions
+  mg:
+    base_url: https://your-llm-endpoint.example.com
+    path: /v1/chat/completions

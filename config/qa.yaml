@@ -1,0 +1,113 @@
+include: models.yaml
+
+qa_agent:
+  # Core model configuration
+  answer_model: deepseek-v3.1
+  
+  # Data I/O
+  input_file: ./test_data/open_qa.cleaned.json
+  output_file: ./eval_result/qa_gpt41/qa_test.json
+  
+  # Template configuration
+  template_root: ./template
+  template_langs: [en, zh]
+  default_language: en
+  max_workers: 30
+  
+  # Evaluation configuration
+  eval_enabled: true
+  eval_regenerate_if_exists: false
+  eval_template_basename: eval_qa.jinja
+  eval_write_key: model_evaluation
+  eval_model_default: gpt41
+  eval_params:
+    max_tokens: 8192
+  criteria_source: ./knowledge_points.json
+  criteria_key: criteria
+  # Number of concurrent threads for evaluating criteria within each record
+  eval_criteria_workers: 20
+  
+  # Execution control
+  verbose: false
+  
+  # Model generation parameters
+  doctor_params:
+    max_tokens: 8192
+
+qa_agent_rag:
+  # Core model configuration
+  answer_model: deepseek-v3.1
+  
+  # Data I/O
+  input_file: ./test_data/open_qa.cleaned.json
+  output_file: ./eval_result/qa_rag_gpt41/qa_test_gpt52.json
+  
+  # Template configuration
+  template_root: ./template
+  template_langs: [en, zh]
+  default_language: en
+  max_workers: 15
+  
+  # Evaluation configuration
+  eval_enabled: true
+  eval_regenerate_if_exists: false
+  eval_template_basename: eval_qa.jinja
+  eval_write_key: model_evaluation
+  eval_model_default: gpt41
+  eval_params:
+    max_tokens: 8192
+  criteria_source: ./knowledge_points.json
+  criteria_key: criteria
+  # Number of concurrent threads for evaluating criteria within each record
+  eval_criteria_workers: 30
+  
+  # Execution control
+  verbose: false
+  
+  # Model generation parameters
+  doctor_params:
+    max_tokens: 8192
+
+  rag_params:
+    # Data de-identification: Please use ./test_data/qa_chunk.json to build your own vector store service
+    api_url: "http://localhost:8000/api/search"
+    db_name: "your_db_name"
+    collection_name: "your_collection_name"
+    threshold: 0.65
+    limit: 2
+    template_basename: "rag.jinja"
+
+qa_agent_wak:
+  # Core model configuration
+  answer_model: deepseek-v3.1
+  
+  # Data I/O
+  input_file: ./test_data/open_qa_sampled.json
+  output_file: ./eval_result/qa_gpt41_awk/qa_test/
+  out_times: 10
+  
+  # Template configuration
+  template_root: ./template
+  template_langs: [en, zh]
+  default_language: en
+  max_workers: 15
+  
+  # Evaluation configuration
+  eval_enabled: true
+  eval_regenerate_if_exists: false
+  eval_template_basename: eval_qa.jinja
+  eval_write_key: model_evaluation
+  eval_model_default: gpt41
+  eval_params:
+    max_tokens: 8192
+  criteria_source: ./knowledge_points.json
+  criteria_key: criteria
+  # Number of concurrent threads for evaluating criteria within each record
+  eval_criteria_workers: 30
+  
+  # Execution control
+  verbose: false
+  
+  # Model generation parameters
+  doctor_params:
+    max_tokens: 8192

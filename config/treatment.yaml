@@ -1,0 +1,36 @@
+include: models.yaml
+
+direct_treatment:
+  # Core model configuration
+  doctor_model: gpt52
+  
+  # Data I/O
+  data: ./test_data/patient_conversations.cleaned.json
+  out: ./eval_result/treatment/treatment_plan.json
+  out_type: json
+  write_key: treatment_plan
+  case_key: patient_case
+  max_workers: 10
+  regenerate_if_exists: false
+  
+  # Template configuration
+  template_root: ./template
+  template_langs: [en, zh]
+  default_language: en
+  template_basename: direct_treatment_plan.jinja
+  
+  # Evaluation configuration
+  eval_enabled: true
+  eval_regenerate_if_exists: false
+  eval_template_basename: eval_treatment.jinja
+  eval_write_key: model_evaluation
+  eval_model_default: gpt41
+  eval_params:
+    max_tokens: 8192
+  criteria_source: ./knowledge_points.json
+  criteria_key: criteria
+  eval_criteria_workers: 8
+  
+  # Model generation parameters
+  doctor_params:
+    max_tokens: 8192

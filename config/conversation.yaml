@@ -1,0 +1,164 @@
+include: models.yaml
+
+patient_doctor:
+  # Core model configuration (single model)
+  doctor_model: gpt52
+  patient_model: qwen3-max-preview
+  
+  # Data I/O
+  data: ./test_data/patient_conversations.cleaned.json
+  out: ./eval_result/conversation_gpt41/conv_test_gpt52.json
+  out_type: json
+  write_key: conversation
+  case_key: patient_case
+  max_workers: 20
+  conversation_regenerate_if_exists: false
+  
+  # Template configuration (supports multiple languages: template_root/lang/basename)
+  template_root: ./template
+  template_langs: [en, zh]
+  default_language: en
+  template_basename_doctor: doctor_system.jinja
+  template_basename_patient: patient_system.jinja
+  
+  # Evaluation configuration
+  eval_enabled: true
+  eval_regenerate_if_exists: false
+  eval_template_basename: eval.jinja
+  eval_write_key: model_evaluation
+  eval_model_default: gpt41
+  eval_params:
+    max_tokens: 8192
+  criteria_source: ./knowledge_points.json
+  criteria_key: criteria
+  # Number of concurrent threads for evaluating criteria within each record
+  eval_criteria_workers: 20
+  
+  # Conversation parameters
+  max_rounds: 10
+  specialty: dentistry
+  opening_by_lang:
+    en: "Hi! What symptoms are you facing today?"
+    zh: "您好！您今天有哪些不舒服的症状？"
+    
+  # Execution control
+  verbose: false
+  resume: true
+  
+  # Model generation parameters
+  doctor_params:
+    max_tokens: 8192
+  patient_params:
+    max_tokens: 8192
+
+patient_doctor_wak:
+  # Core model configuration (single model)
+  doctor_model: gpt52
+  patient_model: qwen3-max-preview
+  
+  # Data I/O
+  data: ./test_data/patient_conversations_sampled.json
+  out: ./eval_result/conversation_gpt41_wak/conv_test/
+  out_times: 10
+  out_type: json
+  write_key: conversation
+  case_key: patient_case
+  max_workers: 5
+  conversation_regenerate_if_exists: false
+  
+  # Template configuration (supports multiple languages: template_root/lang/basename)
+  template_root: ./template
+  template_langs: [en, zh]
+  default_language: en
+  template_basename_doctor: doctor_system.jinja
+  template_basename_patient: patient_system.jinja
+  
+  # Evaluation configuration
+  eval_enabled: true
+  eval_regenerate_if_exists: false
+  eval_template_basename: eval.jinja
+  eval_write_key: model_evaluation
+  eval_model_default: gpt41
+  eval_params:
+    max_tokens: 8192
+  criteria_source: ./knowledge_points.json
+  criteria_key: criteria
+  # Number of concurrent threads for evaluating criteria within each record
+  eval_criteria_workers: 10
+  
+  # Conversation parameters
+  max_rounds: 10
+  specialty: dentistry
+  opening_by_lang:
+    en: "Hi! What symptoms are you facing today?"
+    zh: "您好！您今天有哪些不舒服的症状？"
+    
+  # Execution control
+  verbose: false
+  resume: true
+  
+  # Model generation parameters
+  doctor_params:
+    max_tokens: 8192
+  patient_params:
+    max_tokens: 8192
+
+patient_doctor_rag:
+  # Core model configuration (single model)
+  doctor_model: gpt52
+  patient_model: qwen3-max-preview
+  
+  # Data I/O
+  data: ./test_data/patient_conversations.cleaned.json
+  out: ./eval_result/conversation_gpt41_rag/conv_test_final_v1.json
+  out_type: json
+  write_key: conversation
+  case_key: patient_case
+  max_workers: 15
+  conversation_regenerate_if_exists: false
+  
+  # Template configuration (supports multiple languages: template_root/lang/basename)
+  template_root: ./template
+  template_langs: [en, zh]
+  default_language: en
+  template_basename_doctor: doctor_system.jinja
+  template_basename_patient: patient_system.jinja
+  
+  # Evaluation configuration
+  eval_enabled: true
+  eval_regenerate_if_exists: false
+  eval_template_basename: eval.jinja
+  eval_write_key: model_evaluation
+  eval_model_default: gpt41
+  eval_params:
+    max_tokens: 8192
+  criteria_source: ./knowledge_points.json
+  criteria_key: criteria
+  # Number of concurrent threads for evaluating criteria within each record
+  eval_criteria_workers: 25
+  
+  # Conversation parameters
+  max_rounds: 10
+  specialty: dentistry
+  opening_by_lang:
+    en: "Hi! What symptoms are you facing today?"
+    zh: "您好！您今天有哪些不舒服的症状？"
+    
+  # Execution control
+  verbose: true
+  resume: true
+  
+  # Model generation parameters
+  doctor_params:
+    max_tokens: 8192
+  patient_params:
+    max_tokens: 8192
+
+  rag_params:
+    # Data de-identification: Please use ./test_data/conv_chunk.jsonl to build your own vector store service
+    api_url: "http://localhost:8000/api/search"
+    db_name: "your_db_name"
+    collection_name: "your_collection_name"
+    threshold: 0.65
+    limit: 2
+    template_basename: "rag.jinja"

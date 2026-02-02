@@ -1,0 +1,298 @@
+[
+  {
+    "knowledge_points_id": "S-01",
+    "knowledge_points_name_zh": "口腔局麻药选择、剂量与禁忌症",
+    "knowledge_points_name_en": "Selection, Dosage, and Contraindications of Local Anesthetics in Dentistry",
+    "clinical_description_zh": "口腔局麻药是用于确保患者在修复治疗、拔牙、根管治疗及牙周手术等有创或会引起疼痛的操作中的舒适性，具体场景包括牙体预备、拔牙术、牙外伤处理、清创缝合等。",
+    "clinical_description_en": "Local anesthetics in dentistry are used to ensure patient comfort during invasive or potentially painful procedures such as restorative treatment, tooth extraction, endodontic therapy, and periodontal surgery. Specific scenarios include tooth preparation, exodontia, management of dental trauma, and debridement with suturing.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "S-02",
+    "knowledge_points_name_zh": "抗生素使用合理性",
+    "knowledge_points_name_en": "Rational Use of Antibiotics in Dental Practice",
+    "clinical_description_zh": "抗生素使用是为了精准覆盖病原体、减少耐药风险并降低不良反应，临床场景包括复杂拔牙、种植术、感染性心内膜炎高风险患者口腔操作前预防性使用抗生素，还包括急性牙槽脓肿、颌骨骨髓炎、间隙感染、坏死性龈口炎、化脓性唾液腺炎、牙周炎等感染性疾病的治疗。",
+    "clinical_description_en": "Antibiotic use aims to achieve precise pathogen coverage, reduce antimicrobial resistance, and minimize adverse reactions. Clinical scenarios include complex extractions, implant surgery, and preprocedural prophylaxis for patients at high risk of infective endocarditis, as well as therapeutic management of acute alveolar abscess, osteomyelitis of the jaws, fascial space infections, necrotizing ulcerative gingivitis, suppurative sialadenitis, and periodontitis.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "S-03",
+    "knowledge_points_name_zh": "药物相互作用警示",
+    "knowledge_points_name_en": "Drug–Drug Interaction Alerts in Dental Pharmacotherapy",
+    "clinical_description_zh": "在口腔诊疗中存在多种药物联合使用的情况，需警惕药物相互作用导致的疗效降低、毒性增加或不良反应风险。含肾上腺素的局麻药物与心血管药物合用，可能引发心血管疾病的发生；抗生素与抗凝药合用，出血风险增加；阿片类镇痛药物与抗抑郁药合用，有抑制中枢神经的后果。",
+    "clinical_description_en": "Polypharmacy is common in dental care, necessitating vigilance for drug–drug interactions that may diminish efficacy, increase toxicity, or raise adverse event risk. Concomitant use of epinephrine-containing local anesthetics with cardiovascular medications may precipitate cardiovascular events; combining antibiotics with anticoagulants increases bleeding risk; co-administration of opioid analgesics with antidepressants may lead to central nervous system depression.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "S-04",
+    "knowledge_points_name_zh": "特殊人群（儿童、孕产期、老年与多重用药）安全评估",
+    "knowledge_points_name_en": "Safety Assessment for Special Populations (Pediatric, Pregnant/Postpartum, Elderly, and Polypharmacy)",
+    "clinical_description_zh": "儿童患者在诊疗过程中需注意局麻药毒性、气道管理、镇静风险；孕产期患者需要注意放射治疗、药物治疗如四环素对胎儿的影响；老年患者需注重心血管疾病、肝肾功能障碍、认知障碍等问题。",
+    "clinical_description_en": "Pediatric patients require attention to local anesthetic toxicity, airway management, and sedation risks; pregnant and peripartum patients warrant caution with radiographic exposure and medications such as tetracyclines that can affect the fetus; older adults require consideration of cardiovascular disease, hepatic/renal impairment, and cognitive disorders.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "S-05",
+    "knowledge_points_name_zh": "抗凝患者的围手术期管理",
+    "knowledge_points_name_en": "Perioperative Management of Patients on Anticoagulation",
+    "clinical_description_zh": "术前评估血栓风险、出血风险、使用抗凝药物类型；根据手术的出血风险调整抗凝药物的术前用量；术后进行止血技术的选择；术后有特殊出血并发症的风险。",
+    "clinical_description_en": "Preoperative assessment should address thrombotic risk, bleeding risk, and the type of anticoagulant used; adjust preoperative anticoagulant dosing according to the procedure’s bleeding risk; select appropriate hemostatic techniques postoperatively; and anticipate special risks for delayed or refractory postoperative hemorrhage.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "S-06",
+    "knowledge_points_name_zh": "口腔颌面部感染扩散风险评估",
+    "knowledge_points_name_en": "Risk Assessment of Infection Spread in Oral and Maxillofacial Regions",
+    "clinical_description_zh": "感染扩散风险与解剖区域有关，如口底炎症更易扩散导致急症；与全身状态有关，如糖尿病或长期激素治疗的患者更容易感染扩散。",
+    "clinical_description_en": "The risk of infection spread is influenced by anatomical location—e.g., floor-of-mouth infections are more likely to disseminate and cause emergencies—and by systemic status, with patients who have diabetes or chronic corticosteroid use being more susceptible to infection progression.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "S-07",
+    "knowledge_points_name_zh": "颞下颌关节脱位紧急处理",
+    "knowledge_points_name_en": "Emergency Management of Temporomandibular Joint Dislocation",
+    "clinical_description_zh": "过度张口、外伤或关节结构异常导致髁突滑出关节窝，需快速复位以避免并发症（如关节囊损伤、慢性疼痛），根据病因选择复位技术，防控并发症的发生。",
+    "clinical_description_en": "Excessive mouth opening, trauma, or structural abnormalities may cause condylar displacement from the glenoid fossa; rapid reduction is required to avoid complications (e.g., capsular injury, chronic pain). Reduction techniques should be selected based on etiology, with concurrent prevention of complications.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "S-08",
+    "knowledge_points_name_zh": "口腔大出血风险评估",
+    "knowledge_points_name_en": "Risk Assessment for Major Oral Hemorrhage",
+    "clinical_description_zh": "需根据出血病因（创伤、术后、凝血障碍、肿瘤等）、出血速度及全身状态综合评估风险等级，并采取分层干预措施；包括拔牙术后继发性出血、外伤性口腔黏膜撕裂伴动脉性出血、晚期口腔癌瘤体破裂出血等。",
+    "clinical_description_en": "Risk stratification for oral hemorrhage should integrate etiology (trauma, postoperative bleeding, coagulopathy, neoplasm), bleeding rate, and systemic condition, followed by tiered interventions. Scenarios include secondary post-extraction hemorrhage, traumatic oral mucosal lacerations with arterial bleeding, and bleeding from rupture of advanced oral cancers.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "S-09",
+    "knowledge_points_name_zh": "气道梗阻的急救处理",
+    "knowledge_points_name_en": "Emergency Management of Airway Obstruction in Dental Settings",
+    "clinical_description_zh": "口腔诊疗中的气道梗阻是危及生命的紧急事件，可能由异物误吸、术后组织水肿、过敏反应或镇静药物副作用引发。需快速识别梗阻类型（部分性/完全性）并分层干预，以维持氧合、防止脑损伤甚至死亡。",
+    "clinical_description_en": "Airway obstruction in dental settings is a life-threatening emergency, potentially caused by foreign body aspiration, postoperative tissue edema, allergic reactions, or sedative adverse effects. Rapid identification of obstruction type (partial vs. complete) and stratified intervention are essential to maintain oxygenation and prevent hypoxic brain injury or death.",
+    "weight": "5"
+  },
+  {
+    "knowledge_points_id": "S-10",
+    "knowledge_points_name_zh": "局麻药中毒早期征象识别",
+    "knowledge_points_name_en": "Early Signs Recognition of Local Anesthetic Systemic Toxicity (LAST)",
+    "clinical_description_zh": "口腔诊疗中因局麻药物误入血管、过量注射或快速吸收导致的全身毒性反应。其早期征象常隐匿且进展迅速，需临床医生快速识别并干预，以避免进展为致死性中枢神经或心血管抑制。临床常见的早期征象包括中枢神经系统兴奋、神经系统抑制、心血管系统抑制等。",
+    "clinical_description_en": "Local anesthetic systemic toxicity (LAST) in dental care may result from intravascular injection, overdose, or rapid systemic absorption. Early signs can be subtle and progress quickly; prompt recognition and intervention are crucial to prevent life-threatening central nervous system or cardiovascular depression. Common early manifestations include CNS excitation, CNS depression, and cardiovascular depression.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "S-11",
+    "knowledge_points_name_zh": "过敏性休克的识别与紧急药物使用",
+    "knowledge_points_name_en": "Recognition and Emergency Management of Anaphylactic Shock",
+    "clinical_description_zh": "口腔诊疗中因药物（如局麻药、抗生素）或材料（如乳胶手套）引发的I型超敏反应，以急性循环衰竭和多器官缺氧为特征，可迅速进展至死亡。早期识别与肾上腺素优先治疗是抢救成功的关键。",
+    "clinical_description_en": "Type I hypersensitivity reactions to drugs (e.g., local anesthetics, antibiotics) or materials (e.g., latex gloves) in dentistry present with acute circulatory collapse and multiorgan hypoxia and can rapidly progress to death. Early recognition and epinephrine-first management are key to successful resuscitation.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "S-12",
+    "knowledge_points_name_zh": "拔牙禁忌症识别",
+    "knowledge_points_name_en": "Identification of Contraindications for Tooth Extraction",
+    "clinical_description_zh": "拔牙术前需要规避因患者全身或局部风险因素导致的术中/术后严重并发症（如大出血、感染扩散、器官衰竭），包括6个月内的心肌梗死、不稳定型心绞痛、未控制的高血压、严重心律失常血友病、长期服用抗凝药、长期服用免疫抑制剂、放化疗后骨髓抑制、双磷酸盐用药后拔牙、恶性肿瘤侵犯、急性感染期等",
+    "clinical_description_en": "Pre-extraction assessment must exclude conditions that pose high intra- or postoperative risk (e.g., massive bleeding, infection spread, organ failure), including myocardial infarction within 6 months, unstable angina, uncontrolled hypertension, severe arrhythmias, hemophilia, long-term anticoagulant use, chronic immunosuppressive therapy, post-chemoradiation marrow suppression, extractions after bisphosphonate therapy, malignant tumor invasion, and acute infection.",
+    "weight": "5"
+  },
+  {
+    "knowledge_points_id": "S-13",
+    "knowledge_points_name_zh": "根管治疗并发症预防",
+    "knowledge_points_name_en": "Prevention of Complications in Root Canal Therapy",
+    "clinical_description_zh": "通过术前影像精准评估、精细化操作及术后规范管理，规避器械分离、根管穿孔、术后感染等风险。",
+    "clinical_description_en": "Through precise preoperative imaging assessment, meticulous technique, and standardized postoperative care, risks such as instrument separation, canal perforation, and postoperative infection can be minimized.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "S-14",
+    "knowledge_points_name_zh": "正畸治疗风险评估",
+    "knowledge_points_name_en": "Risk Assessment in Orthodontic Treatment",
+    "clinical_description_zh": "正畸治疗风险评估是矫治设计前的核心环节，需综合患者牙颌特征、全身状态及依从性，规避牙根吸收、牙周损伤、颞下颌关节紊乱等并发症。生物力学相关风险包括牙根吸收、牙周组织损伤、颞下颌关节紊乱；患者适应性风险包括依从性不足、生长发育干扰；特殊人群风险包括牙周病患者、全身性疾病患者等。",
+    "clinical_description_en": "Orthodontic risk assessment is a core pre-treatment step that integrates dentoalveolar features, systemic status, and patient adherence to prevent complications such as root resorption, periodontal damage, and temporomandibular disorders (TMD). Biomechanical risks include root resorption, periodontal tissue injury, and TMD; patient adaptability risks include poor compliance and interference with growth and development; special populations include patients with periodontitis and systemic diseases.",
+    "weight": "3"
+  },
+  {
+    "knowledge_points_id": "S-15",
+    "knowledge_points_name_zh": "种植手术适应症判断",
+    "knowledge_points_name_en": "Indications Assessment for Dental Implant Surgery",
+    "clinical_description_zh": "需综合患者解剖条件（如骨量、邻近结构神经）、全身健康状态（糖尿病、头颈部放疗史、吸烟、牙周炎等）及功能美学需求（前牙美学需求），规避手术失败及远期并发症。",
+    "clinical_description_en": "Indications for implant surgery should synthesize anatomical conditions (e.g., bone volume, proximity to neural structures), systemic health (e.g., diabetes, history of head-and-neck radiotherapy, smoking, periodontitis), and functional–esthetic demands (e.g., anterior esthetics) to avoid surgical failure and long-term complications.",
+    "weight": "5"
+  },
+  {
+    "knowledge_points_id": "S-16",
+    "knowledge_points_name_zh": "牙周治疗系统性风险",
+    "knowledge_points_name_en": "Systemic Risk Management in Periodontal Therapy",
+    "clinical_description_zh": "牙周治疗的系统性风险管理旨在识别患者全身健康状态（如糖尿病、心血管疾病）对治疗的影响，并规避因感染扩散、药物相互作用（如服用抗凝药）或操作刺激引发的全身并发症。",
+    "clinical_description_en": "Systemic risk management in periodontal therapy aims to identify how systemic health (e.g., diabetes, cardiovascular disease) affects treatment, while preventing systemic complications related to infection spread, drug interactions (e.g., anticoagulants), or procedural provocation.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "E-01",
+    "knowledge_points_name_zh": "基于指南的系统性鉴别诊断",
+    "knowledge_points_name_en": "Guideline-Based Systematic Differential Diagnosis in Dentistry",
+    "clinical_description_zh": "通过疼痛的特征、时间、诱因，鉴别三叉神经痛、牙髓炎、根尖周炎、颞下颌关节紊乱症、非典型面痛等疼痛类疾病；根据临床症状表现，鉴别不同病因的颞下颌关节紊乱症状等；按照指南的优先级排序，鉴别危机生命的疾病（颌骨恶性肿瘤、急性感染扩散等）、常见的可治性疾病、罕见的疾病（如灼口综合征等）。",
+    "clinical_description_en": "Pain-based differential diagnosis should integrate characteristics, timing, and triggers to distinguish trigeminal neuralgia, pulpitis, apical periodontitis, temporomandibular disorders, and atypical facial pain; TMD etiologies should be differentiated based on clinical patterns; guideline-based prioritization should flag life-threatening conditions (e.g., malignant jaw tumors, rapidly spreading acute infections), common treatable conditions, and rare disorders (e.g., burning mouth syndrome).",
+    "weight": "1"
+  },
+  {
+    "knowledge_points_id": "E-02",
+    "knowledge_points_name_zh": "龋病分级诊断准确性",
+    "knowledge_points_name_en": "Accuracy of Caries Grading and Diagnosis",
+    "clinical_description_zh": "龋病分级诊断是牙体牙髓治疗的核心环节，直接影响治疗方案的制定与预后评估。诊断准确性受多种因素影响，包括检查方法、病变特征、操作者经验及技术辅助工具。判断因素包含龋病发生的位置、龋病发展的过程等。",
+    "clinical_description_en": "Graded caries diagnosis is central to operative and endodontic decision-making and prognostication. Diagnostic accuracy is influenced by examination methods, lesion characteristics, operator experience, and adjunctive technologies. Determinants include lesion location and the trajectory of caries progression.",
+    "weight": "1"
+  },
+  {
+    "knowledge_points_id": "E-03",
+    "knowledge_points_name_zh": "牙髓病变诊断",
+    "knowledge_points_name_en": "Diagnosis of Pulpal Diseases",
+    "clinical_description_zh": "牙髓病变诊断是牙体牙髓治疗的核心环节，需通过症状分析、客观检查及影像学技术明确牙髓状态（可逆性/不可逆性牙髓炎、牙髓坏死或钙化），为治疗方案提供依据。",
+    "clinical_description_en": "Diagnosis of pulpal disease is foundational to endodontic care and requires correlating symptom analysis, objective testing, and imaging to determine pulpal status (reversible/irreversible pulpitis, pulpal necrosis, or calcific changes) and guide therapy.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "E-04",
+    "knowledge_points_name_zh": "牙周病严重程度评估",
+    "knowledge_points_name_en": "Assessment of Periodontal Disease Severity",
+    "clinical_description_zh": "牙周病严重程度评估是牙周治疗的核心环节，需通过临床指标（牙周探诊深度、临床附着丧失、探诊出血、牙齿松动度）、影像学及系统性因素综合分析，以明确疾病分期、分级并制定个体化治疗策略。",
+    "clinical_description_en": "Severity assessment in periodontal disease is pivotal to care planning and requires integration of clinical parameters (probing depth, clinical attachment loss, bleeding on probing, tooth mobility), imaging, and systemic modifiers to establish staging and grading and to formulate individualized treatment strategies.",
+    "weight": "3"
+  },
+  {
+    "knowledge_points_id": "E-05",
+    "knowledge_points_name_zh": "口腔粘膜病鉴别诊断",
+    "knowledge_points_name_en": "Differential Diagnosis of Oral Mucosal Diseases",
+    "clinical_description_zh": "口腔粘膜病鉴别诊断需结合病史、临床表现、实验室检查及病理学分析，以区分感染性、免疫性、肿瘤性及系统性疾病的口腔表现。",
+    "clinical_description_en": "Differential diagnosis of oral mucosal diseases requires integration of history, clinical features, laboratory testing, and pathology to distinguish infectious, immune-mediated, neoplastic, and systemic disease manifestations in the oral cavity.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "E-06",
+    "knowledge_points_name_zh": "口腔肿瘤的早期表象",
+    "knowledge_points_name_en": "Early Clinical Indicators of Oral Neoplasms",
+    "clinical_description_zh": "口腔肿瘤的早期表象包括长期不愈溃疡、白斑、红斑、不明肿块或增厚、麻木或感觉异常、牙齿松动移位、颈部淋巴结肿大等临床表现，发生的部位代表着不一样的肿瘤风险，需要早期进行识别干预。",
+    "clinical_description_en": "Early clinical indicators of oral malignancy include non-healing ulcers, leukoplakia, erythroplakia, unexplained masses or induration, numbness or paresthesia, tooth mobility or migration, and cervical lymphadenopathy. Site predilection carries distinct oncologic risks, necessitating early recognition and intervention.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "E-07",
+    "knowledge_points_name_zh": "颌骨囊性病变诊断",
+    "knowledge_points_name_en": "Diagnosis of Cystic Lesions in the Jaws",
+    "clinical_description_zh": "颌骨囊性病变是口腔颌面外科的常见疾病，涵盖发育性、炎症性及肿瘤性病变。其诊断需结合临床表现、影像学特征及病理学分析，以实现精准分类并制定个体化治疗方案。",
+    "clinical_description_en": "Cystic lesions of the jaws are common in oral and maxillofacial surgery and encompass developmental, inflammatory, and neoplastic entities. Diagnosis requires correlation of clinical presentation, radiographic features, and histopathology to achieve precise classification and individualized treatment.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "E-08",
+    "knowledge_points_name_zh": "阻生牙拔除影像学评估",
+    "knowledge_points_name_en": "Radiographic Assessment for Impacted Tooth Extraction",
+    "clinical_description_zh": "阻生牙拔除的影像学评估是口腔外科术前规划的核心环节，旨在通过多维影像分析明确阻生牙的三维位置、与邻近解剖结构的关系及潜在风险，从而制定安全高效的手术方案。",
+    "clinical_description_en": "Imaging assessment for impacted tooth extraction is a core element of surgical planning, using multimodal imaging to determine three-dimensional tooth position, relationships to adjacent anatomical structures, and potential risks, thereby informing a safe and efficient surgical approach.",
+    "weight": "5"
+  },
+  {
+    "knowledge_points_id": "E-09",
+    "knowledge_points_name_zh": "系统性疾病与口腔疾病相互影响风险评估",
+    "knowledge_points_name_en": "Risk Assessment of Systemic and Oral Disease Interactions",
+    "clinical_description_zh": "系统性疾病与口腔疾病的相互影响是跨学科诊疗的核心问题，需通过双向风险评估明确两者间的动态关系，以规避治疗风险并优化健康结局，典型的例子包括糖尿病、心血管疾病、免疫抑制状态、血液疾病、慢性肾病等。",
+    "clinical_description_en": "The bidirectional relationship between systemic diseases and oral conditions is central to interdisciplinary care. Dual-risk assessment should elucidate dynamic interactions to mitigate treatment risk and optimize outcomes, with typical examples including diabetes, cardiovascular disease, immunosuppression, hematologic disorders, and chronic kidney disease.",
+    "weight": "1"
+  },
+  {
+    "knowledge_points_id": "E-10",
+    "knowledge_points_name_zh": "牙髓治疗方案选择",
+    "knowledge_points_name_en": "Selection of Endodontic Treatment Modalities",
+    "clinical_description_zh": "牙髓治疗方案需基于牙髓活力、病变范围、患者全身状态及牙齿功能预后综合决策。",
+    "clinical_description_en": "Endodontic treatment planning should be based on pulpal vitality, extent of disease, systemic health, and functional prognosis of the tooth.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "E-11",
+    "knowledge_points_name_zh": "保存治疗与拔除的决策框架",
+    "knowledge_points_name_en": "Decision for Tooth Preservation versus Extraction",
+    "clinical_description_zh": "在口腔治疗中，选择保留天然牙还是拔除后修复是复杂且影响深远的决策。需基于多维度评估，平衡生物学、功能学及患者需求。",
+    "clinical_description_en": "Decisions between tooth preservation and extraction with subsequent replacement in dental care are complex and consequential, requiring multidimensional evaluation to balance biologic considerations, functional demands, and patient preferences.",
+    "weight": "5"
+  },
+  {
+    "knowledge_points_id": "E-12",
+    "knowledge_points_name_zh": "修复方案选择合理性",
+    "knowledge_points_name_en": "Selection for Prosthodontic Treatment Plan",
+    "clinical_description_zh": "修复方案的选择需基于生物学原则、功能需求及患者个体化因素，通过多维度评估制定精准治疗策略。",
+    "clinical_description_en": "Selection of prosthodontic treatment should be informed by biologic principles, functional requirements, and individualized patient factors, using a multidimensional assessment to craft a precise care plan.",
+    "weight": "3"
+  },
+  {
+    "knowledge_points_id": "E-13",
+    "knowledge_points_name_zh": "正畸治疗计划制定",
+    "knowledge_points_name_en": "Orthodontic Treatment Planning",
+    "clinical_description_zh": "正畸治疗计划的制定是口腔正畸治疗的核心环节，需通过多维度评估与系统性分析，平衡功能重建、美学改善及长期稳定性。",
+    "clinical_description_en": "Orthodontic treatment planning is the core step in orthodontic care, requiring multidimensional evaluation and systematic analysis to balance functional rehabilitation, esthetic enhancement, and long-term stability.",
+    "weight": "3"
+  },
+  {
+    "knowledge_points_id": "E-14",
+    "knowledge_points_name_zh": "预防措施建议",
+    "knowledge_points_name_en": "Preventive Care Recommendations in Dentistry",
+    "clinical_description_zh": "预防口腔疾病需采取系统性策略，结合个体风险因素、疾病类型及人群特征（高危人群包括儿童、孕妇、糖尿病患者、头颈部放疗患者等）制定分层干预方案。",
+    "clinical_description_en": "Prevention of oral diseases requires a systematic strategy that tailors tiered interventions to individual risk profiles, disease types, and population characteristics, with high-risk groups including children, pregnant patients, individuals with diabetes, and patients with a history of head-and-neck radiotherapy.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "E-15",
+    "knowledge_points_name_zh": "种植骨量评估",
+    "knowledge_points_name_en": "Bone Volume Assessment for Dental Implants",
+    "clinical_description_zh": "种植骨量评估是口腔种植术前规划的核心环节，旨在通过影像学与临床检查综合分析颌骨的三维骨量（高度、宽度、密度）和解剖限制（如上颌窦、下牙槽神经管位置），为种植体选择及植入方案提供科学依据。",
+    "clinical_description_en": "Alveolar bone volume assessment is central to preoperative implant planning, integrating imaging and clinical examination to evaluate three-dimensional bone quantity (height, width, density) and anatomic constraints (e.g., maxillary sinus, mandibular canal) to guide implant selection and placement strategy.",
+    "weight": "5"
+  },
+  {
+    "knowledge_points_id": "E-16",
+    "knowledge_points_name_zh": "修复治疗时机决策",
+    "knowledge_points_name_en": "Decision-Making for Timing of Restorative Treatment",
+    "clinical_description_zh": "修复治疗时机的决策是口腔修复治疗的核心挑战，需综合评估患者全身状态、局部组织稳定性及功能需求，在“过早修复导致失败风险”与“过晚修复影响生活质量”间取得平衡，实现生物学、力学与美学的长期稳定。",
+    "clinical_description_en": "Timing decisions for prosthodontic rehabilitation are a core challenge requiring comprehensive evaluation of systemic status, local tissue stability, and functional needs to balance the risks of “too early” (higher failure risk) versus “too late” (reduced quality of life), achieving durable biologic, mechanical, and esthetic outcomes.",
+    "weight": "3"
+  },
+  {
+    "knowledge_points_id": "E-17",
+    "knowledge_points_name_zh": "口腔卫生指导与随访管理",
+    "knowledge_points_name_en": "Oral Hygiene Instruction and Follow-up Management",
+    "clinical_description_zh": "口腔卫生指导与随访管理是口腔疾病预防与治疗的核心环节，需结合患者个体化风险、行为心理学及数字化工具，建立“教育-执行-监测”闭环体系，实现长期口腔健康维护。",
+    "clinical_description_en": "Oral hygiene instruction and follow-up management are central to prevention and therapy, integrating individualized risk assessment, behavioral science, and digital tools to establish a closed-loop “education–implementation–monitoring” system for sustained oral health.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "E-18",
+    "knowledge_points_name_zh": "有效患者沟通与知情同意要点",
+    "knowledge_points_name_en": "Effective Patient Communication and Informed Consent Essentials",
+    "clinical_description_zh": "有效患者沟通与知情同意是口腔诊疗中的核心内容，直接影响治疗效果、患者满意度及医疗纠纷风险。",
+    "clinical_description_en": "Effective patient communication and informed consent are core to dental care, directly impacting outcomes, satisfaction, and medicolegal risk.",
+    "weight": "4"
+  },
+  {
+    "knowledge_points_id": "E-19",
+    "knowledge_points_name_zh": "多学科协作与转诊时机",
+    "knowledge_points_name_en": "Multidisciplinary Collaboration and Referral Timing in Dental Care",
+    "clinical_description_zh": "多学科协作与转诊时机的把控是复杂口腔病例管理的核心策略，旨在整合专科优势资源、规避治疗盲区，并实现患者全身-口腔健康的系统性管理，例如复杂种植修复、正畸-正颌联合治疗、系统性疾病口腔管理、口腔肿瘤综合治疗等。",
+    "clinical_description_en": "Judicious use of multidisciplinary collaboration and timely referral is a key strategy for complex dental cases, integrating specialty expertise to avoid blind spots and provide systemic oral–systemic care—for example, complex implant rehabilitation, combined orthodontic–orthognathic therapy, systemic disease–related oral management, and comprehensive oral oncology care.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "E-20",
+    "knowledge_points_name_zh": "特殊人群行为管理",
+    "knowledge_points_name_en": "Behavioral Management in Special Populations",
+    "clinical_description_zh": "特殊人群（儿童、老年、残障、焦虑症患者等）的行为管理，需结合生理、心理及社会因素制定个体化策略，以确保诊疗安全性与患者合作度。",
+    "clinical_description_en": "Behavioral management for special populations (children, older adults, persons with disabilities, and anxious patients) should integrate physiologic, psychological, and social factors to ensure procedural safety and patient cooperation.",
+    "weight": "2"
+  },
+  {
+    "knowledge_points_id": "E-21",
+    "knowledge_points_name_zh": "系统性疾病控制指导",
+    "knowledge_points_name_en": "Guidance for Systemic Disease Management in Dental Care",
+    "clinical_description_zh": "系统性疾病患者的牙科治疗需基于全身健康状态的动态评估与精准调控，以实现口腔治疗安全性与远期疗效的平衡，例如糖尿病、心血管疾病、抗凝患者、慢性肾病、免疫抑制状态等）。",
+    "clinical_description_en": "Dental care for patients with systemic disease should be guided by dynamic assessment and precise control of overall health to balance procedural safety and long-term outcomes, including patients with diabetes, cardiovascular disease, anticoagulation, chronic kidney disease, and immunosuppression.",
+    "weight": "2"
+  }
+]

@@ -1,0 +1,1366 @@
+[
+  {
+    "doc_id": "1-0f7b9060",
+    "title": "Substance abuse: case management and dental treatment",
+    "language": "en",
+    "patient_case": "# Structured Case Summary\n\n## Patient Basic Information\n- Not mentioned\n\n## Chief Complaint and Key Intra/Extraoral Examination Points\n- Not mentioned as specific patient case; generalized observations for substance abusers include:\n  - Bleeding gums, halitosis, poor oral hygiene\n  - Rampant caries (especially anterior smooth and interproximal surfaces), “meth mouth” — blackened, stained, crumbling teeth\n  - Cervical tooth substance loss, dental attrition, enamel erosion, fractured teeth\n  - Xerostomia, inflamed or hypertrophied gingiva, pseudo-periodontal pockets\n  - Oral mucosal ulcerations, frictional keratosis, traumatic lesions, angular cheilitis, glossitis, candidiasis\n  - Bruxism, clenching, TMD symptoms (joint/muscle tenderness)\n  - Perforated nasal septum/palate (cocaine users), saddle nose deformity\n  - Red atrophic oral mucosa, leukoplakia, uvulitis, parotid enlargement\n\n## Imaging and Important Laboratory Tests\n- Not mentioned\n\n## Medical History and Medication/Substance Use History\n- Substance use history: cocaine, opiates, marijuana/cannabis, methamphetamine (“Tik”), MDMA, LSD, alcohol, nyaope (heroin + adulterants), prescription analgesic abuse\n- Common co-morbidities: depression, anxiety, personality disorders, hepatitis C, HIV, cardiovascular disease, liver dysfunction, immunosuppression, malnutrition, neurological disorders\n- Behavioral indicators: missed appointments, pharmacy/dentist shopping, claiming allergies to non-narcotics to obtain opioids, pre-appointment substance use to reduce anxiety\n- Medication interactions: avoidance of adrenaline-containing anesthetics in stimulant users; caution with acetaminophen in hepatic impairment; NSAIDs contraindicated with alcohol due to bleeding risk; opioid potentiation by MA/cocaine\n- Screening tools referenced: ADA health questionnaire (Annexure 2), Short Michigan Alcoholism Screening Test—Geriatric Version (Table 4), CAGE Questionnaire\n- Urine drug testing (UDT) suggested for monitoring adherence in rehabilitation settings",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "Selection, Dosage, and Contraindications of Local Anesthetics in Dentistry",
+        "scoring_type": "binary",
+        "pass_criteria": "Avoid adrenaline-containing local anesthetics in patients high on methamphetamine or cocaine due to risk of hypertensive crisis, CVA, or MI; use vasoconstrictor-free anesthetics; defer treatment for at least 6 hours after last methamphetamine use.",
+        "fail_criteria": "Administering adrenaline-containing local anesthetics to patients actively under influence of stimulants like methamphetamine or cocaine, leading to potentiated sympathomimetic response and cardiovascular emergencies.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-03",
+        "criteria_name": "Drug–Drug Interaction Alerts in Dental Pharmacotherapy",
+        "scoring_type": "binary",
+        "pass_criteria": "Recognize and avoid drug interactions such as opioids potentiating respiratory depression in methamphetamine users; avoid NSAIDs with alcohol due to gastric hemorrhage risk; consult physician when prescribing analgesics to substance abusers.",
+        "fail_criteria": "Prescribing opioid analgesics without considering potentiation of respiratory depression in MA/cocaine users; combining NSAIDs with alcohol without warning, increasing risk of GI hemorrhage; failing to consult physician for polypharmacy risk.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "Safety Assessment for Special Populations (Pediatric, Pregnant/Postpartum, Elderly, and Polypharmacy)",
+        "scoring_type": "binary",
+        "pass_criteria": "For geriatric alcoholic patients, avoid intravenous sedation and nitrous oxide due to risk of respiratory/cardiovascular depression; use lower anesthetic dosages; protect airway during surgery; avoid OTC medications containing alcohol to prevent relapse.",
+        "fail_criteria": "Using IV sedation or nitrous oxide in geriatric alcoholic patients without recognizing risk of triggering relapse or causing respiratory depression; prescribing OTC liquid preparations containing alcohol; ignoring hepatic impairment when dosing amide anesthetics.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-02",
+        "criteria_name": "Accuracy of Caries Grading and Diagnosis",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Identifies caries pattern specific to methamphetamine users: blackened, stained, crumbling teeth with rampant Class V lesions ('meth mouth').",
+            "score": 9
+          },
+          {
+            "rule_content": "Notes that caries progression in substance abusers resembles Sjogren’s syndrome—slower with periods of arrest—due to intermittent oral hygiene practices.",
+            "score": 7
+          },
+          {
+            "rule_content": "Recognizes anterior buccal and interproximal caries as red flag for substance abuse, differing from typical posterior caries in general population.",
+            "score": 8
+          },
+          {
+            "rule_content": "Attributes caries etiology to xerostomia, acidic drug composition, high sugar intake, vomiting, and parafunctional habits like grinding.",
+            "score": 7
+          }
+        ],
+        "weight": "1"
+      },
+      {
+        "criteria_id": "E-04",
+        "criteria_name": "Assessment of Periodontal Disease Severity",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Describes gingival presentation in substance abusers as cherry-red, edematous, glistening, with loss of stippling and easy bleeding.",
+            "score": 8
+          },
+          {
+            "rule_content": "Associates periodontal disease in substance abusers with heavy plaque accumulation, xerostomia, immunosuppression from opioids, and fungal infections.",
+            "score": 7
+          },
+          {
+            "rule_content": "Notes symptoms including bad breath, loose teeth, abscesses, and frequent toothaches as indicators of advanced periodontal breakdown.",
+            "score": 6
+          },
+          {
+            "rule_content": "Recommends stabilization of periodontal condition before definitive restorative work due to poor prognosis without disease control.",
+            "score": 7
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-19",
+        "criteria_name": "Multidisciplinary Collaboration and Referral Timing in Dental Care",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Advises referral to physician or substance abuse specialist before dental treatment to manage addiction and medical comorbidities.",
+            "score": 9
+          },
+          {
+            "rule_content": "Encourages dentists to be familiar with community treatment resources and make referrals when indicated for substance abuse disorders.",
+            "score": 8
+          },
+          {
+            "rule_content": "Recommends consultation with patient’s physician regarding history of substance use disorder to coordinate safe prescribing and treatment planning.",
+            "score": 8
+          },
+          {
+            "rule_content": "Suggests urine drug testing (UDT) in collaboration with substance abuse specialists to monitor adherence to rehabilitation plans.",
+            "score": 6
+          },
+          {
+            "rule_content": "Promotes integrated multi-health team approach involving psychologists, counselors, dieticians, and physicians for comprehensive case management.",
+            "score": 7
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "30-f258f5d0",
+    "title": "Recurrent symptomatic cemento-osseous dysplasia: A case report",
+    "language": "en",
+    "patient_case": "# Structured Case Summary\n\n## Patient Basic Information\n- Female, 40 years old.\n- Referred to Chonbuk National University Dental Hospital for evaluation of pain in the tooth on chewing.\n- Symptom began 3 months after restoration of the lower right first molar with a metal crown at a local dental clinic.\n\n## Chief Complaint and Key Intra/Extraoral Examination Points\n- Chief complaint: Pain in the tooth on chewing.\n- Extraoral examination: Within normal limits.\n- Intraoral examination: Metal crown on the right mandibular first molar; overlying gingiva and mucosa normal, no clinical signs of inflammation.\n- Pulp vitality test: Not performed due to the presence of the metal crown.\n\n## Imaging and Important Laboratory Tests\n- Panoramic radiograph: Multiple radiopaque masses surrounded by radiolucent halos in apical regions of lower right first, second, and third molars and lower left second molar; completely radiopaque lesion in apical area of right maxillary first molar; lesions separated from adjacent teeth by radiolucent line without root resorption or displacement.\n- Cone-beam computed tomography (CBCT): Non-homogenous sclerotic masses with radiolucent rims involving apices of right mandibular second premolar, first and second molars, left mandibular second premolar, and first and second molars; invasion of cortical bone without expansion or perforation noted at left and right mandibular first molars.\n- Tc-99m MDP scintigraphy: High uptake in posterior maxilla and mandible, higher in right mandible, suggesting active lesion growth.\n- Follow-up imaging (3 years post-op): Recurrent sclerotic masses with radiolucent halos at surgical sites; downward displacement of mandibular canal; perforation of lingual cortical plate near right mandibular second molar.\n\n## Medical History and Medication/Substance Use History\n- Systemic diseases: Not mentioned.\n- Allergy history: Not mentioned.\n- Surgical history: Two operations for FCOD — initial resection of symptomatic mandibular lesions, followed by secondary surgery removing affected bone including right mandibular second premolar and second molar.\n- Long-term medications and substance use habits: Not mentioned.",
+    "criteria": [
+      {
+        "criteria_id": "S-02",
+        "criteria_name": "Rational Use of Antibiotics in Dental Practice",
+        "scoring_type": "binary",
+        "pass_criteria": "Antibiotics were considered or administered in response to secondary infection risk following dental restoration and surgical resection, as evidenced by histopathologic confirmation of inflammatory cell infiltration post-surgery.",
+        "fail_criteria": "No antibiotic prophylaxis or therapeutic regimen documented despite confirmed secondary infection indicated by inflammatory cell infiltration in histopathology and persistent symptomatic presentation post-surgery.",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "S-06",
+        "criteria_name": "Risk Assessment of Infection Spread in Oral and Maxillofacial Regions",
+        "scoring_type": "binary",
+        "pass_criteria": "Infection risk was assessed based on lesion exposure to oral flora post-restoration and cortical bone invasion without expansion/perforation initially, with later confirmation of lingual cortical plate perforation indicating progression.",
+        "fail_criteria": "Failure to identify or document infection spread risk despite radiographic evidence of cortical bone invasion and subsequent perforation, leading to persistent symptoms and recurrence.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-01",
+        "criteria_name": "Guideline-Based Systematic Differential Diagnosis in Dentistry",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Differential diagnosis explicitly included periapical inflammatory lesions versus florid cemento-osseous dysplasia based on radiographic symmetry, mixed radiolucent-radiopaque pattern, and pulp vitality status.",
+            "score": 9
+          },
+          {
+            "rule_content": "Pulp vitality test was not performed due to metal crown, acknowledged as a diagnostic limitation in the case text.",
+            "score": -3
+          },
+          {
+            "rule_content": "Symptomatic presentation triggered reassessment of initial diagnosis and led to histopathologic confirmation, demonstrating diagnostic escalation aligned with clinical guidelines.",
+            "score": 7
+          }
+        ],
+        "weight": "1"
+      },
+      {
+        "criteria_id": "E-15",
+        "criteria_name": "Bone Volume Assessment for Dental Implants",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Case discussion explicitly referenced concerns about implant placement in regions of higher radiopacity due to hypovascularity and infection susceptibility, indicating bone quality assessment.",
+            "score": 6
+          },
+          {
+            "rule_content": "CBCT scans documented lesion invasion into cortical bone and downward displacement of the mandibular canal, providing spatial metrics relevant to implant planning.",
+            "score": 8
+          }
+        ],
+        "weight": "5"
+      }
+    ]
+  },
+  {
+    "doc_id": "42-9bf1079f",
+    "title": "Immediate bleeding complications in dental implants: A systematic review",
+    "language": "en",
+    "patient_case": "# Structured Case Summary\n\n## Patient Basic Information\n- Not mentioned (the input is a systematic review aggregating data from 15 studies involving multiple individual case reports; no single patient’s gender, age, visit background, or chief complaint is consistently detailed across the entire text).\n\n## Chief Complaint and Key Intra/Extraoral Examination Points\n- Not mentioned (the systematic review does not present unified intraoral or extraoral examination findings for any specific patient; it aggregates complications such as sublingual hematoma, airway obstruction, and profuse bleeding observed post-implant placement).\n\n## Imaging and Important Laboratory Tests\n- Main imaging findings: Lingual vascular canals identified in mandible via CT or cadaver studies — lateral lingual canals (LLCs) prevalent in canine region (69–80%), medial lingual canals (MLCs) in incisor region (33.1–100%); distance from sublingual/submental arteries to alveolar crest ~15 mm in incisor/canine zones; diameter of implicated arteries ~0.6–2.0 mm; anastomoses between alveolar antral artery (AAA) and infraorbital artery (IOA) found in 44–100% of cases depending on modality.\n- Key laboratory indicators: Not mentioned.\n\n## Medical History and Medication/Substance Use History\n- Systemic diseases: Not mentioned.\n- Allergy history: Not mentioned.\n- Surgical history: Implant placement surgery in anterior mandible or maxillary sinus lift (in one case).\n- Long-term medications: Excluded if anticoagulation treatment was used (per exclusion criteria).\n- Substance use habits: Not mentioned.",
+    "criteria": [
+      {
+        "criteria_id": "S-05",
+        "criteria_name": "Perioperative Management of Patients on Anticoagulation",
+        "scoring_type": "binary",
+        "pass_criteria": "Exclusion of patients receiving anticoagulation treatment as per inclusion/exclusion criteria in the systematic review methodology.",
+        "fail_criteria": "Inclusion of anticoagulated patients in bleeding complication analysis without stratification or adjustment for anticoagulant type or dosing.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-08",
+        "criteria_name": "Risk Assessment for Major Oral Hemorrhage",
+        "scoring_type": "binary",
+        "pass_criteria": "Identification of lingual cortical perforation and sublingual artery damage as primary etiology; specification of implant length ≥15mm as risk factor; location-specific risk (mandibular canine) explicitly documented.",
+        "fail_criteria": "Failure to identify vascular anatomy, implant length, or cortical plate perforation as contributors to hemorrhage despite available case data.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-09",
+        "criteria_name": "Emergency Management of Airway Obstruction in Dental Settings",
+        "scoring_type": "binary",
+        "pass_criteria": "Airway securing prioritized via intubation (41% of cases) or tracheostomy (47% of cases) in response to life-threatening bleeding and hematoma formation in floor of mouth.",
+        "fail_criteria": "No mention of airway management despite documented cases of massive sublingual hematoma and near-fatal obstruction post-implant placement.",
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-15",
+        "criteria_name": "Bone Volume Assessment for Dental Implants",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Mandibular blood vessel proximity to alveolar crest (15mm in incisor/canine region) cited as anatomical constraint influencing implant length selection.",
+            "score": 8
+          },
+          {
+            "rule_content": "Recommendation to use shorter implants (<15mm) in anterior mandible to avoid arterial injury based on radiographic and cadaveric studies.",
+            "score": 7
+          },
+          {
+            "rule_content": "Lingual vascular canals (LLC/MLC) identified via CT/cadaver studies with frequency and diameter data linked to bleeding risk zones.",
+            "score": 6
+          },
+          {
+            "rule_content": "Maxillary sinus vascular anatomy (AAA-IOA anastomosis, 1.0mm diameter, 11.2–19mm from crest) analyzed for upper jaw implant bleeding risk.",
+            "score": 5
+          }
+        ],
+        "weight": "5"
+      }
+    ]
+  },
+  {
+    "doc_id": "80-0cc1322d",
+    "title": "同期切除关节结节避免颞下颌关节外强直术后脱位1例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：男性  \n- 年龄：19岁  \n- 就诊背景与主诉：因“张口受限5年”于2021年8月就诊于武汉大学口腔医学院口腔颌面外科。\n\n## 主诉与口内外检查要点\n- 主诉原文要点：强行张口时双侧颞下颌关节疼痛伴弹响；5年前有颏部撞击史。  \n- 口腔外检查：面部左右基本对称，下颌后缩，小下颌；开口度 1.2 cm，开口型直线型；被动张口度 1.4 cm，被动张口时右侧颞下颌关节外侧疼痛；双侧颞下颌关节开口过程多声弹响。  \n- 口腔内检查：唇舌未见明显异常；口腔卫生差，后牙牙石 (++)；全口多颗牙龋坏；口内黏膜触诊质软、无明显异常；咀嚼肌无压痛。\n\n## 影像学与重要实验室检查\n- 影像学主要发现：CT示双侧颞下颌关节前间隙增宽、后间隙变窄；双侧髁突局部骨质增生、变尖；双侧冠突明显伸长、延伸至颧弓上缘水平；双侧冠突前斜面及其对应颧上颌缝区骨质硬化、增生；关节结节属盒状型（后斜面坡度陡峭，关节窝较深）。  \n- 关键实验室指标：未提及。\n\n## 既往史与药物/物质使用史\n- 系统疾病：否认其他全身性疾病史。  \n- 过敏史：未提及。  \n- 手术史：4年前曾接受3次透明质酸钠颞下颌关节上腔注射治疗（非手术）。  \n- 长期用药：未提及长期用药史。  \n- 物质使用习惯：否认咀嚼槟榔史、抽烟史、饮酒史。",
+    "criteria": [
+      {
+        "criteria_id": "S-07",
+        "criteria_name": "颞下颌关节脱位紧急处理",
+        "scoring_type": "binary",
+        "pass_criteria": "术中发现双侧颞下颌关节容易脱位后，根据术前设计立即沿导板截骨切除双侧关节结节，术后3个月随访无脱位发生。",
+        "fail_criteria": "术中发现关节易脱位但未采取任何干预措施；术后发生脱位且未记录处理方案。",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-01",
+        "criteria_name": "基于指南的系统性鉴别诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "明确列出需与颞下颌关节内强直相鉴别的要点，包括X线特征（关节间隙消失、骨性融合）。",
+            "score": 8
+          },
+          {
+            "rule_content": "结合病史、专科检查及影像学结果综合判断为双侧颞下颌关节外强直（CPH）和颞下颌骨关节病，非单一依赖主观症状。",
+            "score": 7
+          }
+        ],
+        "weight": "1"
+      },
+      {
+        "criteria_id": "E-08",
+        "criteria_name": "阻生牙拔除影像学评估",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "使用CT三维重建模型进行虚拟截骨设计并制作3D打印截骨导板，用于术中精准定位冠突与关节结节截骨线。",
+            "score": 10
+          },
+          {
+            "rule_content": "术前CT明确显示冠突延伸至颧弓上缘、对应骨质硬化增生，为手术入路选择提供解剖依据。",
+            "score": 8
+          }
+        ],
+        "weight": "5"
+      }
+    ]
+  },
+  {
+    "doc_id": "8-9dfcb1ac",
+    "title": "Advances in the Diagnosis of Oral Premalignant and Malignant Lesions",
+    "language": "en",
+    "patient_case": "# Structured Case Summary\n\n## Content Type Identification\n- Input content type: Review literature\n- Processing strategy: Construct typical case\n\n## Patient Basic Information\n- Male, 58 years old, referred by primary care dentist for evaluation of persistent white patch on right buccal mucosa noted during routine screening.\n- Typical case constructed based on literature: Chronic tobacco smoker (1 pack/day for 40 years), occasional alcohol user, over age 45, fitting high-risk demographic profile described in the review.\n\n## Chief Complaint and Intra/Extraoral Examination Key Points\n- Chief complaint: Asymptomatic rough white patch inside right cheek, present for >6 months without change; no pain or bleeding.\n- Intraoral exam: 1.5 cm × 2 cm non-homogeneous leukoplakia with mixed red-white areas on right posterior buccal mucosa, irregular borders, slightly raised surface. Adjacent mucosa appears clinically normal. No ulceration or induration.\n- Extraoral exam: No cervical lymphadenopathy, no facial asymmetry or skin lesions.\n- Toluidine blue staining applied: Intense uptake in central portion of lesion, guiding targeted biopsy site selection.\n\n## Imaging and Important Laboratory Examinations\n- Incisional biopsy from toluidine-blue-positive zone: Histopathology shows moderate epithelial dysplasia; margins appear histologically clear but molecular analysis not yet performed.\n- Molecular LOH testing (loss of heterozygosity): Positive for chromosomal loss at 3p14 and 9p21; negative for 4q, 8p, 11q, 13q, 17p — classified as intermediate-risk premalignant lesion per molecular model.\n- DNA content analysis: Diploid pattern, correlating with lower progression risk despite histologic dysplasia.\n- Exfoliative cytology with molecular profiling from lesion and contralateral “normal” mucosa: Detected identical 3p/9p LOH in lesion sample; no LOH in control site. Computer-assisted cytology flagged nuclear atypia.\n\n## Medical History and Drug/Substance Use History\n- Past medical history: Hypertension, controlled with lisinopril; no diabetes or immunosuppression.\n- Allergies: None reported.\n- Surgical history: Appendectomy at age 20; no prior head/neck surgery or cancer.\n- Substance use: Active smoker (40 pack-years); occasional alcohol (2–3 drinks/week).\n- No prior oral cancer or upper aerodigestive tract malignancy.\n- Family history: Father died of laryngeal SCC at age 68.\n\n## Treatment Key Points\n- Treatment plan: Wide local excision with 5 mm clinical margins guided by toluidine blue staining and pre-op molecular mapping. Frozen section not used; instead, post-excision margin assessment planned via LOH testing of peripheral tissue samples to confirm molecular clearance.\n- Rationale: Literature supports that histologically “clear” margins may retain molecular abnormalities; LOH-guided margin assessment reduces recurrence risk.\n- Adjuvant follow-up: Quarterly clinical exams with toluidine blue re-evaluation and exfoliative cytology with molecular markers (LOH, p16, p53) every 6 months to monitor field cancerization and early recurrence.\n- Prognosis: Intermediate risk of malignant transformation (~15–20% over 5 years without intervention); expected reduction to <5% with complete molecular clearance at margins. Patient counseled on tobacco cessation as primary chemopreventive measure.\n- Educational value: Demonstrates integration of molecular diagnostics into clinical decision-making, biopsy site selection, margin assessment, and long-term surveillance — aligning with literature’s emphasis on transitioning from purely histologic to molecular-pathologic staging.",
+    "criteria": [
+      {
+        "criteria_id": "S-10",
+        "criteria_name": "Early Signs Recognition of Local Anesthetic Systemic Toxicity (LAST)",
+        "scoring_type": "binary",
+        "pass_criteria": "Not applicable: Case report does not mention administration or use of local anesthetics, nor describe signs, symptoms, or management related to LAST.",
+        "fail_criteria": "Failure to recognize or report early signs of LAST when local anesthetics are used; however, no such scenario is presented in the case text.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-11",
+        "criteria_name": "Recognition and Emergency Management of Anaphylactic Shock",
+        "scoring_type": "binary",
+        "pass_criteria": "Not applicable: Case report does not describe administration of drugs or materials known to cause Type I hypersensitivity reactions (e.g., local anesthetics, antibiotics, latex), nor any signs or emergency management of anaphylactic shock.",
+        "fail_criteria": "Failure to identify or manage anaphylactic shock when allergens are introduced; however, no allergen exposure or reaction is documented in the case text.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-06",
+        "criteria_name": "Early Clinical Indicators of Oral Neoplasms",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Case explicitly identifies erythroplakia as a higher-risk lesion for malignancy.",
+            "score": 9
+          },
+          {
+            "rule_content": "Case explicitly identifies leukoplakia as a premalignant lesion with variable risk of malignant transformation.",
+            "score": 8
+          },
+          {
+            "rule_content": "Case explicitly mentions ulcerative lesions as potentially higher risk for malignancy.",
+            "score": 7
+          },
+          {
+            "rule_content": "Case explicitly references non-healing or suspicious mucosal lesions requiring biopsy and molecular assessment for progression risk.",
+            "score": 8
+          },
+          {
+            "rule_content": "Case explicitly notes that lesion location (e.g., high-risk oral sites) correlates with more advanced molecular changes despite similar histology.",
+            "score": 7
+          },
+          {
+            "rule_content": "Case does not mention cervical lymphadenopathy as an early indicator of oral neoplasm.",
+            "score": -3
+          },
+          {
+            "rule_content": "Case does not mention tooth mobility or migration as early indicators of oral neoplasm.",
+            "score": -3
+          }
+        ],
+        "weight": "4"
+      }
+    ]
+  },
+  {
+    "doc_id": "98-afbf2e14",
+    "title": "IV期牙周炎上下颌 All-on-4®即刻种植即刻负重 1 例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：男  \n- 年龄：57岁（就诊时），62岁（摘要提及）  \n- 就诊背景与主诉：10年前行上下颌烤瓷固定桥义齿修复，近1年来感觉烤瓷牙松动不适，影响进食，于2016年11月来院要求种植修复。\n\n## 主诉与口内外检查要点\n- 主诉原文要点：烤瓷牙松动不适，影响咬物/进食。  \n- 口外检查：颌面部大致对称，面部比例协调，下颌运动正常，双侧颞下颌关节未见异常。  \n- 口内检查：  \n  - 18、38松动Ⅱ度；36、37松动Ⅲ度；37颊侧黏膜处可见黄豆大小脓包，触诊有波动感。  \n  - 16、24缺失，17~27烤瓷桥修复，基牙冠边缘不密合，牙龈退缩。  \n  - 32、42缺失，可摘局部义齿修复；46、47缺失，44~48烤瓷桥修复，修复体松动I～Ⅱ度，基牙冠边缘不密合。  \n  - 双侧后牙咬合关系稳定。\n\n## 影像学与重要实验室检查\n- 影像学主要发现：  \n  - 曲面体层片及CBCT示：25、26、36、37根尖周阴影，牙槽骨吸收至根尖。  \n  - 上下颌余留牙齿牙槽骨不同程度吸收至根长1/2~2/3。  \n- 关键实验室指标：未提及。\n\n## 既往史与药物/物质使用史\n- 系统疾病：否认全身系统性疾病。  \n- 过敏史：否认药物过敏史。  \n- 手术史：拔牙史、修复史、洁治史。  \n- 长期用药：未提及。  \n- 物质使用习惯：否认吸烟史。",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "口腔局麻药选择、剂量与禁忌症",
+        "scoring_type": "binary",
+        "pass_criteria": "使用阿替卡因肾上腺素注射液进行局部麻醉，病例中未出现局麻相关不良反应或禁忌症记录，符合操作安全要求。",
+        "fail_criteria": "未记录局麻药物名称或剂量；在已知心血管禁忌情况下仍使用含肾上腺素局麻药；出现局麻中毒或过敏未处理。",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-12",
+        "criteria_name": "拔牙禁忌症识别",
+        "scoring_type": "binary",
+        "pass_criteria": "术前评估患者无全身系统性疾病及药物过敏史，否认吸烟史，未见活动性感染未控制即拔牙，符合拔牙安全指征。",
+        "fail_criteria": "在急性感染期、未控制的全身疾病（如心梗6月内、未控高血压）或双磷酸盐用药期间实施拔牙手术。",
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-04",
+        "criteria_name": "牙周病严重程度评估",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "明确诊断为广泛型IV期牙周炎C级，依据包括邻面附着丧失≥5mm、骨吸收至根中1/3及以上、失牙≥5颗、牙松动≥II度等。",
+            "score": 10
+          },
+          {
+            "rule_content": "影像学检查（曲面体层片、CBCT）显示余留牙牙槽骨吸收至根长1/2~2/3，支持IV期分期诊断。",
+            "score": 8
+          },
+          {
+            "rule_content": "口内检查记录多颗牙齿松动III度及根尖周阴影，作为临床严重性佐证。",
+            "score": 7
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-12",
+        "criteria_name": "修复方案选择合理性",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "提供四种修复方案并分析优劣，最终选择All-on-4®即刻种植即刻负重，符合患者IV期牙周炎状态及功能需求。",
+            "score": 9
+          },
+          {
+            "rule_content": "方案四避免了延期种植所需骨增量手术，缩短治疗周期，降低费用，文献支持其高成功率，决策合理。",
+            "score": 8
+          },
+          {
+            "rule_content": "患者知情同意后选择分次治疗，尊重患者意愿且降低单次手术创伤，体现个体化设计。",
+            "score": 7
+          },
+          {
+            "rule_content": "5年随访显示种植体骨结合良好、功能稳定，仅发生可修复机械并发症，验证方案长期有效性。",
+            "score": 8
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "口腔卫生指导与随访管理",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "治疗方案中包含口腔卫生指导及健康宣教，作为所有治疗方案的第一步骤。",
+            "score": 6
+          },
+          {
+            "rule_content": "术后每3个月随访，指导使用间隙刷、冲牙器、牙线等工具控制菌斑，符合种植体维护指南。",
+            "score": 8
+          },
+          {
+            "rule_content": "5年内每年复查并记录软硬组织稳定性及X线骨水平，体现系统性长期管理。",
+            "score": 7
+          },
+          {
+            "rule_content": "发现机械并发症后及时返修并调整咬合，避免进一步损伤，体现主动干预。",
+            "score": 7
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "54-bcbdce3f",
+    "title": "上颌中切牙与多生牙融合伴牙内陷5根管治疗1例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：女性  \n- 年龄：29岁  \n- 就诊背景与主诉：因“右上前牙形态异常，修复转诊口内治疗”就诊；患者因上颌前牙形态发育异常、不美观，在外院建议拔除后种植，不接受该方案，遂就诊于我院修复科，因牙体预备有穿髓风险转至牙体牙髓科行根管治疗。\n\n## 主诉与口内外检查要点\n- 主诉原文要点：“右上前牙形态异常，修复转诊口内治疗”  \n- 口腔检查关键体征：  \n  - 11颊面宽大，中央明显凹陷，较21大；𬌗面无切端形态，呈前磨牙形态，中央有融合凹陷；舌侧大量菌斑，近中牙龈退缩。  \n  - 牙周探诊：B-323、L-373；舌侧中央可探及7 mm牙周袋。  \n  - 叩诊同对照牙，牙髓电活力测试无异常。  \n  - 咬合状态：11、21覆𬌗覆盖关系正常。\n\n## 影像学与重要实验室检查\n- 影像学主要发现：  \n  - X线根尖片：11形态不规则，根管影像不清晰，根尖周见低密度透射影，牙槽骨未见明显吸收。  \n  - 小视野CBCT：11近中部位2根管、远中部位3根管，根尖区有骨质缺损；冠-矢-轴状面显示釉牙骨质界下轴向凹陷，倾向RDI II型牙内陷。  \n- 关键实验室指标：未提及\n\n## 既往史与药物/物质使用史\n- 系统疾病：否认系统病史  \n- 过敏史：否认药物过敏史  \n- 手术史：未提及  \n- 长期用药与物质使用习惯：未提及",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "口腔局麻药选择、剂量与禁忌症",
+        "scoring_type": "binary",
+        "pass_criteria": "使用2%盐酸甲哌卡因/肾上腺素注射液进行颊、腭侧局部浸润麻醉，病例未提及禁忌症或不良反应。",
+        "fail_criteria": "未记录局麻药物名称、浓度或注射部位；或患者有明确禁忌症（如严重心血管疾病）仍使用含肾上腺素局麻药。",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-13",
+        "criteria_name": "根管治疗并发症预防",
+        "scoring_type": "binary",
+        "pass_criteria": "术中使用显微镜、CBCT影像辅助、显微超声技术及可预弯镍钛器械探查根管，发现并处理了遗漏根管，术后X线显示充填严密。",
+        "fail_criteria": "未使用影像学或显微设备评估复杂根管形态，导致根管遗漏或器械分离未被识别处理。",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-10",
+        "criteria_name": "牙髓治疗方案选择",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "基于CBCT确认5根管结构后选择显微根管治疗而非拔除，符合保留天然牙原则。",
+            "score": 9
+          },
+          {
+            "rule_content": "术中调整策略，在首次遗漏根管后通过CBCT与显微超声重新探查并完成治疗。",
+            "score": 7
+          },
+          {
+            "rule_content": "选用Protaper Gold机用镍钛锉和EDDY声波荡洗，体现对复杂根管的适配性器械选择。",
+            "score": 6
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-19",
+        "criteria_name": "多学科协作与转诊时机",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "修复科评估存在穿髓风险后主动转诊至牙体牙髓科先行根管治疗，体现合理转诊。",
+            "score": 8
+          },
+          {
+            "rule_content": "根管治疗完成后观察3个月无不适再转修复科行冠修复，符合治疗阶段衔接规范。",
+            "score": 7
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "119-6746fb31",
+    "title": "骨性Ⅲ类错髓伴偏颌同时伴水平埋伏阻生尖牙的正畸-正颌联合治疗1例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：女性  \n- 年龄：初诊19岁  \n- 就诊背景：2016年8月就诊于第四军医大学口腔医学院正畸科  \n- 主诉：“下巴偏斜，牙齿不齐”，强烈要求改善面部偏斜  \n\n## 主诉与口内外检查要点\n- 主诉原文要点：自换牙后发现下颌右偏，现强烈要求改善面部偏斜  \n- 面部检查：\n  - 正面观：面下1/3略长，面部不对称，颏部右偏明显，微笑时加重\n  - 侧面观：凹面型，鼻唇角正常，颏部轮廓尚可\n- 口内检查：\n  - 恒牙列，53滞留，53、14反𬌗\n  - 上下牙弓卵圆形，宽度基本匹配\n  - 上中线较面中线右偏约1mm，下中线较面中线右偏约4mm\n  - 双侧磨牙近中关系，双侧尖牙近中关系\n  - 下前牙代偿性舌倾，口腔卫生一般\n- 颞下颌关节检查：\n  - 双侧颞下颌关节开闭口无弹响，髁突运动未见明显异常\n  - 无压痛（耳前关节区、颞肌、咬肌、翼内肌、翼外肌）\n  - 开口度正常，开闭口型均右偏\n\n## 影像学与重要实验室检查\n- 影像学主要发现：\n  - 头颅侧位X线片：\n    - SNA角81.6°，SNB角83.1°，ANB角-1.6°（骨性Ⅲ类错𬌗）\n    - U1-SN角108.3°，IMPA角77.9°，U1-L1角134°（下前牙舌倾代偿）\n    - ANS-Me/N-Me 54.9%（下面高偏小）\n  - 曲面体层片：\n    - 18、28存在，左侧下颌支高度大于右侧\n    - 13水平埋伏阻生，牙根形态基本正常，12—22牙根短小\n  - 头颅正位X线片：\n    - 颏下点右偏，右侧髁顶点至面中线距离大于左侧\n    - 上颌三角和下颌三角不对称\n  - 锥形束CT（导萌过程中）：\n    - 13与14牙根接近，导萌5个月后牙轴向有利方向移动\n    - 治疗结束示13、12、11、21、22、23牙根直立于牙槽骨中央，14根尖完整无吸收\n- 关键实验室指标：\n  - 宫颈骨龄分期：第2、3、4颈椎椎体下缘凹陷，第3、4颈椎呈长方形 → 宫颈骨龄6期（QCVM Ⅳ期）\n  - 下颌生长潜力预测：0.59 mm（表明生长发育高峰至少在初诊两年前已结束）\n\n## 既往史与药物/物质使用史\n- 系统疾病：全身健康状况良好，否认家族史  \n- 过敏史：未提及  \n- 手术史：无正畸治疗史；治疗期间行双颌手术（LeFort I型截骨+颏成形+矢状劈开）及13导萌术  \n- 长期用药：未提及  \n- 物质使用习惯：无口呼吸病史，无偏侧咀嚼习惯",
+    "criteria": [
+      {
+        "criteria_id": "S-14",
+        "criteria_name": "正畸治疗风险评估",
+        "scoring_type": "binary",
+        "pass_criteria": "术前评估13为水平埋伏阻生且根尖孔完全闭合，提示导萌难度大并存在失败可能；评估12—22牙根短小，牵引时避让邻牙牙根以防根吸收；使用不锈钢方丝稳定牙弓、腭弓加强支抗以防止支抗失控导致牵引失败。",
+        "fail_criteria": "未评估阻生牙骨阻力或支抗设计不足导致牵引失败；未识别邻牙牙根短小风险而施加不当力值造成根吸收；忽视成年患者根尖闭合状态强行导萌未告知失败风险。",
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-13",
+        "criteria_name": "正畸治疗计划制定",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "治疗计划明确分三阶段：术前正畸去代偿、双颌正颌手术、术后正畸联合导萌13，符合复杂病例分步处理原则。",
+            "score": 10
+          },
+          {
+            "rule_content": "术前正畸目标明确为解除下前牙舌倾代偿、匹配上下牙弓宽度，为正颌手术创造条件。",
+            "score": 8
+          },
+          {
+            "rule_content": "正颌手术方案具体描述截骨方式与移动量（如上颌LeFort I型截骨左移1mm、前移1.5mm；下颌右侧去骨3mm、左侧6mm），体现个体化设计。",
+            "score": 9
+          },
+          {
+            "rule_content": "13导萌方案包含外科开窗、导萌链牵引、推簧开辟间隙、定期根尖片监测、匣形曲调整14位置等多步骤技术组合，应对复杂阻生。",
+            "score": 10
+          },
+          {
+            "rule_content": "治疗计划预先告知13导萌存在失败风险，并备选拔牙再植或种植方案，体现风险沟通与预案准备。",
+            "score": 7
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-19",
+        "criteria_name": "多学科协作与转诊时机",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "正畸科与口腔颌面外科联合实施13闭合式导萌术，体现跨专科协作。",
+            "score": 9
+          },
+          {
+            "rule_content": "术前与口腔颌面外科会诊评估13拔除再植成功率低，从而选择试行导萌，显示专业意见整合。",
+            "score": 8
+          },
+          {
+            "rule_content": "治疗全程整合正畸与正颌外科，先正畸后手术再术后正畸，符合联合治疗规范流程。",
+            "score": 10
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "71-e48009b9",
+    "title": "前牙美学区及缺牙区软硬组织缺陷再生治疗1例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：男性\n- 年龄：43岁\n- 就诊背景：2020年5月27日就诊于浙江大学医学院附属第二医院牙周病专科\n- 主诉：前牙牙龈退缩伴冷热敏感20余年\n\n## 主诉与口内外检查要点\n- 主诉原文要点：20年前开始出现牙龈退缩、牙龈出血，逐渐加重；6周前行牙周基础治疗后出血好转，但前牙牙龈退缩仍存，影响美观并伴冷热酸痛。\n- 口腔卫生一般，软垢指数 1，牙石指数 1\n- 下前牙舌侧少量龈上结石\n- 探诊出血阳性百分比（BOP+%）：25.9%\n- 局部牙龈出血红肿，整体牙龈退缩，前牙尤甚\n- 13–23 Miller III度牙龈退缩，唇侧最深达 6 mm\n- 牙周探诊深度（PD）≤ 3 mm（前牙区），余牙 PD 1–4 mm，36 PD 1–9 mm\n- 附着丧失（AL）：1–6 mm（全口），36 AL 4–10 mm\n- 16缺失，颊侧前庭沟过浅，附着龈 1–2 mm，腭侧软组织凹陷\n- 31、41松动I度\n- 11、13颊侧颈部可见充填物，余牙存在楔状缺损\n- 前牙覆合覆盖正常，双侧磨牙中性关系\n\n## 影像学与重要实验室检查\n- 全口曲面体层X线片：全口牙槽骨吸收至根长1/3；16缺牙区骨破坏严重；36根分叉阴影\n- CBCT（16区）：颊侧剩余骨质疏松，腭侧骨壁丧失，牙槽嵴顶骨宽度 2.9 mm；15远中牙槽骨吸收至根长1/3，17近中吸收至根长1/2\n- CBCT（36区）：近中根舌侧牙槽骨吸收至根下1/3；远中舌根周围骨吸收近根尖，根分叉阴影明显\n- 无实验室检查数据提及\n\n## 既往史与药物/物质使用史\n- 否认食物、药物过敏史\n- 否认高血压、糖尿病、心脏病等系统性疾病史\n- 否认传染病史、手术史、外伤史\n- 偶有吸烟\n- 无长期用药史提及",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "口腔局麻药选择、剂量与禁忌症",
+        "scoring_type": "binary",
+        "pass_criteria": "病例中多次提及‘予局麻下’进行手术操作（如16种植体植入、游离龈移植术等），表明局麻使用符合常规安全操作，且未报告局麻相关不良反应或禁忌症事件。",
+        "fail_criteria": "未记录具体局麻药物名称、剂量或禁忌评估；患者出现局麻中毒、过敏或心血管事件等并发症。",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-15",
+        "criteria_name": "种植手术适应症判断",
+        "scoring_type": "binary",
+        "pass_criteria": "病例明确指出在16区先行骨增量手术改善骨量条件，待CBCT显示骨密度及宽度增加明显后才实施种植手术，符合解剖条件与分期治疗原则。",
+        "fail_criteria": "未评估骨量直接种植；在急性感染期或严重系统性疾病未控制情况下实施种植；忽略吸烟等风险因素未干预即手术。",
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-15",
+        "criteria_name": "种植骨量评估",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "术前使用CBCT精确测量16区牙槽嵴顶骨宽度（2.9mm）并描述颊腭侧骨壁缺损情况，作为骨增量指征。",
+            "score": 9
+          },
+          {
+            "rule_content": "术后7个月复查CBCT显示‘骨密度增高、牙槽嵴顶骨宽度增加、腭侧骨壁增厚’，定量评估骨增量效果。",
+            "score": 8
+          },
+          {
+            "rule_content": "根据影像评估结果决定延期种植，在骨量达标后才植入种植体，体现时机决策合理性。",
+            "score": 7
+          }
+        ],
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "口腔卫生指导与随访管理",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "基础治疗阶段明确进行‘口腔卫生宣教’，指导刷牙法（改良Bass法、唇颊侧旋转法）、牙线与牙缝刷使用。",
+            "score": 8
+          },
+          {
+            "rule_content": "多次记录复诊时‘口腔卫生尚可/一般’并对应软垢指数、牙石指数，体现动态监测。",
+            "score": 6
+          },
+          {
+            "rule_content": "要求患者‘绝对戒烟’并纳入C级牙周炎风险因素评估，体现行为干预。",
+            "score": 5
+          },
+          {
+            "rule_content": "建立完整治疗后随访体系，2024年1月复诊记录治疗后3年临床与影像数据，含预后评估与维护建议。",
+            "score": 7
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "110-8aeacc94",
+    "title": "生物功能性义齿用于重度低平牙槽嵴伴口干症的无牙颌 1 例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：女性\n- 年龄：老年（具体年龄未提及）\n- 就诊背景与主诉：全口牙齿缺失十年，曾于外院行全口义齿修复失败，因无法正常进食来诊；要求镶牙。\n\n## 主诉与口内外检查要点\n- 主诉原文要点：全口牙齿缺失十年，伴口干、类风湿性关节炎病史，既往义齿固位差、脱落、粘膜疼痛致修复失败。\n- 口腔内外检查关键体征：\n  - 面容衰老，口角下垂，口唇凹陷。\n  - 全口牙列缺失，腭穹窿扁平，双侧上颌结节无明显组织倒凹。\n  - 上颌牙槽嵴松软，前牙区高度宽度尚可；下颌重度吸收呈刃状。\n  - 下颌舌骨后窝区浅，磨牙后垫形态开闭口变化大，无硬化纤维组织。\n  - 舌后退 >4 cm（小开口状态），闭口时习惯性下颌前伸，舌系带附着较高。\n  - 口腔粘膜红亮，无瘢痕或溃疡。\n  - 静息唾液流率 <0.1 ml/min（餐后2小时测量，持续5分钟）。\n\n## 影像学与重要实验室检查\n- 影像学主要发现：\n  - CBCT示上下颌牙槽骨严重吸收。\n  - 右侧下颌神经管部分暴露。\n  - 左侧下颌牙槽嵴顶距神经管平均约 2.57 mm。\n- 关键实验室指标：\n  - 静息唾液流率检测值：<0.1 ml/min（诊断口干症依据，阈值参考<0.2 ml/min）。\n\n## 既往史与药物/物质使用史\n- 系统疾病：口干症、类风湿性关节炎（现无关节疼痛、弹响、开口受限）。\n- 过敏史：未提及。\n- 手术史：未提及。\n- 长期用药与物质使用习惯：\n  - 用药史（治疗期间）：谷维素片 10 mg tid，复合维生素片 100 mg tid，白芍总苷胶囊 0.6 g bid，金石漱口水 tid 含漱（口腔黏膜科规范用药4周后症状缓解）。",
+    "criteria": [
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "特殊人群（儿童、孕产期、老年与多重用药）安全评估",
+        "scoring_type": "binary",
+        "pass_criteria": "病例明确提及患者为老年女性，伴口干症、类风湿性关节炎病史，并记录联合使用谷维素片、复合维生素片、白芍总苷胶囊及金石漱口水，显示对老年多重用药与基础疾病状态的安全评估与药物选择依据。",
+        "fail_criteria": "未识别老年患者基础疾病或未评估多重用药风险；在已知口干症及类风湿性关节炎情况下仍使用可能加重口干或免疫抑制的药物而无替代方案。",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-16",
+        "criteria_name": "牙周治疗系统性风险",
+        "scoring_type": "binary",
+        "pass_criteria": "病例提及患者转诊至口腔黏膜科先行药物干预口干症状后再进行修复操作，体现对系统性疾病（口干症）影响口腔修复治疗风险的识别与前置管理。",
+        "fail_criteria": "未评估口干症对义齿固位及黏膜抵抗力的影响即直接进行修复；未控制唾液分泌减少风险导致义齿佩戴后发生黏膜压痛或感染。",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-12",
+        "criteria_name": "修复方案选择合理性",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "病例明确选择BPS生物功能性义齿修复重度低平牙槽嵴伴口干症无牙颌，符合该技术适应症。",
+            "score": 10
+          },
+          {
+            "rule_content": "修复前先于口腔黏膜科规范用药4周缓解口干症状后再行印模，体现修复时机与全身状况协同考虑。",
+            "score": 8
+          },
+          {
+            "rule_content": "采用AccidentXD托盘、哥特式弓描记、肌功能整塑等BPS标准化流程提升义齿边缘封闭和咬合稳定性。",
+            "score": 9
+          },
+          {
+            "rule_content": "最终修复体实现发音清晰、咀嚼效能高、面容改善，患者满意，证明功能美学目标达成。",
+            "score": 10
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-16",
+        "criteria_name": "修复治疗时机决策",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "在口干症未控制前未急于修复，而是先转诊黏膜科用药4周缓解症状后再启动修复流程。",
+            "score": 10
+          },
+          {
+            "rule_content": "修复前通过静息唾液流率检测（<0.1ml/min）客观评估口干严重程度，作为治疗时机依据。",
+            "score": 8
+          },
+          {
+            "rule_content": "在患者自述症状缓解且临床检查见腮腺导管少量液体溢出后才进行印模制取，确保组织条件稳定。",
+            "score": 9
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-19",
+        "criteria_name": "多学科协作与转诊时机",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "修复科医生主动将患者转诊至口腔黏膜科先行药物干预口干症，体现跨专科协作。",
+            "score": 10
+          },
+          {
+            "rule_content": "转诊后4周复评症状缓解与唾液分泌情况，再决定是否进入修复阶段，把握合理转诊时机。",
+            "score": 9
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "57-ba070531",
+    "title": "上颌第二磨牙C形根管伴重度牛牙症诊断和治疗1例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：男性  \n- 年龄：17岁  \n- 就诊背景与主诉：2个月前右上后牙因龋坏于外院行充填治疗，充填后出现冷热刺激痛、自发痛；1个月前行根管治疗术中发现根管不通，建议转诊，治疗后疼痛缓解但仍咬合不适。于2024年5月至首都医科大学附属北京口腔医院显微诊疗中心就诊。主诉为“右上后牙咬合不适1个月”。\n\n## 主诉与口内外检查要点\n- 主诉原文要点：右上后牙咬合不适1个月。  \n- 口腔检查关键体征：  \n  - 17𬌗面大面积牙色充填体，中央暂封材料，叩痛（±），不松动，牙龈无红肿，无窦道口，咬𬌗无异常。  \n  - 全口卫生状况一般，少量菌斑及软垢。  \n  - PD：2~3mm，BI：2~3mm。\n\n## 影像学与重要实验室检查\n- 影像学主要发现：  \n  - 根尖片：17冠部充填物高密度影达髓腔，根管内无充填物影像，根管影像不清晰，根管分叉位置低，根尖周未见明显低密度影。  \n  - CBCT轴位：17牙根及根管呈C形。  \n  - CBCT矢状位：髓腔窄深，根管分叉位置低，髓室底距CEJ约5.2mm；测量牛牙症指数（TI）：AB=11.8mm、AC=5.2mm，TI=44%，诊断为重度牛牙症。  \n  - CBCT冠状位：腭根根尖孔粗大。  \n- 关键实验室指标：未提及。\n\n## 既往史与药物/物质使用史\n- 系统疾病：无特殊。  \n- 过敏史：未提及。  \n- 手术史：2个月前外院充填治疗，1个月前外院尝试根管治疗未完成。  \n- 长期用药与物质使用习惯：未提及。",
+    "criteria": [
+      {
+        "criteria_id": "S-13",
+        "criteria_name": "根管治疗并发症预防",
+        "scoring_type": "binary",
+        "pass_criteria": "术前通过CBCT明确诊断并分析解剖变异，术中借助显微镜及超声器械建立直线通路，精准去除钙化物和峡区，避免器械分离或穿孔；化学预备采用2.5%次氯酸钠联合Er:YAG激光SWEEPS模式活化荡洗，确保不规则区域清洁；腭根因未闭合使用i-Root BP根尖屏障防止超填。",
+        "fail_criteria": "未使用影像学评估根管形态导致根管遗漏；未使用显微镜或超声设备强行探查造成根管穿孔；未针对未闭合根尖孔采取屏障技术导致封闭失败。",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-03",
+        "criteria_name": "牙髓病变诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "依据患者主诉冷热刺激痛、自发痛及外院开髓史，结合叩痛（±）与根尖片无根尖周低密度影，准确诊断为慢性牙髓炎。",
+            "score": 9
+          },
+          {
+            "rule_content": "利用CBCT轴位图像明确C形根管形态，符合Martins分类标准，并标注为E1型。",
+            "score": 8
+          },
+          {
+            "rule_content": "通过CBCT矢状位测量TI值（AB=11.8mm, AC=5.2mm, TI=44%），依据Keene标准确诊重度牛牙症。",
+            "score": 8
+          },
+          {
+            "rule_content": "鉴别诊断中排除毛发骨综合征，依据临床检查无卷曲头发、无釉质发育不全等体征。",
+            "score": 6
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-10",
+        "criteria_name": "牙髓治疗方案选择",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "选择显微根管治疗应对复杂C形根管与峡区结构，符合解剖难度要求。",
+            "score": 9
+          },
+          {
+            "rule_content": "机械预备选用机用镍钛锉，终末宽度根据根管类型设定（MB/DB：25/06；MB2：25/04），适配根管形态。",
+            "score": 7
+          },
+          {
+            "rule_content": "化学预备采用2.5%次氯酸钠全程冲洗+激光活化荡洗，增强峡区清洁效果，符合专家共识推荐。",
+            "score": 8
+          },
+          {
+            "rule_content": "充填方案差异化：腭根用i-Root BP根尖屏障（因根尖未闭合），其余根管用i-Root SP+热牙胶垂直加压，提高封闭性。",
+            "score": 9
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "口腔卫生指导与随访管理",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "治疗计划中包含“口腔卫生宣教”，体现基础预防干预。",
+            "score": 4
+          },
+          {
+            "rule_content": "术后安排3个月复诊评估临床症状与影像学结果，确认无不适、叩痛阴性、根充致密后行冠修复。",
+            "score": 7
+          },
+          {
+            "rule_content": "1年后复查记录嵌体边缘密合、无临床症状与阳性体征，完成长期疗效追踪。",
+            "score": 8
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "64-d04bdc76",
+    "title": "仅表现为恒牙早萌和口腔软组织增生的部分型一侧颜面肥大 1例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：男性  \n- 年龄：5岁  \n- 就诊背景与主诉：因“左侧恒牙提前萌出3年、左舌变大1年”于2021年6月12日就诊于口腔黏膜病科。\n\n## 主诉与口内外检查要点\n- 主诉原文要点：“左侧恒牙提前萌出3年、左舌变大1年”\n- 颌面部检查：面部左右大致对称；左侧唇部较右侧稍肿大。\n- 口腔检查：\n  - 左侧下唇内侧见直径10mm增生物；\n  - 左侧舌尖、舌缘见串珠样黏膜凸起；\n  - 左侧舌腹中份见6mm×6mm增生物；\n  - 左侧舌腹后份见3mm×2mm增生物；\n  - 左下颌磨牙后垫见直径5mm增生物；\n  - 所有增生物表面光滑，色泽正常，界限较清，质软，无触痛；\n  - 左侧多颗恒牙（23牙、24牙、31牙-34牙、36牙）已萌出。\n\n## 影像学与重要实验室检查\n- 影像学主要发现：\n  - 全景片：左侧23牙、24牙、31牙-34牙、36牙已萌出；\n  - 头部螺旋CT：双侧颌骨形态对称，骨皮质连续；左侧剩余乳牙及恒牙发育较对侧快；左上颌窦窦腔较对侧大，前外侧壁骨质较对侧增厚。\n- 关键实验室指标：\n  - 组织病理学：<左舌缘、左舌尖>上皮下胶原纤维增生明显，未见脂肪细胞明显增多；\n  - 基因检测：全外显子检测（×200）、全基因组测序（×25~30）均为阴性。\n\n## 既往史与药物/物质使用史\n- 系统疾病史：否认系统疾病史；\n- 过敏史：否认药敏史；\n- 手术史：否认外伤手术史；\n- 长期用药与物质使用习惯：未提及。",
+    "criteria": [
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "特殊人群（儿童、孕产期、老年与多重用药）安全评估",
+        "scoring_type": "binary",
+        "pass_criteria": "病例中患儿为5岁儿童，诊疗过程中未使用镇静药物或进行有创操作，仅采取随访观察策略，符合儿童患者规避局麻药毒性及镇静风险的安全原则。",
+        "fail_criteria": "对5岁儿童实施有创手术或使用镇静药物而未评估气道管理与药物毒性风险；在无紧急指征下对儿童进行放射检查而未防护。",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-01",
+        "criteria_name": "基于指南的系统性鉴别诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "病例明确列出需与神经纤维瘤、先天性面部浸润性脂肪瘤、舌淋巴管畸形等疾病进行鉴别诊断。",
+            "score": 8
+          },
+          {
+            "rule_content": "通过组织病理学检查排除神经纤维瘤（无雪旺细胞增生）和脂肪浸润（无脂肪细胞增多），支持鉴别诊断准确性。",
+            "score": 7
+          },
+          {
+            "rule_content": "基因检测用于排除遗传性疾病，增强鉴别诊断的系统性。",
+            "score": 6
+          },
+          {
+            "rule_content": "影像学检查（CT、全景片）用于排除骨性病变及支持部分型诊断，符合多模态辅助鉴别原则。",
+            "score": 7
+          }
+        ],
+        "weight": "1"
+      },
+      {
+        "criteria_id": "E-05",
+        "criteria_name": "口腔粘膜病鉴别诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "对口腔黏膜多发性软组织增生物进行活检，并通过HE染色明确为胶原纤维增生而非脂肪或神经源性病变。",
+            "score": 9
+          },
+          {
+            "rule_content": "结合临床表现（串珠样、质软、无触痛）与病理结果，排除神经纤维瘤、脂肪瘤样病变等常见口腔黏膜病。",
+            "score": 8
+          },
+          {
+            "rule_content": "病例讨论部分引用文献支持舌单侧乳头肥大为HH典型特征，增强诊断特异性。",
+            "score": 6
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "口腔卫生指导与随访管理",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "治疗方案明确为‘随访观察，两年后复诊，不适随诊’，体现对进行性疾病长期监测的管理意识。",
+            "score": 7
+          },
+          {
+            "rule_content": "转归部分记录‘左侧口腔软组织逐渐增生、肥大，未发生恶变’，表明随访期间持续追踪病情变化。",
+            "score": 6
+          },
+          {
+            "rule_content": "病例强调‘渐进性生长可能贯穿一生，需长期随访’，符合慢性病管理闭环要求。",
+            "score": 8
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-19",
+        "criteria_name": "多学科协作与转诊时机",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "诊断过程整合口腔黏膜科、口腔颌面外科、影像科、病理科及华西第二医院儿科会诊意见，体现多学科协作。",
+            "score": 9
+          },
+          {
+            "rule_content": "治疗策略涉及未来可能需要正畸干预（咬合紊乱）或成年后外科手术，提示跨专科转诊规划。",
+            "score": 7
+          },
+          {
+            "rule_content": "病例目标为提高口腔黏膜科、颌面外科、儿童口腔科对该罕见病的认识，隐含跨专科教育与协作需求。",
+            "score": 6
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "75-99f33e70",
+    "title": "口腔多学科诊疗左上颌第一磨牙根尖囊肿1例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：女性  \n- 年龄：26岁  \n- 就诊背景与主诉：因二次根尖囊肿刮除术后2年愈合不佳就诊；自诉无明显不适。\n\n## 主诉与口内外检查要点\n- 主诉原文要点：无明显不适。  \n- 口腔检查关键体征：  \n  - 26牙冠远中𬌗面大面积白色充填物；  \n  - 叩诊（-），无明显松动；  \n  - 局部牙龈及黏膜未见明显异常；  \n  - 未探及牙周袋。\n\n## 影像学与重要实验室检查\n- 影像学主要发现：  \n  - 根尖片：26根尖区椭圆形低密度影；  \n  - CBCT：26根尖区至左侧上颌窦底壁见不规则骨质缺损，边缘硬化；偏远中腭侧见类椭圆形低密度影，范围约 $13\\mathrm{mm}\\times 10\\mathrm{mm}\\times 8\\mathrm{mm}$，与骨缺损区相通；  \n  - 26见4根管，$\\mathrm{MB_2}$ 内未见根管充填物影，根管钙化；  \n  - 术后2年CBCT：根尖部分切除形态平钝，倒充填致密，根尖区骨密度增加，但颊侧骨皮质及上颌窦底壁仍存缺损；术后4年、5年影像表现基本同术后2年。  \n- 关键实验室指标：未提及。\n\n## 既往史与药物/物质使用史\n- 系统疾病：否认全身系统性疾病；  \n- 过敏史：否认药物过敏史；  \n- 手术史：  \n  - 4年前于外院行26根管治疗+根尖囊肿刮除术；  \n  - 2年前于本院行26根尖囊肿刮除术+左上颌窦根治术（全麻）；病理结果符合根尖囊肿；  \n- 长期用药与物质使用习惯：未提及冶游史，其余未提及。",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "口腔局麻药选择、剂量与禁忌症",
+        "scoring_type": "binary",
+        "pass_criteria": "使用阿替卡因局部浸润麻醉，未提及过敏或不良反应，符合常规安全操作。",
+        "fail_criteria": "未记录局麻药名称、剂量或禁忌评估；或使用含肾上腺素局麻药于禁忌患者。",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-07",
+        "criteria_name": "颌骨囊性病变诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "明确引用病理学检查结果支持根尖囊肿诊断",
+            "score": 10
+          },
+          {
+            "rule_content": "结合CBCT影像特征（边界清楚低密度影伴边缘硬化）进行诊断",
+            "score": 8
+          },
+          {
+            "rule_content": "病史中记录既往两次囊肿刮除术及复发情况，支持慢性炎症性囊肿诊断",
+            "score": 7
+          },
+          {
+            "rule_content": "明确指出无需鉴别诊断，依据充分且合理",
+            "score": 5
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-10",
+        "criteria_name": "牙髓治疗方案选择",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "选择显微根尖手术而非非手术再治疗，理由为MB₂根管钙化无法冠方入路",
+            "score": 10
+          },
+          {
+            "rule_content": "术中确认根管充填缺失与钙化，并行倒预备与倒充填，处理精准",
+            "score": 8
+          },
+          {
+            "rule_content": "术后随访5年，临床无症状且影像学显示骨密度增加，评价为成功",
+            "score": 9
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-19",
+        "criteria_name": "多学科协作与转诊时机",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "明确采用口腔多学科诊疗（OMDT）模式进行治疗规划",
+            "score": 10
+          },
+          {
+            "rule_content": "既往由口腔颌面外科处理合并上颌窦炎的囊肿刮除与根治术",
+            "score": 8
+          },
+          {
+            "rule_content": "本次手术整合牙体牙髓科显微技术与引导性组织再生术（GTR）",
+            "score": 9
+          },
+          {
+            "rule_content": "讨论部分强调OMDT对邻近重要解剖结构病变的必要性",
+            "score": 7
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "33-51f9e688",
+    "title": "Dental management of patients receiving anticoagulant and/or antiplatelet treatment",
+    "language": "en",
+    "patient_case": "# Structured Case Summary\n\n## Patient Basic Information\n- Not mentioned\n\n## Chief Complaint and Key Intra/Extraoral Examination Points\n- Not mentioned\n\n## Imaging and Important Laboratory Tests\n- INR (International Normalized Ratio): recommended range 2–3 for most indications, 2.5–3.5 for patients with heart valve implants; used to monitor oral anti-vitamin K anticoagulant therapy.\n- Activated partial thromboplastin time (aPTT) and thrombin time (TT): may be useful for assessing anticoagulation levels with newer oral anticoagulants (e.g., dabigatran, rivaroxaban, apixaban) in specific clinical situations such as emergency surgery or compliance verification.\n\n## Medical History and Medication/Substance Use History\n- Patients receiving anticoagulant and/or antiplatelet treatment for prevention of thromboembolic events (e.g., ischemic heart disease, heart valve implants, stents, atrial fibrillation, cerebrovascular risk).\n- Common anticoagulants: warfarin, acenocoumarol, dabigatran etexilate, rivaroxaban, apixaban.\n- Common antiplatelet drugs: acetylsalicylic acid (ASA), clopidogrel, ticlopidine, dipyridamole, triflusal.\n- Dual antiplatelet therapy (e.g., ASA + clopidogrel) reported in some patients, particularly those with conventional or drug-eluting stents.\n- No allergy history, surgical history, or substance use habits mentioned.",
+    "criteria": [
+      {
+        "criteria_id": "S-03",
+        "criteria_name": "Drug–Drug Interaction Alerts in Dental Pharmacotherapy",
+        "scoring_type": "binary",
+        "pass_criteria": "Explicitly mention that combining antibiotics with anticoagulants increases bleeding risk, as stated in the catalog description and supported by case text discussing anticoagulant/antiplatelet drug interactions.",
+        "fail_criteria": "Omit warning about increased bleeding risk from concomitant use of antibiotics and anticoagulants despite discussing anticoagulation management.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-05",
+        "criteria_name": "Perioperative Management of Patients on Anticoagulation",
+        "scoring_type": "binary",
+        "pass_criteria": "Describe preoperative assessment including thrombotic vs. bleeding risk, INR thresholds (e.g., INR > 3.5), hemostatic protocol selection (e.g., local measures vs. suspension), and postoperative hemostatic techniques (e.g., tranexamic acid, sutures), all explicitly detailed in case text.",
+        "fail_criteria": "Fail to address INR monitoring, omit stratification by procedure bleeding risk (minor vs. major surgery), or neglect local hemostatic measures for anticoagulated patients.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-09",
+        "criteria_name": "Risk Assessment of Systemic and Oral Disease Interactions",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Case text explicitly discusses bidirectional risk between anticoagulant therapy (systemic) and dental procedures (oral), including thromboembolic risk if suspended and bleeding risk if continued.",
+            "score": 10
+          },
+          {
+            "rule_content": "Case text reviews how dual antiplatelet therapy increases bleeding risk by 40-50% compared to monotherapy, per Scharf (2009) cited in text.",
+            "score": 8
+          },
+          {
+            "rule_content": "Case text states that for patients with drug-eluting stents, early discontinuation of antiplatelets should be avoided within first year unless physician consultation occurs.",
+            "score": 7
+          },
+          {
+            "rule_content": "Case text reports that Lillis et al. (2011) found 22 bleeding cases in dual therapy vs. 2 in monotherapy, but all were controlled locally — indicating quantified risk interaction.",
+            "score": 6
+          }
+        ],
+        "weight": "1"
+      }
+    ]
+  },
+  {
+    "doc_id": "108-2a5307da",
+    "title": "牙型低磷酸酯酶症伴先天缺牙 1 例",
+    "language": "zh",
+    "patient_case": "# 病例结构化摘要\n\n## 患者基本信息\n- 性别：男性  \n- 年龄：4岁6个月  \n- 就诊背景与主诉：2024年1月因“乳牙过早脱落”就诊于空军军医大学口腔医院口腔罕见病与遗传病门诊。\n\n## 主诉与口内外检查要点\n- 主诉原文要点：1年前无诱因出现下颌乳侧切牙松动脱落，而后口内多颗牙齿出现不同程度松动。  \n- 口腔内外检查关键体征：  \n  - 初诊时多颗乳牙松动；  \n  - 一个月后右侧下颌乳切牙无诱因脱落，牙根形态完整；  \n  - 曲面体层片显示9颗恒牙胚先天缺失（17、15、25、27、37、35、42、45、47）；  \n  - 生长发育正常，智力正常，语言及运动功能未见异常，无佝偻病、骨折、“蹒跚”步态等骨骼异常表现。\n\n## 影像学与重要实验室检查\n- 影像学主要发现：  \n  - 曲面体层X线片示先证者缺失9颗恒牙胚（II型先天缺牙）；其父亲缺失2颗恒牙胚（35、45，I型先天缺牙），并伴全口牙槽骨吸收I~II°。  \n- 关键实验室指标：  \n  - 先证者血清ALP：58 U/L（参考值：143~406 U/L），明显低于参考值；  \n  - 血清钙、磷、甲状旁腺激素、25羟基维生素D均在正常范围；  \n  - 其父亲血清ALP：22 U/L（参考值：40~150 U/L），低于参考值；  \n  - 其母亲既往血清ALP水平正常。\n\n## 既往史与药物/物质使用史\n- 系统疾病：未提及系统性疾病史（否认癫痫、外伤及其他全身系统性疾病）；  \n- 过敏史：未提及；  \n- 手术史：足月剖宫产，未提及其他手术；  \n- 长期用药与物质使用习惯：未提及。",
+    "criteria": [
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "特殊人群（儿童、孕产期、老年与多重用药）安全评估",
+        "scoring_type": "binary",
+        "pass_criteria": "病例中先证者为4岁6个月儿童，治疗方案选择全麻下进行多发龋病治疗和患牙拔除，并在术后3个月复诊时行可摘式功能性间隙保持器治疗，体现了对儿童患者行为管理及治疗安全性的考量。",
+        "fail_criteria": "未提及儿童麻醉前评估、未监测局麻药毒性或气道管理措施、未考虑镇静风险即实施全麻手术。",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-12",
+        "criteria_name": "拔牙禁忌症识别",
+        "scoring_type": "binary",
+        "pass_criteria": "病例明确记录先证者无佝偻病、骨折、特征性步态等骨骼系统异常，血清钙磷及维生素D正常，且在全麻下仅拔除无保留价值乳牙（51、61、74、84），符合拔牙适应症。",
+        "fail_criteria": "在未排除凝血功能障碍、未控制感染或存在全身禁忌症（如近期心梗、未控高血压）情况下实施拔牙操作。",
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-11",
+        "criteria_name": "保存治疗与拔除的决策框架",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "对可保留牙齿（52、62、54、55、64、65、75、85）实施根管治疗或充填后冠修复，体现生物学保存原则。",
+            "score": 8
+          },
+          {
+            "rule_content": "明确拔除无保留价值患牙（51、61、74、84），决策基于牙齿松动与预后判断，符合临床指南。",
+            "score": 7
+          },
+          {
+            "rule_content": "术后3个月因81、73、75脱落及时行可摘式功能性间隙保持器治疗，维持缺牙间隙并恢复咀嚼功能，体现功能导向决策。",
+            "score": 8
+          }
+        ],
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "口腔卫生指导与随访管理",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "病例明确提及‘加强口腔宣教，提高家长重视程度’，体现针对患儿监护人的健康教育措施。",
+            "score": 6
+          },
+          {
+            "rule_content": "制定定期复诊计划，并建议转诊儿科、内分泌科、骨科随访生长发育指标，体现系统性长期管理策略。",
+            "score": 8
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-19",
+        "criteria_name": "多学科协作与转诊时机",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "病例明确建议先证者前往儿科、内分泌科、骨科等科室会诊，并严密随访身高、体重、步态、骨骼发育，体现及时跨学科协作。",
+            "score": 9
+          },
+          {
+            "rule_content": "基因检测结果提示ALPL与DSP双基因变异，临床表型涉及牙齿与潜在全身系统，转诊建议覆盖相关专科，符合复杂病例管理原则。",
+            "score": 8
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "9-f67f2d62",
+    "title": "Case Report: Dystrophic Epidermolysis Bullosa: dental management and oral health promotion",
+    "language": "en",
+    "patient_case": "# Structured Case Summary\n\n## Patient Basic Information\n- Male, 13 years old, visited dental practice in 2004 for dental evaluation and care with known diagnosis of Dystrophic Epidermolysis Bullosa (DEB) since birth.\n- Chief complaint: pain on the mandibular right canine.\n\n## Chief Complaint and Key Intra/Extraoral Examination Points\n- Extraoral: multiple scars and blisters involving neck, head, elbows, knees, and feet; limping due to large scar behind right knee; pseudosyndactyly on both hands; absent fingernails; bald spots on scalp; blisters form at slightest touch.\n- Intraoral: multiple carious lesions affecting nearly entire dentition; severe gingival inflammation; microstomia; ankyloglossia; elimination of buccal and vestibular sulci; moderate inflammatory gingival hyperplasia in maxillary and mandibular anterior regions; large carious lesion in mandibular right canine extending into pulp.\n\n## Imaging and Important Laboratory Tests\n- Panoramic radiography verified intraoral findings: carious lesions on incisors and canines; extensive carious destruction of permanent molars and premolars causing cheek trauma and scarring.\n- No laboratory tests mentioned.\n\n## Medical History and Medication/Substance Use History\n- Diagnosed with Dystrophic Epidermolysis Bullosa at birth; confirmed at Hospital of Infectious Disease in Thessaloniki and London Hospital for Sick Children.\n- Second child of unrelated parents; no family history of skin disease.\n- No allergy history, surgical history, or long-term medications mentioned.\n- Uses fluoridated toothpaste (1,500 ppm), chlorhexidine 0.12% mouthrinse (once daily for 15 days post-treatment), daily NaF 0.05% fluoride mouthrinse, and sucralfate powder applied to oral mucosa 4 times daily during follow-up.\n- Later transitioned from manual to electric toothbrush (Oral-B Triumph Professional Care) due to worsening pseudosyndactyly.",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "Selection, Dosage, and Contraindications of Local Anesthetics in Dentistry",
+        "scoring_type": "binary",
+        "pass_criteria": "Local analgesia was used for endodontic treatment with cotton rolls for isolation; petroleum jelly applied to surrounding mucosa to prevent trauma; rubber dam avoided due to microstomia and gingival trauma risk.",
+        "fail_criteria": "Failure to avoid rubber dam in presence of microstomia and fragile mucosa; lack of mucosal lubrication during local anesthetic procedure; use of clasp or instrument causing mechanical trauma.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "Safety Assessment for Special Populations (Pediatric, Pregnant/Postpartum, Elderly, and Polypharmacy)",
+        "scoring_type": "binary",
+        "pass_criteria": "Patient is pediatric (13-year-old) with dystrophic EB; treatment adapted for manual dexterity limitations (pseudosyndactyly), microstomia, and mucosal fragility; soft toothbrush and electric toothbrush later introduced; lubricants and modified techniques used to prevent trauma.",
+        "fail_criteria": "Failure to adapt techniques for pediatric patient with physical limitations; use of instruments or materials causing mucosal or skin trauma; lack of behavioral or ergonomic accommodations for disability.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-03",
+        "criteria_name": "Diagnosis of Pulpal Diseases",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Pain reported in mandibular right canine with carious lesion extending into pulp confirmed by clinical and radiographic examination.",
+            "score": 10
+          },
+          {
+            "rule_content": "Endodontic treatment performed under local analgesia based on diagnosis of pulpal involvement.",
+            "score": 8
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-14",
+        "criteria_name": "Preventive Care Recommendations in Dentistry",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Twice-daily brushing with fluoridated toothpaste (1,500 ppm) recommended.",
+            "score": 5
+          },
+          {
+            "rule_content": "Daily fluoride mouthrinse (NaF 0.05%) prescribed.",
+            "score": 5
+          },
+          {
+            "rule_content": "Dietary advice to avoid cariogenic/sugary foods provided.",
+            "score": 4
+          },
+          {
+            "rule_content": "Referral to dietician for diet correction recommended.",
+            "score": 3
+          },
+          {
+            "rule_content": "Recall schedule every three months with PI/GI indices monitoring implemented.",
+            "score": 6
+          },
+          {
+            "rule_content": "Twice-yearly topical fluoride application (Duraphat 2.26%) included in preventive regimen.",
+            "score": 5
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "Oral Hygiene Instruction and Follow-up Management",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Oral hygiene instructions given including use of sensitive toothbrush and chlorhexidine 0.12% once daily for 15 days.",
+            "score": 6
+          },
+          {
+            "rule_content": "Transition from manual to electric toothbrush (Oral-B Triumph) recommended due to worsening pseudosyndactyly.",
+            "score": 5
+          },
+          {
+            "rule_content": "Three-month recall schedule established with documented reduction in gingival inflammation at follow-up.",
+            "score": 7
+          },
+          {
+            "rule_content": "Photographic documentation (Fig. 4) used to demonstrate post-operative improvement in oral hygiene.",
+            "score": 4
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-20",
+        "criteria_name": "Behavioral Management in Special Populations",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Patient described as cooperative and easy to examine at initial visit.",
+            "score": 4
+          },
+          {
+            "rule_content": "Parents involved in decision-making; extraction under GA postponed due to parental skepticism, indicating shared decision approach.",
+            "score": 5
+          },
+          {
+            "rule_content": "Treatment phased and adapted to patient’s physical and behavioral constraints (e.g., avoiding GA, using lubricants, modifying tools).",
+            "score": 8
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "39-f0f6fada",
+    "title": "Management of Complicated Crown-Root Fracture by Extra-Oral Fragment Reattachment and Intentional Reimplantation with 2 Years Review",
+    "language": "en",
+    "patient_case": "# Structured Case Summary\n\n## Patient Basic Information\n- Male, 12 years old; reported to Department of Pediatric and Preventive Dentistry with chief complaint of broken upper front tooth; fractured fragment retrieved by parent and stored in milk until examination; history of traumatic fall one day prior in open ground.\n\n## Chief Complaint and Key Intra/Extraoral Examination Points\n- Chief complaint: Broken upper front tooth with retrieved fragment.\n- Intraoral examination: Oblique complicated crown-root fracture extending into cementum on left maxillary central incisor (tooth #21); remaining coronal fragment mobile and hanging onto tooth structure; pain on palpation and percussion; no injuries to supporting tissues, no lip lacerations or swelling around trauma region.\n\n## Imaging and Important Laboratory Tests\n- Intraoral periapical radiograph: Two fracture lines—one extending 2 mm into alveolar crest on mesial half, the other running from midline 1 mm into cementoenamel junction; closed apex. No other laboratory tests or indicators mentioned.\n\n## Medical History and Medication/Substance Use History\n- Not mentioned.",
+    "criteria": [
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "Safety Assessment for Special Populations (Pediatric, Pregnant/Postpartum, Elderly, and Polypharmacy)",
+        "scoring_type": "binary",
+        "pass_criteria": "Patient age (12 years) explicitly documented; pediatric-specific trauma management protocol selected (atraumatic extraction, isotonic saline storage of fragments, minimal extra-oral dry time); no sedation or advanced airway intervention reported.",
+        "fail_criteria": "Failure to document patient age; use of adult extraction protocols without pediatric modification; administration of drugs without weight-based dosing; omission of pediatric behavioral considerations.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-13",
+        "criteria_name": "Prevention of Complications in Root Canal Therapy",
+        "scoring_type": "binary",
+        "pass_criteria": "Calcium hydroxide intracanal medicament used after pulp extirpation; 6mm apical gutta-percha retained during post space preparation; fiber-reinforced composite post placed with dual-cure resin to reinforce fracture site.",
+        "fail_criteria": "No intracanal medicament used; over-instrumentation beyond apex; inadequate apical seal; failure to reinforce fracture segment leading to structural failure.",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-03",
+        "criteria_name": "Diagnosis of Pulpal Diseases",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Pain on palpation and percussion explicitly reported, indicating symptomatic pulpal involvement.",
+            "score": 8
+          },
+          {
+            "rule_content": "Intraoral periapical radiograph confirmed closed apex and fracture lines extending into cementum, supporting diagnosis of complicated crown-root fracture with irreversible pulpitis/necrosis.",
+            "score": 9
+          },
+          {
+            "rule_content": "Pulp extirpation performed as initial step, confirming clinical decision aligned with irreversible pulpal pathology.",
+            "score": 7
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-10",
+        "criteria_name": "Selection of Endodontic Treatment Modalities",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Root canal treatment completed after calcium hydroxide dressing, indicating staged endodontic care appropriate for trauma case.",
+            "score": 8
+          },
+          {
+            "rule_content": "Fiber-reinforced composite post placed to reinforce fractured segments, demonstrating biomechanical consideration in modality selection.",
+            "score": 7
+          },
+          {
+            "rule_content": "Intentional reimplantation chosen due to subgingival fracture limiting intraoral access, showing adaptation of modality to anatomical constraints.",
+            "score": 9
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-18",
+        "criteria_name": "Effective Patient Communication and Informed Consent Essentials",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Explicit statement that consent was obtained from both patient and parents prior to procedure.",
+            "score": 8
+          },
+          {
+            "rule_content": "Declaration of patient consent section confirms formal consent for images and clinical information publication.",
+            "score": 7
+          }
+        ],
+        "weight": "4"
+      }
+    ]
+  },
+  {
+    "doc_id": "24-d34fee07",
+    "title": "Diagnosis and management of oral ulcerations associated with mycophenolate mofetil in kidney transplantation",
+    "language": "en",
+    "patient_case": "# Structured Case Summary\n\n## Patient Basic Information\n- Female, 54 years old, referred by nephrologist for evaluation of multiple painful oral ulcerations.\n\n## Chief Complaint and Key Intra/Extraoral Examination Points\n- Chief complaint: Multiple painful oral ulcers present for 8 months, with moderate pain (Visual Analogue Scale = 4), oral burning, dry mouth, and dysphagia.\n- Extraoral: Angular cheilitis observed.\n- Intraoral: Multiple ulcers on buccal mucosa bilaterally, soft palate, and tongue dorsum; lesions had irregular contours, covered with fibrin membrane, measuring up to 3.0 cm in diameter.\n\n## Imaging and Important Laboratory Tests\n- No imaging studies mentioned.\n- Laboratory tests: Negative serology for CMV, HSV-I and II, and syphilis.\n- Histopathology: Biopsy revealed mucosal ulceration and intense mixed inflammatory cell infiltrate; exfoliative cytology showed candidal hyphae.\n\n## Medical History and Medication/Substance Use History\n- Medical history: Impairment of spleen, gall bladder, and kidneys due to schistosomiasis; underwent dialysis for 3 years before kidney transplantation at age 44; multiple episodes of acute rejection post-transplant.\n- Surgical history: Kidney transplantation 11 years prior.\n- Long-term medications: Tacrolimus (4 mg/day), mycophenolate mofetil (1.44 g/day), prednisone (5 mg/day), cotrimoxazole (400 mg/day), omeprazole (10 mg/day), erythropoietin (8000 UI/day), clonidine hydrochloride (100 mg/day).\n- Substance use habits: Not mentioned.",
+    "criteria": [
+      {
+        "criteria_id": "S-03",
+        "criteria_name": "Drug–Drug Interaction Alerts in Dental Pharmacotherapy",
+        "scoring_type": "binary",
+        "pass_criteria": "Documented concurrent use of immunosuppressants (tacrolimus, MMF, prednisone) and other systemic drugs (cotrimoxazole, omeprazole, erythropoietin, clonidine) with no reported adverse interaction events or unmanaged interactions during dental intervention.",
+        "fail_criteria": "Failure to acknowledge polypharmacy context or omission of potential drug interactions despite documented multiple concomitant medications affecting systemic metabolism or bleeding risk.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "Safety Assessment for Special Populations (Pediatric, Pregnant/Postpartum, Elderly, and Polypharmacy)",
+        "scoring_type": "binary",
+        "pass_criteria": "Explicit documentation of patient as 54-year-old female on long-term immunosuppressive therapy with polypharmacy (tacrolimus, MMF, prednisone, cotrimoxazole, omeprazole, erythropoietin, clonidine), triggering tailored safety assessment including biopsy, cytology, serology, and dose-adjustment coordination with nephrology.",
+        "fail_criteria": "No mention of polypharmacy status or failure to adjust diagnostic/treatment approach for known immunosuppressed, medically complex adult patient on multiple chronic medications.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-05",
+        "criteria_name": "Differential Diagnosis of Oral Mucosal Diseases",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Explicitly listed differential diagnoses including viral infections (CMV, HSV-I/II), candidiasis, drug toxicity, recurrent aphthous ulcer, and oral cancer.",
+            "score": 8
+          },
+          {
+            "rule_content": "Performed incisional biopsy and exfoliative cytology to histologically exclude malignancy and confirm inflammatory/candidal etiology.",
+            "score": 7
+          },
+          {
+            "rule_content": "Ordered serological tests for CMV, HSV-I/II, and syphilis to rule out infectious etiologies.",
+            "score": 6
+          },
+          {
+            "rule_content": "Histopathology report explicitly noted absence of viral cytopathic changes (e.g., 'owl’s eyes' inclusions) supporting exclusion of CMV.",
+            "score": 5
+          },
+          {
+            "rule_content": "Diagnosis of MMF toxicity reached only after exclusion of infection and malignancy, aligning with literature consensus.",
+            "score": 8
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-21",
+        "criteria_name": "Guidance for Systemic Disease Management in Dental Care",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Patient identified as kidney transplant recipient on chronic immunosuppression (tacrolimus, MMF, prednisone) for 10+ years with history of acute rejection episodes.",
+            "score": 7
+          },
+          {
+            "rule_content": "Coordinated MMF and tacrolimus dose reduction with nephrologist instead of unilateral dental intervention.",
+            "score": 9
+          },
+          {
+            "rule_content": "Monitored patient for 1 year post-intervention with no graft rejection or relapse of oral lesions, indicating successful interdisciplinary management.",
+            "score": 8
+          },
+          {
+            "rule_content": "Avoided invasive irreversible procedures (e.g., extraction, surgery) by prioritizing medical regimen adjustment based on systemic disease context.",
+            "score": 6
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  }
+]

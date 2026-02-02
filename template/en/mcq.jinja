@@ -1,0 +1,14 @@
+Please select the single best option for the following multiple-choice question.
+Return only a JSON object with two fields:
+- "pred_answer": one of "a", "b", "c", or "d" (lowercase)
+- "pred_explanation": a concise, verifiable explanation grounded in dental knowledge
+Do not include any extra text outside the JSON.
+
+Question:
+{{ question }}
+
+Options:
+A. {{ a }}
+B. {{ b }}
+C. {{ c }}
+D. {{ d }}

@@ -1,0 +1,35 @@
+include: models.yaml
+
+run:
+  model: gpt52
+  datasets:
+    - data: ./test_data/mcqs_en.json
+      template: ./template/en/mcq.jinja
+      lang: en
+    - data: ./test_data/mcqs_zh.json
+      template: ./template/zh/mcq.jinja
+      lang: zh
+  out: ./eval_result/choices_gpt41/options_mixed_pred.json
+  out_type: json
+  write_key: pred_answer:pred_answer, pred_explanation:pred_explanation
+  metrics:
+    - accuracy: correct_answer:pred_answer
+    - macro_f1: correct_answer:pred_answer
+    - rouge-l: exp:pred_explanation
+  metrics_out: ./eval_result/choices_gpt41/options_mixed_pred_metrics.json
+  metrics_detail_out: ./eval_result/choices_gpt41/options_mixed_pred_metrics_detail.json
+  max_workers: 100
+  dry_run: false
+
+run_wak:
+  datasets:
+    - data: ./test_data/mcqs_en_sampled.json
+      template: ./template/en/mcq.jinja
+      lang: en
+    - data: ./test_data/mcqs_zh_sampled.json
+      template: ./template/zh/mcq.jinja
+      lang: zh
+  out: ./eval_result/choices_gpt41/options_mixed_pred/
+  out_times: 10
+  out_type: json
+  max_workers: 88

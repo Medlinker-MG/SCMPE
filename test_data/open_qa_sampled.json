@@ -1,0 +1,1274 @@
+[
+  {
+    "doc_id": "1_7-712674ec",
+    "id": "1_7-d614f132",
+    "title": "Managing Temporomandibular Joint Dislocations",
+    "content": "# ANALGESIA AND ANESTHESIA\n\nTMJ dislocations can be very painful, and patients often present with significant muscle spasm that is already present. It is important to adequately control the pain and reduce the muscle spasm to facilitate the reduction. This often involves intravenous medications, ranging from anxiolysis to procedural sedation. However, procedural sedation is not required for all patients (particularly those with chronic or chronic recurrent TMJ dislocations), with one study reporting that only  $39\\%$  of cases required procedural sedation.[8] Alternatively, intra-articular injection of a local anesthetic or nerve blockade (eg, masseteric, deep\n\n![](https://public-10000230.cos.ap-shanghai.myqcloud.com/oe-img/e416c68d0b745761c997287da6f7ec77e3e08b77f08f797a3b179a7cb5d2d088.jpg)\n\n![](https://public-10000230.cos.ap-shanghai.myqcloud.com/oe-img/b6b88e61616e53313db6f68b3f5e0d6c4c43b757fefdb8e4afdf6771d8e6e403.jpg)\n\n![](https://public-10000230.cos.ap-shanghai.myqcloud.com/oe-img/c4c4d079be6fa10cbb73fbd0b5b1c470bd3cc28a2369db0bcdc562a6058444c0.jpg)  \nFigure 1. A, A radiograph demonstrating a TMJ dislocation. Case courtesy of Elizabeth K. Asfaw, Radiopaedia.org, rID: 51549. B, A radiograph demonstrating TMJ reduction. Case courtesy of Elizabeth K. Asfaw, Radiopaedia.org, rID: 51549. C, A CT image demonstrating TMJ dislocation. Case courtesy of Derek Smith, Radiopaedia.org, rID: 92614.\n\ntemporal nerve block) can be easily performed to facilitate reduction with or without intravenous medications. $^{19,23-26}$\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "What methods are recommended to manage pain and muscle spasm during TMJ dislocation reduction, and how frequently is procedural sedation necessary?"
+    },
+    "sick": "Temporomandibular Joint Dislocation",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "Selection, Dosage, and Contraindications of Local Anesthetics in Dentistry",
+        "scoring_type": "binary",
+        "pass_criteria": "Local anesthetic is selected for intra-articular injection or nerve blockade (e.g., masseteric, deep temporal) to facilitate TMJ reduction.",
+        "fail_criteria": "Failure to consider local anesthetic options for pain/spasm control during TMJ reduction, leading to inadequate pain management or forced reliance on systemic sedation.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-07",
+        "criteria_name": "Emergency Management of Temporomandibular Joint Dislocation",
+        "scoring_type": "binary",
+        "pass_criteria": "Pain and muscle spasm are controlled using intravenous medications or local anesthetic techniques to enable safe and effective TMJ reduction.",
+        "fail_criteria": "Attempting reduction without addressing pain or muscle spasm, risking failed reduction, capsular injury, or chronic pain due to uncontrolled patient movement or resistance.",
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "27_15-6fb43ab0",
+    "id": "27_15-cea77faf",
+    "title": "REVIEW ARTICLE OPEN",
+    "content": "For local anesthesia, routine use of local anesthetic with 1:100 000 epinephrine is generally well tolerated for type II diabetic patient.37 Particular care should be taken in patients with type I diabetes treated with high doses of insulin, especially those with unstable blood glucose levels, and the use of vasoconstrictors should be minimized due to the potential for vasoconstrictor-enhanced hypoglycemia.38\n\nDiabetes can result in delayed healing of periapical lesions and is often accompanied by periodontal diseases, which may lead to poor prognosis for affected teeth.[39-41] Periodontal diseases also impact the outcome of endodontic therapy.[42] Regular follow-ups are recommended for patients who have undergone endodontic therapy to allow early identification and treatment of periodontal diseases.\n\nFor patients with diabetes, the expert consensus panel recommend the following:\n\n- Pay close attention to glycemic control and periodontal health before and after endodontic therapy.  \n- Schedule endodontic therapy in the morning for patients with advanced diabetes.  \n- Be cautious of the risk of hypoglycemia in insulin-dependent patients.  \n- Consider prophylactic antibiotics for patients with poor glycemic control (blood glucose  $>200\\mathrm{mg/dL}$ ) and severe endodontic or systemic infections.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "What are key dental considerations for diabetic patients?"
+    },
+    "sick": "diabetes",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "Selection, Dosage, and Contraindications of Local Anesthetics in Dentistry",
+        "scoring_type": "binary",
+        "pass_criteria": "Avoid or minimize vasoconstrictors like epinephrine in type I diabetic patients with unstable blood glucose due to hypoglycemia risk",
+        "fail_criteria": "Administering vasoconstrictor-containing anesthetics without caution in insulin-dependent patients with unstable glycemia",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-02",
+        "criteria_name": "Rational Use of Antibiotics in Dental Practice",
+        "scoring_type": "binary",
+        "pass_criteria": "Prescribe prophylactic antibiotics for diabetic patients with blood glucose >200 mg/dL and severe endodontic or systemic infections",
+        "fail_criteria": "Omitting antibiotic prophylaxis in poorly controlled diabetic patients with severe infections during dental procedures",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-09",
+        "criteria_name": "Risk Assessment of Systemic and Oral Disease Interactions",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Recognizes that diabetes causes delayed healing of periapical lesions",
+            "score": 8
+          },
+          {
+            "rule_content": "Acknowledges periodontal diseases commonly accompany diabetes and worsen tooth prognosis",
+            "score": 7
+          },
+          {
+            "rule_content": "Identifies periodontal disease as affecting endodontic therapy outcomes",
+            "score": 6
+          }
+        ],
+        "weight": "1"
+      },
+      {
+        "criteria_id": "E-10",
+        "criteria_name": "Selection of Endodontic Treatment Modalities",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Recommends scheduling endodontic therapy in the morning for patients with advanced diabetes",
+            "score": 5
+          },
+          {
+            "rule_content": "Advises close attention to glycemic control and periodontal health around endodontic therapy",
+            "score": 6
+          },
+          {
+            "rule_content": "Calls for regular follow-ups post-endodontic therapy to detect periodontal disease early",
+            "score": 5
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-21",
+        "criteria_name": "Guidance for Systemic Disease Management in Dental Care",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Highlights cautious management of hypoglycemia risk in insulin-dependent diabetic patients",
+            "score": 8
+          },
+          {
+            "rule_content": "Specifies threshold for poor glycemic control as blood glucose >200 mg/dL",
+            "score": 7
+          },
+          {
+            "rule_content": "Recommends pre- and post-treatment monitoring of glycemic control and periodontal status",
+            "score": 6
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "5_6-b0def562",
+    "id": "5_6-38c70483",
+    "title": "Three Serious Drug Interactions that Every Dentist Should Know About",
+    "content": "# Metronidazole or Fluconazole in Combination with Warfarin\n\nMetronidazole is highly effective against obligate anaerobic bacteria associated with periodontal disease, periapical abscesses, and peri-implantitis.[21-24] Because it has no activity against facultative anaerobic bacteria, which may be part of a flora mixture inhabiting these infected sites, metronidazole frequently is combined with a penicillin or with ciprofloxacin.[21-23] Fluconazole is an antifungal agent that is effective in the treatment of mucosal candidiasis and other candidial infections in the oral cavity.[25]\n\nWarfarin (eg, Coumadin®) is the most frequently prescribed anticoagulant in the world and is employed in preventing myocardial infarctions, pulmonary embolisms, and occlusive strokes in high-risk patients, such as those with atrial fibrillation, heart valve replacement, and deep venous thrombosis.[26,27] Similar to lithium, warfarin has a low therapeutic index, and monthly monitoring of patients' coagulation status is advised to ensure that plasma levels are in the therapeutic range.[12,27] Excessive blood levels of warfarin can lead to internal bleeding, including intracranial bleeding.[28]\n\nWarfarin is mainly metabolized through the intestinal and hepatic cytochrome P-450 system, whose predominant metabolizing isoform is cytochrome P-450 2C9 (CYP 2C9).[29] Metronidazole and fluconazole are potent inhibitors of CYP 2C9; thus, they can block warfarin metabolism and subsequently increase blood levels of warfarin to toxic levels, especially its more potent S(-) isomer.[29-31]\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "Why should metronidazole or fluconazole be used cautiously with warfarin in dental patients, and what systemic management guidance applies?"
+    },
+    "sick": "periapical abscesses",
+    "criteria": [
+      {
+        "criteria_id": "S-03",
+        "criteria_name": "Drug–Drug Interaction Alerts in Dental Pharmacotherapy",
+        "scoring_type": "binary",
+        "pass_criteria": "Avoid concurrent use of metronidazole or fluconazole with warfarin due to CYP 2C9 inhibition increasing warfarin toxicity risk",
+        "fail_criteria": "Prescribing metronidazole or fluconazole without checking for warfarin co-administration, leading to unmonitored elevated warfarin levels and bleeding risk",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-21",
+        "criteria_name": "Guidance for Systemic Disease Management in Dental Care",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Warfarin therapy requires monthly coagulation status monitoring to maintain plasma levels in therapeutic range",
+            "score": 8
+          },
+          {
+            "rule_content": "Metronidazole and fluconazole are potent inhibitors of CYP 2C9, which metabolizes warfarin",
+            "score": 7
+          },
+          {
+            "rule_content": "Inhibition of warfarin metabolism by these drugs increases risk of toxic blood levels, especially of S(-) isomer",
+            "score": 6
+          },
+          {
+            "rule_content": "Excessive warfarin blood levels can lead to internal bleeding, including intracranial bleeding",
+            "score": 8
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "2_29-0e30f4a0",
+    "id": "2_29-3f66cd30",
+    "title": "Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults",
+    "content": "# Recommendations\n\n1. For the temporary management* of toothache† before definitive dental treatment in adolescents, adults, and older adults,‡ the panel suggests the use of a short-acting local anesthetic (eg, 2% lidocaine plus 1:100,000 epinephrine or 4% articaine plus 1:100,000 epinephrine) for immediate pain relief (conditional, very low certainty).  \n2. For the temporary management* of toothache† before definitive dental treatment in adolescents, adults, and older adults,‡ the panel recommends the postvisit use of nonopioid analgesics§ as first-line therapy instead of opioid analgesics (conditional, low certainty).\n\n2.1. For the temporary management* of toothache,† the panel suggests initiating postvisit pain management using a nonsteroidal anti-inflammatory drug (NSAID) alone (eg, 400 mg of ibuprofen or 440 mg of naproxen sodium) or in combination with acetaminophen (eg, 500 mg) (conditional, low certainty).  \n2.2. In the rare instances when postvisit pain control using NSAIDs alone proved inadequate, the panel suggests the addition to the previous first-line therapy (ie, NSAID) prescription of  $325\\mathrm{mg}$  of acetaminophen plus a combination of  $325\\mathrm{mg}$  of acetaminophen with an opioid  $\\# ,\\#$ ,\\*\\* (eg, 5-7.5 mg of hydrocodone or 5 mg of oxycodone) at the lowest effective dose, fewest tablets, and the shortest duration, which rarely exceeds 3 days (conditional, low certainty).  \n2.3. In the rare instances when postvisit pain control using NSAIDs in combination with acetaminophen (eg, 500 mg) proved inadequate, the panel suggests replacing the initial first-line therapy prescription with an NSAID (eg, 400 mg of ibuprofen or 440 mg of naproxen sodium) and 325 mg of acetaminophen plus a combination of 325 mg of acetaminophen with an opioid",
+    "language": "en",
+    "conversation": {
+      "question": "Manage toothache in adults: cover all safety criteria"
+    },
+    "sick": "toothache",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "Selection, Dosage, and Contraindications of Local Anesthetics in Dentistry",
+        "scoring_type": "binary",
+        "pass_criteria": "Use short-acting local anesthetic: 2% lidocaine plus 1:100,000 epinephrine or 4% articaine plus 1:100,000 epinephrine for immediate pain relief",
+        "fail_criteria": "Use of long-acting or unspecified local anesthetic without epinephrine ratio; omission of concentration or vasoconstrictor specification",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "Safety Assessment for Special Populations (Pediatric, Pregnant/Postpartum, Elderly, and Polypharmacy)",
+        "scoring_type": "binary",
+        "pass_criteria": "Recommendations explicitly include older adults as a target population for the suggested anesthetic and analgesic regimens",
+        "fail_criteria": "Failure to mention or consider older adults in pain management protocol; omission of age-specific safety consideration for geriatric patients",
+        "weight": "4"
+      }
+    ]
+  },
+  {
+    "doc_id": "3_12-af20512b",
+    "id": "3_12-ad96c790",
+    "title": "Bleeding Disorders of Importance in Dental Care and Related Patient Management",
+    "content": "# Oral Findings\n\nPlatelet deficiencies can cause petechiae or ecchymosis in oral mucosa and promote spontaneous gingival bleeding. These disorders may be present alone or in conjunction with gingival hyperplasia in cases of leukemia. Hemosiderin and other blood degradation products can cause brown deposits on the surface of teeth due to chronic bleeding.\n\nPeople with hemophilia may have multiple bleeding events over their lifetime. The frequency of bleeding depends on the severity of hemophilia. Hemarthrosis of the temporomandibular joint is uncommon.3\n\nThe incidence of dental caries and periodontal diseases is higher in patients with bleeding disorders, which may be because of lack of effective oral hygiene and professional dental care due to fear of oral bleeding.\n\n# Dental Management\n\nThe management of patients with bleeding disorders depends on the severity of the condition and the invasiveness of the planned dental procedure. If the procedure has limited invasiveness and the patient has a mild bleeding disorder, only slight or no modification will be required. In patients with severe bleeding disorders, the goal is to minimize the challenge to the patient by restoring the hemostatic system to acceptable levels and maintaining hemostasis by local and adjunctive methods. The patient's physician should be consulted before invasive treatment is undertaken. In patients with drug-induced coagulopathies, drugs may be stopped or the doses modified. For irreversible coagulopathies, replacement of missing factors may be necessary (Table 4).\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "How should dental care be adapted for patients with bleeding disorders, and what oral manifestations and systemic interactions must be considered during treatment planning?"
+    },
+    "sick": "hemophilia",
+    "criteria": [
+      {
+        "criteria_id": "S-05",
+        "criteria_name": "Perioperative Management of Patients on Anticoagulation",
+        "scoring_type": "binary",
+        "pass_criteria": "For drug-induced coagulopathies, drugs are stopped or doses modified; for irreversible coagulopathies, missing factors are replaced; physician consultation precedes invasive treatment.",
+        "fail_criteria": "Failing to adjust anticoagulant drugs or replace clotting factors in irreversible coagulopathies; proceeding with invasive procedures without physician consultation.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-09",
+        "criteria_name": "Risk Assessment of Systemic and Oral Disease Interactions",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Oral findings such as petechiae, ecchymosis, spontaneous gingival bleeding, and brown tooth deposits are linked to platelet deficiencies.",
+            "score": 8
+          },
+          {
+            "rule_content": "Gingival hyperplasia is noted in conjunction with bleeding disorders in cases of leukemia.",
+            "score": 7
+          },
+          {
+            "rule_content": "Higher incidence of dental caries and periodontal diseases is attributed to lack of oral hygiene and professional care due to fear of bleeding.",
+            "score": 6
+          }
+        ],
+        "weight": "1"
+      },
+      {
+        "criteria_id": "E-21",
+        "criteria_name": "Guidance for Systemic Disease Management in Dental Care",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Dental management is adjusted based on the severity of the bleeding disorder and planned procedure’s invasiveness.",
+            "score": 9
+          },
+          {
+            "rule_content": "Mild bleeding disorders with limited invasiveness require slight or no modification in dental care.",
+            "score": 5
+          },
+          {
+            "rule_content": "Severe bleeding disorders require restoring hemostatic system to acceptable levels and using local/adjunctive hemostatic methods.",
+            "score": 8
+          },
+          {
+            "rule_content": "Physician consultation is required before undertaking invasive dental treatment.",
+            "score": 7
+          },
+          {
+            "rule_content": "Drug-induced coagulopathies are managed by stopping drugs or modifying doses; irreversible coagulopathies require factor replacement.",
+            "score": 8
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "27_28-6fb43ab0",
+    "id": "27_28-3eeb12de",
+    "title": "REVIEW ARTICLE OPEN",
+    "content": "Radiation therapy for head and neck cancer (HNC) can lead to a reduction in the number of osteocytes, osteoblasts and endothelial cells, and decreased blood flow,[106,107] thus potentially increasing the risk of pulp necrosis in teeth. However, a recent systematic review concluded that radiation therapy for HNC significantly alters dental pulp responses, but does not cause pulp necrosis.[108] Radiation therapy for HNC can damage salivary glands, leading to reduced saliva secretion and increased risk of dental caries.[109] It is recommended that patients undergo endodontic therapy for symptomatic non-vital teeth at least 1 week prior to radiation therapy. Treatment for asymptomatic non-vital teeth can be postponed.[38]\n\nChemotherapy for cancer increases the susceptibility of patients to infections. Before endodontic therapy in patients undergoing chemotherapy, it is essential to evaluate the patient's hematological parameters such as white blood cell count, platelet count, coagulation function and etc., and assess the condition of oral mucosa to determine if there is an increased risk of infection or bleeding.[110] During endodontic therapy, it is crucial to minimize damage to the periodontal tissues and strictly adhere to aseptic principles to reduce the risk of infection.[111] Furthermore, patients should be reminded to diligently maintain oral hygiene throughout the course of endodontic therapy.[112]\n\nFor patients with cancer-related systemic conditions, the expert consensus panel recommend the following:\n\n- Carefully inquire the specific treatment plan and drug history.  \n- Emphasize aseptic techniques during endodontic therapy to avoid iatrogenic infections.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "What endodontic considerations apply to cancer patients?"
+    },
+    "sick": "pulp necrosis",
+    "criteria": [
+      {
+        "criteria_id": "S-06",
+        "criteria_name": "Risk Assessment of Infection Spread in Oral and Maxillofacial Regions",
+        "scoring_type": "binary",
+        "pass_criteria": "Evaluate white blood cell count, platelet count, and coagulation function before endodontic therapy in chemotherapy patients to assess infection or bleeding risk.",
+        "fail_criteria": "Proceeding with endodontic therapy without evaluating hematological parameters or oral mucosa condition in chemotherapy patients.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-10",
+        "criteria_name": "Selection of Endodontic Treatment Modalities",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Treatment for symptomatic non-vital teeth scheduled at least 1 week prior to radiation therapy.",
+            "score": 9
+          },
+          {
+            "rule_content": "Treatment for asymptomatic non-vital teeth is postponed.",
+            "score": 8
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "Oral Hygiene Instruction and Follow-up Management",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Patients are reminded to diligently maintain oral hygiene throughout endodontic therapy.",
+            "score": 7
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-21",
+        "criteria_name": "Guidance for Systemic Disease Management in Dental Care",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Carefully inquire the specific treatment plan and drug history for cancer-related systemic conditions.",
+            "score": 8
+          },
+          {
+            "rule_content": "Emphasize aseptic techniques during endodontic therapy to avoid iatrogenic infections.",
+            "score": 9
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "3_21-af20512b",
+    "id": "3_21-a933de71",
+    "title": "Bleeding Disorders of Importance in Dental Care and Related Patient Management",
+    "content": "15. Webster WP, Roberts HR, Penick GD. Dental care of patients with hereditary disorders of blood coagulation. In: Rantoff OD, editor. Treatment of hemorrhagic disorders. New York: Harper & Row; 1968. p. 93-110.  \n16. Archer WH, Zubrow HJ. Fatal hemorrhage following regional anesthesia for operative dentistry in a hemophiliac. Oral Surg Oral Med Oral Pathol 1954;7(5):464-70.  \n17. Leatherdale RA. Respiratory obstruction in haemophilic patients. Br Med J 1960; 30(5182): 1316-20.  \n18. Bogdan CJ, Strauss M, Ratnoff OD. Airway obstruction in hemophilia (factor VIII deficiency): a 28-year institutional review. Laryngoscope 1994; 104(7):789-94.  \n19. Rackoz M, Mazar A, Varon D, Spierer S, Blinder D, Martinowitz U. Dental extractions in patients with bleeding disorders. The use of fibrin glue. Oral Surg Oral Med Oral Pathol 1993;75(3):280-2.  \n20. Martinowitz U, Schulman S. Fibrin sealant in surgery of patients with hemorrhagic diathesis. Thromb Haemost 1995; 74(1):486-92.  \n21. Martinowitz U, Schulman S, Horoszowski H, Heim M. Role of fibrin sealants in surgical procedures on patients with hemostatic disorders. Clin Orthop Relat Res 1996; (328):65-75.  \n22. Davis BR, Sandor GK. Use of fibrin glue in maxillofacial surgery. J Otolaryngol 1998; 27(2):107-12.  \n23. Dental practitioners' formulary 2002-2004. London: British Dental Association, British Medical Association, Royal Pharmaceutical Society of Great Britain. p. D8, 117-9.  \n24. Wahl MJ. Myths of dental surgery in patients receiving anticoagulant therapy. J Am Dent Assoc 2000; 131(1):77-81.  \n25. Webster WP, Courtney RM. Diagnosis and treatment of periodontal disease in the hemophiliac. In: Proceedings, Dental Hemophilia Institute. New York: National Hemophilia Foundation; January 1968.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "What dental considerations and interventions are critical for managing patients with bleeding disorders during oral procedures?"
+    },
+    "sick": "hemophilia",
+    "criteria": [
+      {
+        "criteria_id": "S-05",
+        "criteria_name": "Perioperative Management of Patients on Anticoagulation",
+        "scoring_type": "binary",
+        "pass_criteria": "Use of fibrin glue or sealant for hemostasis during dental extractions or surgery in patients with bleeding disorders.",
+        "fail_criteria": "Failure to adjust hemostatic strategy for bleeding risk, leading to fatal hemorrhage after regional anesthesia.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-08",
+        "criteria_name": "Risk Assessment for Major Oral Hemorrhage",
+        "scoring_type": "binary",
+        "pass_criteria": "Identification of post-extraction hemorrhage risk in hemophiliacs and application of fibrin glue as a targeted intervention.",
+        "fail_criteria": "Omission of coagulopathy-specific risk assessment resulting in uncontrolled or fatal hemorrhage after dental anesthesia.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-09",
+        "criteria_name": "Emergency Management of Airway Obstruction in Dental Settings",
+        "scoring_type": "binary",
+        "pass_criteria": "Recognition and stratified response to airway obstruction caused by bleeding disorders in dental settings, particularly in hemophilia.",
+        "fail_criteria": "Failure to identify or manage airway obstruction due to hematologic causes, risking hypoxia or death.",
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-09",
+        "criteria_name": "Risk Assessment of Systemic and Oral Disease Interactions",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Fibrin sealant use documented in surgical care of patients with hemostatic disorders including hemophilia.",
+            "score": 9
+          },
+          {
+            "rule_content": "Airway obstruction specifically linked to hemophilia in dental or surgical context over multi-decade institutional review.",
+            "score": 8
+          },
+          {
+            "rule_content": "Fatal hemorrhage case reported following regional anesthesia in a hemophiliac during operative dentistry.",
+            "score": -10
+          },
+          {
+            "rule_content": "Periodontal disease diagnosis and treatment protocols specifically addressed for hemophiliac patients.",
+            "score": 7
+          },
+          {
+            "rule_content": "Myths surrounding dental surgery in anticoagulated patients explicitly challenged to prevent clinical mismanagement.",
+            "score": 6
+          }
+        ],
+        "weight": "1"
+      }
+    ]
+  },
+  {
+    "doc_id": "10_5-41f171a5",
+    "id": "10_5-98fa9e88",
+    "title": "Adverse effects following dental local anesthesia: a literature review",
+    "content": "As with any invasive procedure, adverse effects can arise after the administration of dental local anesthesia [18]. The severity can range from mild and tolerable, such as blanching, to severe and dangerous, such as anaphylactic shock and toxicity [19]. The duration of adverse effects can also be temporary or permanent [20]. General dental practitioners should be aware of the possible adverse effects associated with the administration of dental local anesthesia.\n\nThis scoping literature review aimed to (1) provide an extensive overview of the different types of available papers reporting adverse effects following dental local anesthesia, (2) describe what and how these adverse effects were reported, and (3) review the incidence and duration of various adverse effects and the factors influencing their occurrence.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "What range of adverse effects can occur after dental local anesthesia, and why must practitioners be aware of them?"
+    },
+    "sick": "anaphylactic shock",
+    "criteria": [
+      {
+        "criteria_id": "S-10",
+        "criteria_name": "Early Signs Recognition of Local Anesthetic Systemic Toxicity (LAST)",
+        "scoring_type": "binary",
+        "pass_criteria": "Recognize toxicity as a severe and dangerous adverse effect following dental local anesthesia administration.",
+        "fail_criteria": "Fail to identify toxicity as a potential life-threatening adverse effect requiring awareness and preparedness.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "S-11",
+        "criteria_name": "Recognition and Emergency Management of Anaphylactic Shock",
+        "scoring_type": "binary",
+        "pass_criteria": "Recognize anaphylactic shock as a severe and dangerous adverse effect following dental local anesthesia administration.",
+        "fail_criteria": "Fail to identify anaphylactic shock as a potential life-threatening adverse effect requiring immediate recognition and intervention.",
+        "weight": "4"
+      }
+    ]
+  },
+  {
+    "doc_id": "3_17-d12d04e8",
+    "id": "3_17-ff18d7d9",
+    "title": "Clinical practice guidelines for dental management prior to radiation for head and neck cancer",
+    "content": "The treatment pathways in these clinical guidelines are not intended to apply to all patients. Rather, guidelines are intended to reduce unwarranted practice variation, the type of variation that occurs when patients with similar diagnoses, prognoses and demographic status receive different care depending on where, when or by whom they are treated [40]. Desired or wanted variation is the type that occurs when the patient, both in terms of their entire being and preferences, are taken into consideration [41]. A patient with a limited prognosis and few remaining teeth acting as abutments for a denture will surely have an improved quality of life if those teeth are maintained, rather than extracted solely because each tooth meets the requirements for extraction in the treatment pathways (15). A well-informed and motivated young patient with HPV-related HNC may elect to prophylactically remove their third molars prior to RT, particularly if there is adequate time for healing [37].\n\nFinally, we would like to emphasize that the CRT established in this study reflects the radiation dose at which dental oncologists would be concerned about ORN were they to extract a tooth in this region after RT. The radiation dose delivered to each patient should always be determined as a function of the oncologic situation to maximize tumor control while respecting normal tissue limits.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "What guides tooth retention vs extraction decisions and safety?"
+    },
+    "sick": "HPV-related HNC",
+    "criteria": [
+      {
+        "criteria_id": "S-12",
+        "criteria_name": "Identification of Contraindications for Tooth Extraction",
+        "scoring_type": "binary",
+        "pass_criteria": "Avoid extraction in irradiated regions where radiation dose exceeds CRT due to ORN risk",
+        "fail_criteria": "Extracting teeth post-radiation without evaluating delivered radiation dose relative to CRT",
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-11",
+        "criteria_name": "Decision for Tooth Preservation versus Extraction",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Decision incorporates patient prognosis and functional status of remaining teeth as denture abutments",
+            "score": 9
+          },
+          {
+            "rule_content": "Decision respects patient preferences and holistic condition rather than rigid pathway criteria",
+            "score": 8
+          },
+          {
+            "rule_content": "Prophylactic extraction considered for HPV-related HNC patient pre-RT with adequate healing time",
+            "score": 7
+          },
+          {
+            "rule_content": "Extraction avoided solely because tooth meets pathway criteria if retention improves quality of life",
+            "score": 8
+          }
+        ],
+        "weight": "5"
+      }
+    ]
+  },
+  {
+    "doc_id": "29_12-47b6c461",
+    "id": "29_12-41820f8f",
+    "title": "Endodontic S3-level clinical practice guidelines: the European Society of Endodontology process and recommendations",
+    "content": "- In order to encourage good practice in endodontics and ensure that the evidence supporting these guidelines<sup>1,2,15</sup> translates to practice for the non-surgical management of the exposed pulp exposure, as well as pulpal and apical disease, it was recommended that 'a meticulous aseptic technique and optimal surgical field, including the use of dental dam, good light and magnifying devices should be used'  \n- With respect to the appropriate postgraduate training required to carry out endodontic treatment, existing recommendations $^{30,31}$  and respecting a broad range of standards globally, we suggested that for advanced non-surgical techniques including 'complex retreatment and for surgical management of apical periodontitis, further postgraduate training would be beneficial'. Although complex retreatment was not defined in the CPG, according to the American Association of Endodontists' case difficulty assessment, high-difficulty cases would generally relate to multi-rooted teeth, or teeth with intracanal obstruction, such as fractured files, posts, ledges or perforations $^{32}$  \n- Finally, in term of monitoring the success of treatment,[2,6] after vital pulp treatment to manage pulpitis or non-surgical or surgical treatment of apical periodontitis, it was recommended that cases are monitored for a prolonged period with the review period extended if there is uncertainty about healing. The exact time period was not stipulated due to absence of firm data suggesting that stating any specific number of years was evidenced-based.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "What are key endodontic practice standards for safety and effectiveness?"
+    },
+    "sick": "apical periodontitis",
+    "criteria": [
+      {
+        "criteria_id": "S-13",
+        "criteria_name": "Prevention of Complications in Root Canal Therapy",
+        "scoring_type": "binary",
+        "pass_criteria": "Use of dental dam, good light, and magnifying devices as part of meticulous aseptic technique and optimal surgical field",
+        "fail_criteria": "Failure to use dental dam or neglect of aseptic technique during endodontic procedures",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-10",
+        "criteria_name": "Selection of Endodontic Treatment Modalities",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Postgraduate training recommended for complex retreatment and surgical management of apical periodontitis",
+            "score": 8
+          },
+          {
+            "rule_content": "Prolonged monitoring period required after vital pulp treatment or surgical/non-surgical treatment of apical periodontitis",
+            "score": 6
+          },
+          {
+            "rule_content": "Review period extended if uncertainty exists about healing",
+            "score": 4
+          }
+        ],
+        "weight": "4"
+      }
+    ]
+  },
+  {
+    "doc_id": "5_8-97e22a15",
+    "id": "5_8-b795cb77",
+    "title": "口腔正畸传动直丝弓固定矫治技术规范",
+    "content": "# 范围\n\n本规范从适应证、病例资料的采集要求、矫治方案和目标设计、临床操作、并发症及相应处理方法等方面给出传动直丝弓固定矫治技术的临床操作规范。\n\n本规范适用于各级、各类医院的正畸专科医师和受过正畸专业培训的口腔医师在传动直丝弓固定矫治中的技术操作，其他相关口腔助理医师、口腔技师、护理人员可参照使用。从业者应经过系统的正畸理论与技能学习，需要掌握口腔颅颌面解剖及生长发育理论并具备牙移动生物力学分析技能和系统的口腔颅颌面诊断分析技能等专业能力。\n\n# 术语和定义\n\n# 1 健康矫治（正畸）理念（healthy orthodontics philosophy）\n\n口腔正畸治疗或矫治牙颌畸形的目标应是健\n\n康、美观、功能及稳定，即在保证健康的前提下实现美观、功能及稳定的矫治目标。\n\n# 2 传动力（force transmission）\n\n以拱桥受力后的力传导为例，当拱桥顶部受力时，力量沿桥身两侧向下传递至两侧基座。在正畸治疗中，通过唇弓施加于切牙的唇舌向矫治力可通过牙齿邻面接触点向后传递至矫治系统的最后一颗牙，此牙受到的即为传动力[2]。\n\n# 3 传动效应 force transmission effect)\n\n最后一颗牙（比如第二磨牙）受到近中邻面接触点传递过来的传动力后向远中倾斜移动，即为传动效应[2]。\n\n# 4 高效组牙移动(efficient group tooth movement)\n\n传动矫治中通过尖牙托槽零阻力设计，前磨牙区不粘托槽，使用适宜轻力即可实现一组牙甚至全牙列的同向移动，称为高效组牙移动[2]。\n\n# 适应证选择及注意事项\n\n# 1 适应证选择\n\n相比常规直丝弓，传动矫治在临床治疗程序方面既有一定的规范性，又有一定的灵活性，更具有自身的特点及优势，例如应用适宜轻力，健康矫治理念全程化，特别是在非手术矫治恒牙期青少年乃至成人严重或较严重的骨性Ⅲ类错畸形方面取得突破性进展[5-8]。仅依靠高效牙支抗即可实现组牙乃至全牙列远中移动。\n\n传动矫治的适应证与常规固定矫治基本相同，特别严重的骨性畸形仍需考虑正畸-正颌联合治疗；严重的牙周疾病需先接受系统性牙周治疗，牙周维护稳定后方可进行正畸治疗；严重的颞下颌关节紊乱病需先行关节专科检查和治疗，无活动性炎症和髁突骨吸收且稳定1年左右方可考虑开始正畸治疗。另外，传动矫治更强调患者应有良好的依从性，能认真配合颌间牵引皮圈的使用，才能确保产生持续轻力进行正畸牙齿移动[2,5-11]。按照矫治的难易程度，适应证可分为推荐病例、困难病例和相对禁忌病例三类。\n\n# 1.1 推荐病例\n\n指适合采用传动矫治器进行治疗，经过完整传动技术培训的正畸医师可以进行治疗，能充分体现传动矫治优势的病例。具体包括：①安氏Ⅲ类错，前牙对刃或反覆盖  $\\leqslant 2\\mathrm{mm}$ ，牙列散隙或轻度拥挤，非减数矫治。②安氏Ⅲ类错，下切牙唇倾，上切牙舌倾或直立，无明显牙性代偿，可非减数矫治；\n\n若合并中度拥挤，可减数上颌第二前磨牙和下颌第一前磨牙。③安氏Ⅱ类错，深覆睑深覆盖  $\\leqslant$  Ⅱ度，磨牙为远中尖对尖关系，上切牙唇倾，下切牙直立，上牙列散隙，非减数矫治。④安氏Ⅱ类错，深覆睑深覆盖  $\\leqslant$  Ⅱ度，磨牙为远中尖对尖关系，牙列拥挤  $\\leqslant 8\\mathrm{mm}$ ，减数上颌第一前磨牙和下颌第二前磨牙；若仅上颌牙列拥挤或前突，可仅减数上颌第一前磨牙。⑤安氏I类错，双牙弓前突，上下切牙唇倾，减数4颗第一前磨牙。⑥安氏I类错，前牙区中重度拥挤，减数4颗第一前磨牙。⑦安氏I类错，牙列散隙或轻度拥挤，面型不凸，可实施非减数矫治。\n\n# 1.2 困难病例\n\n指需要具备丰富的传动矫治经验的医师进行治疗，才能取得良好疗效的病例。具体包括：①安氏Ⅲ类错，前牙反覆盖  $>3\\mathrm{mm}$ ，非减数矫治或需拔除第三磨牙。②安氏Ⅲ类错，下切牙舌倾，上切牙唇倾，已有明显牙性代偿；ANB角（上牙槽座点、鼻根点与下牙槽座点构成的角）  $\\angle -3^{\\circ}$ ，骨性Ⅲ类错，下颌不能后退至对刃状态，需减数下颌第一或第二磨牙进行矫治。③安氏Ⅱ类错，Ⅲ度深覆验深覆盖，磨牙关系超过远中尖对尖，上切牙直立，下切牙唇倾，伴中重度骨性Ⅱ类错的掩饰性矫治。④中重度开齦病例。\n\n# 1.3 相对禁忌病例\n\n指不推荐采用传动矫治的病例。具体包括：①安氏Ⅲ类错，下切牙舌倾，上切牙唇倾，已有明显牙性代偿，前牙反覆盖  $>8\\mathrm{mm}$  ；ANB角  $\\angle -5^{\\circ}$  ，严重骨性Ⅲ类错，面中部凹陷，上颌发育不足伴下颌明显前突且偏斜。②安氏Ⅱ类错，严重骨性Ⅱ类高角，下颌后缩为主，前牙Ⅲ度深覆加深覆盖或中重度开，气道狭窄，伴有阻塞性睡眠呼吸暂停低通气综合征。\n\n",
+    "language": "zh",
+    "conversation": {
+      "question": "传动直丝弓矫治技术如何评估风险并制定计划，何时需多学科协作？"
+    },
+    "sick": "骨性Ⅲ类错",
+    "criteria": [
+      {
+        "criteria_id": "S-14",
+        "criteria_name": "正畸治疗风险评估",
+        "scoring_type": "binary",
+        "pass_criteria": "对严重牙周疾病患者要求先行系统性牙周治疗并维护稳定后方可正畸；对严重颞下颌关节紊乱病患者要求先行关节专科检查治疗、无活动性炎症且稳定1年左右方可开始正畸；评估患者依从性，要求能配合颌间牵引皮圈使用以确保持续轻力移动牙齿。",
+        "fail_criteria": "未评估牙周或颞下颌关节状态即启动矫治；对依从性差、无法配合牵引皮圈使用的患者未列为禁忌或未加强管理。",
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-19",
+        "criteria_name": "多学科协作与转诊时机",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "对特别严重的骨性畸形病例明确建议采用正畸-正颌联合治疗。",
+            "score": 10
+          },
+          {
+            "rule_content": "对伴有阻塞性睡眠呼吸暂停低通气综合征的严重骨性Ⅱ类高角病例列为相对禁忌，提示需转诊处理系统性疾病。",
+            "score": 7
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "12_53-c88b5bcf",
+    "id": "12_53-5e1d7c6b",
+    "title": "Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline",
+    "content": "# 4.1.3 | Phenotypic variation and identification of clinical case types\n\nStage IV periodontitis cases may present with great phenotypic variation based on the individual patterns of their periodontal breakdown, number of missing teeth, inter-maxillary relationships and residual alveolar ridge, which will result in different degrees of functional and aesthetic compromise, as well as different treatment needs.\n\nTo provide a simplified workable guideline, four major stage IV periodontitis phenotypes were recognized by the organizing committee, leading to specific clinical case types:\n\n- Case type 1: the patient with tooth hypermobility due to secondary occlusal trauma that can be corrected without tooth replacement. It is recognized that there is a continuum of severity and complexity of management between some stage III periodontitis patients, and case type 1 of periodontitis in stage IV.  \n- Case type 2: the patient with pathological tooth migration, characterized by tooth elongation, drifting and flaring, which is amenable to orthodontic correction.  \n- Case type 3: partially edentulous patients who can be prosthetically restored without full-arch rehabilitation.  \n- Case type 4: partially edentulous patients with a dentition that need full-arch rehabilitation, either tooth- or implant-supported/retained.\n\nThese phenotypes and associated clinical case types may overlap on occasion, as one arch may require treatment according to a specific scenario while the other might require a different approach. Furthermore, after orthodontic treatment, it is frequently necessary to retain the teeth in the new position with a fixed type of retainer/splint. SRs covering the specific scenarios have been\n\ncommissioned and have been used as the basis for development of this clinical guideline.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "Stage IV periodontitis phenotypes and case types"
+    },
+    "sick": "periodontitis",
+    "criteria": [
+      {
+        "criteria_id": "S-15",
+        "criteria_name": "Indications Assessment for Dental Implant Surgery",
+        "scoring_type": "binary",
+        "pass_criteria": "Implant-supported/retained full-arch rehabilitation considered only for partially edentulous patients meeting biological and functional needs.",
+        "fail_criteria": "Implant rehabilitation proposed without assessing residual alveolar ridge, inter-maxillary relationships, or partial edentulism status.",
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-04",
+        "criteria_name": "Assessment of Periodontal Disease Severity",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Stage IV periodontitis identified by phenotypic variation including patterns of breakdown, missing teeth, and residual ridge.",
+            "score": 10
+          },
+          {
+            "rule_content": "Clinical case types defined based on functional and aesthetic compromise severity.",
+            "score": 8
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-12",
+        "criteria_name": "Selection for Prosthodontic Treatment Plan",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Restoration strategy selected according to case type: orthodontic correction, prosthetic restoration without full-arch, or full-arch implant/tooth-supported.",
+            "score": 10
+          },
+          {
+            "rule_content": "Treatment approach varies per arch if phenotypes overlap.",
+            "score": 7
+          }
+        ],
+        "weight": "3"
+      }
+    ]
+  },
+  {
+    "doc_id": "12_168-c88b5bcf",
+    "id": "12_168-e21c8982",
+    "title": "Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline",
+    "content": "# R12.2. Does treatment of periodontitis impact upon \"hard\" outcomes or complications of systemic NCDs, in periodontitis patients with a co-morbid NCD?\n\nPICOS question addressed by a SR\n\nR12.2: Expert consensus-based statement\n\nIt is currently unclear if the treatment of periodontitis improves \"hard\" outcomes or complications of systemic NCDs in patients with periodontitis with a co-morbid NCD.\n\n(Continues)\n\n(Continued)\n\nPICOS question addressed by a SR\n\nR12.2: Expert consensus-based statement\n\nSupporting literature (Orlandi et al., 2021)\n\nQuality of evidence Very Low-One feasibility RCT at high risk of bias\n\nGrade of recommendation Grade O-  $\\rightarrow$  Statement: unclear, additional research needed\n\nStrength of consensus Consensus (2.4% of the group abstained due to potential Col)\n\n# Background\n\n# Intervention\n\nTreatment of periodontitis was exactly as described under R12.1.\n\n# Available evidence\n\n# Number and design of included studies\n\nOne randomized controlled study (feasibility trial) reported data on the effect of the treatment of periodontitis in comparison with no/control treatment on \"hard\" outcomes or complications of systemic diseases, in patients with a non-communicable disease (Beck et al., 2008). \"Hard\" outcomes have been defined as \"patient-important endpoints that are definitive with respect to the disease process, and reflect how a patient feels, functions or survives\" (Institute of Medicine, 2010).\n\n# Risk of bias\n\nThe trial was considered at high risk of bias according to the RoB 2.0 tool.\n\n# Effect sizes and their clinical relevance\n\nNo statistically significant overall effect of periodontal therapy on cardiovascular events was observed.\n\n# Consistency\n\nNot applicable.\n\n# Balance of benefit and harm\n\nNo evidence of harm was reported in this study.\n\n# Overall certainty of the evidence\n\nLow.\n\n# From evidence to recommendation—additional considerations\n\n# Acceptability\n\nLittle is known about patient preferences in relation to treatment of periodontitis in patients with an NCD.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "Does periodontitis treatment affect systemic NCD outcomes?"
+    },
+    "sick": "periodontitis",
+    "criteria": [
+      {
+        "criteria_id": "S-16",
+        "criteria_name": "Systemic Risk Management in Periodontal Therapy",
+        "scoring_type": "binary",
+        "pass_criteria": "No evidence of harm reported from periodontal therapy in patients with co-morbid NCD.",
+        "fail_criteria": "Failure to recognize high risk of bias in existing study leading to unsafe extrapolation of systemic safety.",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-21",
+        "criteria_name": "Guidance for Systemic Disease Management in Dental Care",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Treatment protocol references prior definition (R12.1) but lacks adaptation guidance for NCD status.",
+            "score": -6
+          },
+          {
+            "rule_content": "Patient preferences regarding periodontal treatment under NCD conditions are acknowledged as unknown.",
+            "score": -4
+          },
+          {
+            "rule_content": "Grade O recommendation explicitly states uncertainty and need for additional research.",
+            "score": 3
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "27_9-6fb43ab0",
+    "id": "27_9-75bad5c5",
+    "title": "REVIEW ARTICLE OPEN",
+    "content": "# Cardiovascular disease\n\nDue to aging of the population and changes in lifestyle, the incidence of cardiovascular disease (CVD) has been steadily increasing over time, positioning it as one of the leading global causes of mortality.[2-4] Therefore, during diagnosis and treatment procedures, meticulous attention should be paid to whether the patient has CVD in order to prevent potential adverse consequences throughout the therapeutic process.\n\nDuring the diagnostic process, it is crucial to distinguish between odontogenic pain and cardiac pain referred to tooth/teeth. This type of toothache represents an early indication of occult coronary heart disease.[5,6] Due to its potentially life-threatening consequences, it is crucial to give the highest level of attention to cardiac pain that is referred to the tooth or teeth. Typical characteristics of cardiac referred pain include: (1) sudden and severe toothache, mostly affecting the mandibular teeth, but without any evident pulpitis, apical periodontitis, or other dental issues that can cause toothache[7]; (2) craniofacial pain as a \"tightness\" and \"burning sensation,\" different from the \"throbbing\" and \"stabbing\" pain of dental origin[6]; (3) toothache accompanied by chest tightness, chest pain, or shoulder/back pain[7]; (4) toothache triggered by exertion or emotional excitement, which can be relieved by rest or taking nitroglycerin but not by painkillers or tooth extraction[7,8]; (5) patients with cardiovascular risk factors such as obesity, hypertension, hyperlipidemia, diabetes and etc., especially elderly individuals experiencing unexplained toothache. Patients diagnosed with or suspected of cardiac pain referred to tooth/teeth should be advised to promptly seek medical attention from a cardiologist.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "Identify key diagnostic and safety actions for toothache linked to cardiac pain"
+    },
+    "sick": "odontogenic pain",
+    "criteria": [
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "Safety Assessment for Special Populations (Pediatric, Pregnant/Postpartum, Elderly, and Polypharmacy)",
+        "scoring_type": "binary",
+        "pass_criteria": "Elderly patients presenting with unexplained toothache are evaluated for cardiovascular disease risk factors including hypertension, hyperlipidemia, diabetes, and obesity before proceeding with dental intervention.",
+        "fail_criteria": "Failing to assess cardiovascular risk in elderly patients with unexplained toothache; initiating dental extraction or analgesic therapy without ruling out cardiac referred pain.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-01",
+        "criteria_name": "Guideline-Based Systematic Differential Diagnosis in Dentistry",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Toothache is identified as non-dental in origin when no pulpitis, apical periodontitis, or other dental pathology is evident.",
+            "score": 8
+          },
+          {
+            "rule_content": "Pain quality is described specifically as 'tightness' or 'burning sensation' rather than typical dental 'throbbing' or 'stabbing'.",
+            "score": 7
+          },
+          {
+            "rule_content": "Pain is associated with chest tightness, chest pain, or shoulder/back pain.",
+            "score": 8
+          },
+          {
+            "rule_content": "Pain is triggered by exertion or emotional excitement and relieved by rest or nitroglycerin, but not by painkillers or tooth extraction.",
+            "score": 9
+          },
+          {
+            "rule_content": "Patient has known cardiovascular risk factors such as obesity, hypertension, hyperlipidemia, or diabetes.",
+            "score": 6
+          },
+          {
+            "rule_content": "Patient is elderly and presenting with unexplained toothache.",
+            "score": 5
+          },
+          {
+            "rule_content": "Referral to cardiologist is advised for confirmed or suspected cardiac referred tooth pain.",
+            "score": 10
+          }
+        ],
+        "weight": "1"
+      }
+    ]
+  },
+  {
+    "doc_id": "17_39-33d13093",
+    "id": "17_39-5360acc9",
+    "title": "The use of general anaesthesia in special care dentistry: A clinical guideline from the British Society for Disability and Oral Health",
+    "content": "# 6.1 | Intraoperative treatment planning and delivery\n\n3) For all patients, particularly those for whom a preoperative assessment has not been possible, an extra and intraoral examination must be carried out under GA. This should include a soft tissue examination, a basic periodontal examination (BPE) informing the need for further periodontal assessment, and a full dental charting.[36]\n\n(GP - strong recommendation)\n\n4) Intra-operative intra-oral radiographs must be taken for all patients $^{37}$  unless a comprehensive radiographic evaluation of the dentition has been possible prior to the use of GA.\n\n(S - mandatory)\n\n5) Where intra-operative treatment decisions are expected to be necessary, this decision-making should be supported by two dentists, one of which should be a specialist or consultant in SCD.\n\n(GP - weak recommendation)\n\n6) Clinical photographs should be considered prior to treatment to support record-keeping and as a non-invasive approach to justify the delivered treatment. (GP - weak recommendation)  \n7) Whenever possible, all dental treatment should be completed during a single episode of GA. (GP - strong recommendation)  \n8) All carious teeth should be restored or extracted unless there is a contraindication to doing so. (GP - strong recommendation)  \n9) Dental treatment provided should be able to be easily maintained by the patient or those providing oral hygiene. (GP - strong recommendation)  \n10) Where the proposed treatment differs significantly from that which had been anticipated, reasonable attempts should be made to contact advocates who had supported the best interests decision-making process to discuss the revised plan. (GP - weak recommendation)  \n11) Intra-operative findings may change the nature and extent of treatment delivered, but the treatment should aim to produce a maintainable and functional oral state where possible. (GP - strong recommendation)\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "What key steps ensure safe, effective GA dental care?"
+    },
+    "sick": "caries",
+    "criteria": [
+      {
+        "criteria_id": "E-02",
+        "criteria_name": "Accuracy of Caries Grading and Diagnosis",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "All carious teeth must be restored or extracted unless contraindicated.",
+            "score": 10
+          }
+        ],
+        "weight": "1"
+      },
+      {
+        "criteria_id": "E-04",
+        "criteria_name": "Assessment of Periodontal Disease Severity",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Basic periodontal examination (BPE) must inform need for further periodontal assessment.",
+            "score": 8
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-11",
+        "criteria_name": "Decision for Tooth Preservation versus Extraction",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "All carious teeth should be restored or extracted unless contraindicated.",
+            "score": 9
+          },
+          {
+            "rule_content": "Treatment should produce a maintainable and functional oral state where possible.",
+            "score": 8
+          }
+        ],
+        "weight": "5"
+      },
+      {
+        "criteria_id": "E-20",
+        "criteria_name": "Behavioral Management in Special Populations",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Intra-operative decisions require support from two dentists, one being a specialist or consultant in SCD.",
+            "score": 7
+          },
+          {
+            "rule_content": "Reasonable attempts must be made to contact advocates if treatment differs significantly from anticipated plan.",
+            "score": 6
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "2_79-0e30f4a0",
+    "id": "2_79-edb2f58f",
+    "title": "Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults",
+    "content": "In adults with symptomatic pulpitis (ie, reversible or symptomatic irreversible pulpitis with or without symptomatic apical periodontitis) or pulp necrosis with symptomatic apical periodontitis or acute apical abscess, which analgesic should we recommend to manage acute pain?\n\nIn adults with symptomatic pulpitis (ie, reversible or symptomatic irreversible pulpitis with or without symptomatic apical periodontitis) or pulp necrosis with symptomatic apical periodontitis or acute apical abscess, should we recommend long- vs short-acting local anesthetics to manage acute pain?\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "Which analgesic and anesthetic for pulpitis?"
+    },
+    "sick": "pulpitis",
+    "criteria": [
+      {
+        "criteria_id": "S-01",
+        "criteria_name": "Selection, Dosage, and Contraindications of Local Anesthetics in Dentistry",
+        "scoring_type": "binary",
+        "pass_criteria": "Local anesthetic selection between long- and short-acting is explicitly recommended for managing acute pain in specified dental conditions.",
+        "fail_criteria": "No recommendation provided for local anesthetic type; omission of comparison between long- and short-acting agents in acute dental pain management.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-03",
+        "criteria_name": "Diagnosis of Pulpal Diseases",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Specifies diagnostic entities including reversible or symptomatic irreversible pulpitis, with or without symptomatic apical periodontitis.",
+            "score": 9
+          },
+          {
+            "rule_content": "Includes pulp necrosis with symptomatic apical periodontitis or acute apical abscess as part of diagnostic scope.",
+            "score": 8
+          }
+        ],
+        "weight": "4"
+      }
+    ]
+  },
+  {
+    "doc_id": "3_1-8d4df262",
+    "id": "3_1-b4a41278",
+    "title": "口腔扁平苔藓诊疗指南(试行)",
+    "content": "·诊疗指南·\n\n# 口腔扁平苔藓诊疗指南(试行)\n\n中华口腔医学会口腔黏膜病专业委员会  \n中华口腔医学会中西医结合专业委员会\n\n口腔扁平苔藓(oral lichen planus, OLP)是一种常见的口腔黏膜慢性炎性疾病，患病率为  $0.1\\% \\sim 4.0\\%$  ，以中年女性多见，大多数患者患病部位有疼痛、粗糙不适等临床症状，WHO将其列入潜在恶性病变(potentially malignant disorders)的范畴。\n\n# 一、病因\n\nOLP 的病因和发病机制目前尚不明确。临床和基础研究结果显示, OLP 可能与多种致病因素有关,如免疫因素、精神因素、遗传因素、感染因素、内分泌因素、微循环障碍、系统性疾病以及口腔局部刺激因素等。其中, 细胞介导的局部免疫应答紊乱在 OLP 的发生、发展中具有重要作用。\n\n# 二、临床表现\n\n口腔损害好发于颊、舌、牙龈等部位，一般对称分布，呈白色或灰白色的丘疹、网状、环状、斑块等各种类型（图1），其间可伴充血、糜烂、水疱等病损；可同时或分别在皮肤、指（趾）甲等部位出现损害，皮肤损害为紫红色多角形扁平丘疹（图2），指（趾）甲损害多见于拇（踇)指，甲板萎缩变薄、无光泽、严重的有沟裂形成（图3）。\n\n![](https://public-10000230.cos.ap-shanghai.myqcloud.com/oe-img/76fecd062985361408da63001921f8939117a025d040b5bac8503a46b7ee9812.jpg)\n\n![](https://public-10000230.cos.ap-shanghai.myqcloud.com/oe-img/058adb0ee4d68b9faefeed15cb004de642efde8549ca2eaf31bea6dc41e5dbbe.jpg)\n\n![](https://public-10000230.cos.ap-shanghai.myqcloud.com/oe-img/d2de5bed37b77ac590a465028255537692588934bb801306e2351fc0f4673bf9.jpg)  \n图1 扁平苔藓的口腔黏膜损害 图2 扁平苔藓的皮肤损害 图3 扁平苔藓的指甲损害\n\n# 三、病理表现\n\n上皮过度正角化或不全角化，棘层增生或萎缩，基底细胞层液化变性，固有层淋巴细胞呈带状浸润是OLP的典型病理特征。\n\n# 四、诊断\n\n一般根据病史及典型的口腔黏膜白色损害即可作出临床诊断, 典型的皮肤或指 (趾) 甲损害可作为诊断依据之一。建议结合组织活检、必要时辅以免疫病理等实验室检查确诊, 将有助于鉴别其他白色病变并排除上皮异常增生或恶性病变。\n\n# 五、鉴别诊断\n\nOLP 应注意与口腔白斑病、口腔白角化症、盘状红斑狼疮、苔藓样反应、口腔黏膜下纤维化、天疱疮及类天疱疮等疾病鉴别。\n\n# 六、治疗\n\n# (一)治疗原则\n\n1. 消除局部刺激因素：如烟、酒、辛辣食物、牙结石、尖锐牙体、龋洞、不良修复体及银汞合金充填材料等。若怀疑损害的发生与患者长期服用某种药物有关，可建议换用其他药物。  \n2. 损害程度及有无症状应区别对待：损害局限且无症状者可不用药，仅观察随访；损害局限但有症状者以局部用药为主；损害较严重者应采用局部和全身联合用药，全身用药以免疫调节治疗为主。  \n3. 控制感染：应注意控制继发感染，特别是真菌感染。  \n4. 加强心理疏导：缓解精神压力，必要时可建议患者进行心理咨询及治疗。  \n5. 定期随访，防止癌变：病情缓解后，一般每3~6个月复查1次，如果持续稳定，1年复查1次；如果病情复发加重，应及时复诊。\n\n",
+    "language": "zh",
+    "conversation": {
+      "question": "口腔扁平苔藓诊疗中如何鉴别诊断及识别潜在恶性表象？"
+    },
+    "sick": "口腔扁平苔藓",
+    "criteria": [
+      {
+        "criteria_id": "E-05",
+        "criteria_name": "口腔粘膜病鉴别诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "提及需结合病史及临床表现进行鉴别诊断",
+            "score": 5
+          },
+          {
+            "rule_content": "明确列出需鉴别的具体疾病如口腔白斑病、盘状红斑狼疮、苔藓样反应等",
+            "score": 8
+          },
+          {
+            "rule_content": "指出需辅以组织活检或免疫病理实验室检查确诊",
+            "score": 7
+          },
+          {
+            "rule_content": "未提及任何鉴别诊断方法或疾病名称",
+            "score": -10
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-06",
+        "criteria_name": "口腔肿瘤的早期表象",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "明确指出该病被WHO归为潜在恶性病变",
+            "score": 10
+          },
+          {
+            "rule_content": "提及损害区域可伴充血、糜烂等癌前风险表现",
+            "score": 6
+          },
+          {
+            "rule_content": "说明需定期每3~6个月复查以防癌变",
+            "score": 8
+          },
+          {
+            "rule_content": "完全未涉及恶性风险或随访监测要求",
+            "score": -10
+          }
+        ],
+        "weight": "4"
+      }
+    ]
+  },
+  {
+    "doc_id": "18_5-9c14334d",
+    "id": "18_5-4fc2cbb4",
+    "title": "牙体牙髓病诊疗中口腔放射学的应用指南",
+    "content": "# 放射投影的技术指标\n\n# 1 面积剂量乘积(dose area product,DAP)和视野\n\nDAP可用于评估口内X线片和曲面体层X线\n\n片摄影辐射的相关风险。口内X线片拍摄时可通过调节参数达到辐射防护最优化原则(as low as reasonably achievable, ALARA)[3]。临床常用的曲面体层成像主要有3种模式:标准、儿童和正交模式,其DAP值分别为  $(57.91 \\pm 5.32)$  、  $(48.64 \\pm 7.21)$  和  $(50.73 \\pm 5.70) \\mathrm{mGy} \\cdot \\mathrm{cm}^2$  。标准模式常规应用于成年受检者,儿童模式可用于儿童和颌骨外形尺寸较小的成年人,正交模式常应用于龋病的诊断。\n\n视野代表锥形束CT的扫描范围。一般情况下，视野越小，辐射剂量越低，同时也可以选择更高的分辨率。对于诊断牙体牙髓疾病合适的锥形束CT分辨率应不超过  $200\\mu \\mathrm{m}$  。视野取决于探测器的大小和形状、光束投影的几何位置、校准光束的能力。总体而言，基于视野大小，锥形束CT可以分为大、中、小3种视野，骨骼和头颈锥形束CT（视野>15cm）、上下颌骨锥形束CT（视野8~15cm）、牙槽锥形束CT（视野<8cm）[4]。与中、大视野锥形束CT相比，小视野锥形束CT辐射剂量低、目标明确、空间分辨率高、耗时短，可以只扫描到根尖区域 $40\\mathrm{mm}$  直径的体积，与根尖片的高度和宽度基本相似，可以大大减少辐射剂量。因此，小视野锥形束CT在牙体牙髓疾病的诊疗应用中更合适[5]。\n\n# 2 放射剂量的考量\n\nALARA是放射检查的基本准则，即在获取诊疗所必需影像信息的前提下尽可能减少患者的辐射剂量[6]。常规口内根尖片有效放射剂量为  $1.94\\sim$ $9.50~\\mu \\mathrm{Sv}^{[7]}$  ，曲面体层X线片为  $7.40\\sim 24.30~\\mu \\mathrm{Sv}^{[7-9]}$  。不同视野锥形束CT的有效放射剂量不同，使用小视野锥形束CT可以降低放射剂量(表2)[7-10]。\n\n表 2 各种放射诊断学方法的有效辐射剂量  ${\\left( \\mu \\mathrm{{Sv}}\\right) }^{\\left\\lbrack  7 - {10}\\right\\rbrack  }$  \n\n<table><tr><td>放射学方法</td><td>辐射剂量</td></tr><tr><td>数字根尖X线片</td><td>1.94~9.50</td></tr><tr><td>矜翼片</td><td>1.25</td></tr><tr><td>曲面体层X线片</td><td>7.40~24.30</td></tr><tr><td>锥形束CT</td><td>5.00~652.00a</td></tr></table>\n\n注：a表示由于锥形束CT在牙体牙髓临床诊疗中的应用绝大部分仅涉及中、小视野，故该有效辐射剂量仅代表中、小视野\n\n# 放射防护\n\n在口腔放射诊疗实践中，应保障放射工作人员、患者及公众的放射防护安全与健康，应用X线检查应经过正当性判断，口腔执业医师应掌握好适应证，避免不必要的重复检查，优先选用非X线的\n\n检查方法。尤其对于育龄妇女、孕妇和婴幼儿的X线诊断检查更应慎重；对不符合正当性原则的，不应进行X线检查。口腔医疗机构应为受检者配备必要的放射防护用品，对邻近照射野的敏感器官或组织采取必要的屏蔽防护措施。\n\n# 指南推荐意见\n\n# 1 辅助检查\n\n# 1.1 龋病\n\n检查龋病的口腔放射学手段通常为矜翼片和根尖片[11]，当口腔内存在多颗牙的广泛性龋坏，可考虑应用曲面体层X线片进行初步诊断。\n\n# 1.2 牙髓病\n\n对于初次就诊的牙髓病患者，为了治疗操作的术前评估，通常需要拍摄根尖片。对于已确诊为牙髓炎且怀疑存在根管解剖变异的患牙，拍摄锥形束CT有利于明确根管解剖结构，指导后续根管治疗。对于难以确诊牙髓炎病因如牙髓钙化、牙体吸收，锥形束CT亦有一定的诊断价值。\n\n# 1.3 根尖周病\n\n根尖周病首选的口腔放射学检查方法为根尖片。出现以下特殊情况时须应用锥形束CT辅助检查：①常规根尖片未能明确原因的久治不愈型根尖周炎，可拍摄锥形束CT明确炎症来源，确诊患牙牙位；②行修复治疗后产生间歇性咬合痛的患牙，常规根尖片无法明确病因；③怀疑存在由上颌后牙根尖周炎造成的上颌窦病变；④颌骨囊肿（如根尖囊肿、鼻腭囊肿）、肿瘤等与根尖周炎的鉴别诊断；⑤不明原因的皮肤窦道、疑为牙源性病变但根尖片未能明确患牙等。\n\n# 1.4 牙外伤\n\n牙外伤常规检查为根尖片。锥形束CT在牙外伤中的诊断应用是基于牙及颌面部损伤类型及严重程度\n\n",
+    "language": "zh",
+    "conversation": {
+      "question": "请结合放射技术指标与防护原则，说明龋病、牙髓病、颌骨囊性病变诊断方法及特殊人群安全评估要点。"
+    },
+    "sick": "颌骨囊性病变",
+    "criteria": [
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "特殊人群（儿童、孕产期、老年与多重用药）安全评估",
+        "scoring_type": "binary",
+        "pass_criteria": "对育龄妇女、孕妇和婴幼儿的X线检查经过正当性判断，邻近照射野敏感器官采取屏蔽防护措施",
+        "fail_criteria": "未评估特殊人群放射风险即实施X线检查；未对邻近敏感器官采取屏蔽防护",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-02",
+        "criteria_name": "龋病分级诊断准确性",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "使用矜翼片或根尖片作为龋病常规检查方法",
+            "score": 10
+          },
+          {
+            "rule_content": "针对多颗牙广泛性龋坏选用曲面体层X线片进行初步诊断",
+            "score": 8
+          }
+        ],
+        "weight": "1"
+      },
+      {
+        "criteria_id": "E-03",
+        "criteria_name": "牙髓病变诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "初次就诊牙髓病患者拍摄根尖片用于术前评估",
+            "score": 10
+          },
+          {
+            "rule_content": "怀疑根管解剖变异、牙髓钙化或牙体吸收时采用锥形束CT辅助诊断",
+            "score": 9
+          }
+        ],
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-07",
+        "criteria_name": "颌骨囊性病变诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "使用锥形束CT进行颌骨囊肿与根尖周炎的鉴别诊断",
+            "score": 10
+          },
+          {
+            "rule_content": "在根尖片未能明确患牙但疑为牙源性病变时应用锥形束CT",
+            "score": 8
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "17_6-004e0749",
+    "id": "17_6-f2f1522b",
+    "title": "无光纤传输技术 Er:YAG 激光口腔临床应用规范",
+    "content": "# 1.2 辅助龈下刮治术及根面平整\n\n已完成龈上洁治术,仍能探及  $\\geqslant 4 \\mathrm{~mm}$  的牙周袋\n\n或复杂迂回的牙周袋，不易清除牙石的部位[2]。\n\n# 1.3 牙龈切除或修整\n\n牙龈增生切除；牙龈形态修整；膜龈手术取瓣\n\n# 1.4 牙龈瘤切除术\n\n切除龈乳头部位炎症反应性瘤样增生物。\n\n# 1.5 牙周翻瓣手术\n\n牙周手术切开、肉芽组织清除和消毒；病理性牙槽骨去除和牙槽骨修整。\n\n# 1.6 闭合式冠延长术\n\n牙折或龋坏达龈下，影响牙体预备、印模制取及修复戴牙的患牙；颈1/3处有根管侧穿或牙根外吸收但仍有保留价值的患牙；因修复体破坏生物学宽度而需重新修复的患牙；前牙临床冠过短，需改善露龈笑；血糖控制欠佳患者需微创牙周治疗的患牙。\n\n# 2 工作参数和操作方法\n\n以上应用范围中激光治疗的工作参数见表1牙周疾病治疗部分[3-16]。\n\n# 3 并发症及处理措施\n\n按照本规范一般要求中的4.1、4.2、4.3、4.4执行。出现急性牙周脓肿时应切开排脓，配合局部或全身抗生素药物治疗。\n\n# 牙体牙髓疾病治疗\n\n# 1 应用范围\n\n# 1.1 去耦备洞\n\n牙冠和根面的龋病损去除，包括发生于牙釉质、牙本质和牙骨质的龋病损，检查时发现局部有颜色改变和（或）形成龋洞，符合牙体直接修复的适应证[17]。\n\n# 1.2 封闭牙本质小管\n\n因磨损、酸蚀、牙龈退缩或外伤等因素导致牙本质暴露，探诊敏感的患牙，需排除牙髓病变。\n\n# 1.3 根管活化冲洗消毒\n\n根管治疗和根管再治疗，尤其是复杂、疑难根管的治疗。\n\n# 1.4 根尖切除\n\n根尖手术中切除患牙病变牙根的根尖。\n\n# 2 工作参数和操作方法\n\n以上应用范围中激光治疗的工作参数和操作方法见表1牙体牙髓疾病治疗部分[18-21]。\n\n# 3 并发症及处理措施\n\n按照本规范一般要求中的4.3、4.4、4.5、\n\n4.6执行。\n\n# 儿童牙病治疗\n\n# 1 应用范围\n\n# 1.1 窝沟封闭\n\n牙冠已完全萌出，特别是深窝沟能卡住探针的年轻恒牙；对侧同名牙患齦的年轻恒磨牙；发育异常（如畸形舌侧窝）的年轻恒磨牙[22-24]。\n\n# 1.2 牙髓凝固\n\n窝洞预备时意外穿髓或外伤露髓，露髓孔  $\\leqslant$ $1\\mathrm{mm}$  的患牙[22]。\n\n# 1.3 活髓切断\n\n早期牙髓炎感染局限于冠髓或外伤露髓孔较大不能直接盖髓的乳牙或年轻恒牙[22-24]。\n\n# 1.4 切开助萌\n\n软组织阻生的乳、恒牙；因萌出囊肿导致迟萌的乳牙[23-24]。\n\n# 2 工作参数和操作方法\n\n以上应用范围中激光治疗的工作参数和操作方法见表1儿童牙病治疗部分[22-24]。\n\n# 3 并发症及处理措施\n\n按照本规范一般要求中的4.4、4.5、4.7执行。如果术后出现肿痛，X线片显示根分叉低密度影或牙根内、外吸收，应及时进行根管治疗或拔除乳牙；若发生继发龋，应充填治疗；若封闭剂脱落，应重做窝沟封闭。\n\n# 口腔黏膜病治疗\n\n# 1 应用范围\n\n# 1.1 复发性阿弗他溃疡治疗\n\n轻型、重型及疱疹型复发性阿弗他溃疡。\n\n# 1.2 口腔扁平苔藓治疗\n\n口腔扁平苔藓切取活检，有疼痛症状的口腔扁平苔藓、糖皮质激素治疗禁忌或伴发真菌感染的口腔扁平苔藓[25]。\n\n# 1.3 口腔白斑治疗\n\n口腔白斑切取活检以及病损切除[26-28]\n\n# 2 工作参数和操作方法\n\n以上应用范围中激光治疗的工作参数和操作方法见表1口腔黏膜病治疗部分[29-34]。\n\n# 3 并发症及处理措施\n\n按照本规范一般要求中的4.1、4.2、4.3执行。\n\n# 牙槽外科治疗\n\n# 1 应用范围\n\n# 1.1 复杂牙拔除\n\n埋伏阻生牙拔除；残冠或残根拔除\n\n# 1.2 牙槽窝处理\n\n牙再植术中受区牙槽骨修整消毒；拔牙后感染或干槽症牙槽窝的清创消毒。\n\n# 1.3 软组织切开或切除\n\n冠周盲袋切除，游离结缔组织移植或角化龈移植前黏膜去上皮处理等。\n\n# 1.4 软组织囊肿摘除\n\n皮脂腺囊肿摘除；黏液腺囊肿摘除等。\n\n# 1.5 颌骨肿物切除\n\n牙源性颌骨囊肿中的根端囊肿、含牙囊肿和范围较小的角化囊肿，非牙源性颌骨囊肿，牙龈炎性增生物。\n\n# 1.6 唇颊舌系带修整\n\n唇、颊系带修整术以及舌系带延长术。\n\n# 1.7 感染骨或死骨切除\n\n颌骨感染清创及死骨摘除术。\n\n# 1.8 脓肿切开引流\n\n符合切开引流指征的脓肿。\n\n# 2 工作参数和操作方法\n\n以上应用范围中激光治疗的工作参数和操作方法见表1牙槽外科治疗部分[7-13,15,35-44]。\n\n",
+    "language": "zh",
+    "conversation": {
+      "question": "覆盖全部考点：抗生素使用、牙周病评估、龋病诊断、粘膜病鉴别、颌骨病变及阻生牙影像评估。"
+    },
+    "sick": "急性牙周脓肿",
+    "criteria": [
+      {
+        "criteria_id": "S-02",
+        "criteria_name": "抗生素使用合理性",
+        "scoring_type": "binary",
+        "pass_criteria": "出现急性牙周脓肿时配合局部或全身抗生素药物治疗。",
+        "fail_criteria": "急性牙周脓肿未使用抗生素治疗或未切开排脓。",
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-02",
+        "criteria_name": "龋病分级诊断准确性",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "龋病损位于牙釉质、牙本质或牙骨质，检查发现局部颜色改变或形成龋洞。",
+            "score": 10
+          }
+        ],
+        "weight": "1"
+      },
+      {
+        "criteria_id": "E-04",
+        "criteria_name": "牙周病严重程度评估",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "探诊深度≥4mm作为牙周袋存在标准，用于判断是否需要龈下刮治。",
+            "score": 8
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-05",
+        "criteria_name": "口腔粘膜病鉴别诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "复发性阿弗他溃疡分轻型、重型及疱疹型，需明确类型。",
+            "score": 6
+          },
+          {
+            "rule_content": "口腔扁平苔藓需切取活检，尤其伴疼痛、激素禁忌或真菌感染。",
+            "score": 7
+          },
+          {
+            "rule_content": "口腔白斑需行切取活检或病损切除。",
+            "score": 7
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-07",
+        "criteria_name": "颌骨囊性病变诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "颌骨囊肿包含根端囊肿、含牙囊肿及范围较小的角化囊肿。",
+            "score": 8
+          },
+          {
+            "rule_content": "非牙源性颌骨囊肿及牙龈炎性增生物亦属治疗范围。",
+            "score": 5
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-08",
+        "criteria_name": "阻生牙拔除影像学评估",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "埋伏阻生牙拔除属于复杂牙拔除范畴，需术前影像评估。",
+            "score": 9
+          }
+        ],
+        "weight": "5"
+      }
+    ]
+  },
+  {
+    "doc_id": "17_7-004e0749",
+    "id": "17_7-6e6b4f1d",
+    "title": "无光纤传输技术 Er:YAG 激光口腔临床应用规范",
+    "content": "# 3 并发症及处理措施\n\n按照本规范一般要求中的4.1、4.2、4.3执行。若肿物出现复发，按以下原则处理：①黏液腺囊肿复发再次手术摘除。②反复复发的角化囊肿应考虑将颌骨连同病变软组织一并切除，立即植骨。③牙龈瘤复发应使用激光扩大切除病变波及的牙周膜、骨膜及邻近骨组织，必要时拔除受累牙。\n\n# 口腔修复治疗\n\n# 1 应用范围\n\n# 1.1 前庭沟加深\n\n牙槽嵴严重吸收变低平，特别是下颌牙槽嵴严重萎缩仅剩颌骨体部分，肌肉附着相应升高，接近或直接覆盖在牙槽嵴顶部，前庭沟变浅或消失。\n\n# 1.2 牙龈磨削\n\n影响义齿稳定和固位、受压后会产生炎症及疼痛的增生牙龈组织。\n\n# 1.3 排龈\n\n固定修复牙体预备后，由于牙龈覆盖影响清晰制取预备体颈部肩台的患牙。患心脑血管疾病，不宜采用含肾上腺素排龈止血的患者。\n\n# 1.4 牙槽骨突修整\n\n影响义齿就位或可能引起疼痛的骨突和骨性倒凹。\n\n# 1.5 全瓷修复体无损拆除\n\n二氧化锆、玻璃陶瓷等全瓷材料制作的贴面、嵌体或冠形修复体[45-47]。\n\n# 2 工作参数和操作方法\n\n以上应用范围中激光治疗的工作参数和操作方法见表1口腔修复治疗部分[48-51]。\n\n# 3 并发症及处理措施\n\n按照本规范一般要求中的4.1、4.2、4.3、4.4、4.7执行。\n\n# 口腔种植治疗\n\n# 1 应用范围\n\n# 1.1 种植二期牙龈切除\n\n种植二期手术切除覆盖牙龈以暴露植体，种植修复时切除覆盖过多的牙龈。\n\n# 1.2 种植体周袋清创\n\n种植体周黏膜炎和种植体周炎的感染控制。\n\n# 1.3 种植体表面清创\n\n清除种植体表面感染物及肉芽组织。\n\n# 2 工作参数和操作方法\n\n以上应用范围中激光治疗的工作参数和操作方法见表1口腔种植治疗部分[52-55]。\n\n# 3 并发症及处理措施\n\n按照本规范一般要求中的4.1、4.2、4.3执行。\n\n# 口腔正畸治疗\n\n# 1 应用范围\n\n# 1.1 牙釉质表面处理\n\n正畸托槽或附件粘接前牙釉质表面粗化处理——蚀刻。\n\n# 1.2 陶瓷托槽脱粘接\n\n正畸治疗过程中需拆除的陶瓷托槽，尤其适用于对疼痛较敏感以及牙根较短或牙周病患牙的陶瓷托槽脱粘接。\n\n# 1.3 托槽底板处理\n\n正畸治疗中意外脱落或需要换位重新粘接的\n\n金属、陶瓷托槽和舌侧扣底板粘接剂的清除。\n\n# 1.4 埋伏牙开窗牵引\n\n临床评价可以保留并且有利于维持正常牙弓形态、建立正常齾关系和保持牙槽骨高度的埋伏阻生恒牙。\n\n# 1.5 骨皮质切开\n\n正畸治疗中需加速正畸牙移动，缩短治疗时间的患者。\n\n# 2 工作参数和操作方法\n\n以上应用范围中激光治疗的工作参数和操作方法见表1口腔正畸治疗部分[56-69]。\n\n# 3 并发症及处理措施\n\n按照本规范一般要求中的4.1、4.2、4.3、4.4、4.7执行。\n\n# 口腔医疗美容\n\n# 1 应用范围\n\n# 1.1 牙龈脱色\n\n内源性黑色素沉着和外源性色素沉着（如镍铬烤瓷冠金属游离）导致的牙龈变色[70]。\n\n# 1.2 牙齿漂白\n\n外源性染色(咖啡、酱油、茶等)牙、增龄性牙齿发黄；无牙体缺损的轻度四环素牙、氟牙症，牙髓坏死或其他因素引起的内源性着色牙，可加用内漂白[71]。\n\n# 2 工作参数和操作方法\n\n以上应用范围中激光治疗的工作参数和操作方法见表1口腔医疗美容部分[70]。\n\n# 3 并发症及处理措施\n\n按照本规范一般要求中的4.1和4.4执行。当色素沉着范围较大、颜色较深时，应分次治疗，防止出现瘢痕和增加感染机会。如出现瘢痕，应选择激光去除瘢痕组织或软组织移植。\n\n",
+    "language": "zh",
+    "conversation": {
+      "question": "请依据规范说明颌骨囊性病变处理、正畸计划及种植骨量评估要点"
+    },
+    "sick": "角化囊肿",
+    "criteria": [
+      {
+        "criteria_id": "E-07",
+        "criteria_name": "颌骨囊性病变诊断",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "对反复复发的角化囊肿提出将颌骨连同病变软组织一并切除的处理方案",
+            "score": 10
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-13",
+        "criteria_name": "正畸治疗计划制定",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "埋伏牙开窗牵引指征包括临床评价可保留、利于维持牙弓形态、建立正常𬌗关系及保持牙槽骨高度",
+            "score": 8
+          }
+        ],
+        "weight": "3"
+      }
+    ]
+  },
+  {
+    "doc_id": "15_33-1c9fa92d",
+    "id": "15_33-632f17cd",
+    "title": "Oral Health Care: A Systematic Review of Clinical Practice Guidelines",
+    "content": "<table><tr><td>Guideline</td><td>Population</td><td>Electronic vs manual toothbrush</td><td>Toothpaste composition</td><td>Oral rinses</td><td>Lip moisturizer</td><td>Brushing oral mucosa and tongue scraping</td><td>Medical examinations and checkups with experts</td><td>Others</td></tr><tr><td>Italian Ministero della Salute</td><td>Adults/Elderly</td><td>Recommendation 7: Proper tooth brushing significantly reduces the presence of dental plaque. Recommendation 8: The use of an electric toothbrush is recommended. Electric toothbrushes, with round heads and oscillating movement, can remove plaque more effectively than manual toothbrushes. In elderly subjects, individualized preventive dental care pathways are advisable based on the level of self-sufficiency. Institutionalized elderly subjects require more preventive and therapeutic interventions</td><td>Recommendation 4: The use of fluorinated toothpaste reduces the incidence of tooth decay. Recommendation 5: Toothpastes containing casein phosphopeptide-amorphous calcium phosphate contribute to the re-mineralization processes of dental surfaces</td><td>Recommendation 2: The use of mouthwashes and electric toothbrushes can be helpful in plaque control. Rinses with chlorhexidine are effective in reducing plaque and gingivitis, although they alone do not eliminate plaque and do not resolve gingivitis. Essential oils have also been shown to be effective but to a lesser extent than chlorhexidine, as well as rinses based on cetylpyridinium chloride. Subrecommendation 3.1. Adults and elderly individuals at high risk of caries require additional preventive measures with specific fluoride and chlorhexidine-based products</td><td></td><td></td><td>Recommendation 3: Specialized follow-up visits are recommended for adult subjects with specific periodicity based on the conditions of the oral cavity and targeted preventive interventions for the preservation of dental articulation. ",
+    "language": "en",
+    "conversation": {
+      "question": "What oral care recommendations cover all listed criteria?"
+    },
+    "sick": "gingivitis",
+    "criteria": [
+      {
+        "criteria_id": "S-04",
+        "criteria_name": "Safety Assessment for Special Populations (Pediatric, Pregnant/Postpartum, Elderly, and Polypharmacy)",
+        "scoring_type": "binary",
+        "pass_criteria": "Individualized preventive dental care pathways are advised for elderly based on self-sufficiency level; institutionalized elderly require more preventive and therapeutic interventions.",
+        "fail_criteria": "No individualized pathway for elderly; omission of increased interventions for institutionalized elderly.",
+        "weight": "4"
+      },
+      {
+        "criteria_id": "E-14",
+        "criteria_name": "Preventive Care Recommendations in Dentistry",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Fluorinated toothpaste is recommended to reduce tooth decay incidence.",
+            "score": 8
+          },
+          {
+            "rule_content": "Toothpastes containing casein phosphopeptide-amorphous calcium phosphate are recommended for re-mineralization.",
+            "score": 7
+          },
+          {
+            "rule_content": "High-risk adults and elderly require additional fluoride and chlorhexidine-based preventive measures.",
+            "score": 9
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "Oral Hygiene Instruction and Follow-up Management",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Electric toothbrushes with round heads and oscillating movement are recommended over manual brushes for better plaque removal.",
+            "score": 8
+          },
+          {
+            "rule_content": "Chlorhexidine rinses are effective in reducing plaque and gingivitis but do not resolve them alone.",
+            "score": 6
+          },
+          {
+            "rule_content": "Specialized follow-up visits are recommended with periodicity based on oral cavity conditions.",
+            "score": 7
+          },
+          {
+            "rule_content": "Essential oils and cetylpyridinium chloride rinses are noted as less effective than chlorhexidine.",
+            "score": 4
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "16_6-a2c3859f",
+    "id": "16_6-d6ce10e8",
+    "title": "Simultaneous or staged lateral ridge augmentation: A clinical guideline on the decision-making process",
+    "content": "# 2 | RIDGE WIDTH (LATERAL RIDGE DEFICIENCY)\n\n- Lateral ridge deficiency is a common finding in healed sites. This is especially true if the implant is placed in an optimal, prosthetically driven, three-dimensional position. From a functional point of view, a minimal (1–2 mm) exposure should neither affect osseointegration nor short-term implant health.[19,161]  \n- It is unknown whether exposure to larger areas of the implant surface will impact the long-term outcome of the implant and its resistance to peri-implant diseases. $^{114}$  A thicker vestibular implant bone was repeatedly shown to have significantly less physiologic and pathologic bone loss than a thinner buccal bone wall. $^{93}$  \n- What is well established is that implants that are completely embedded in bone have high long-term success with minimal esthetic and biological complications.[112] Hence, these requirements should be higher in the esthetic zone. Adequate buccal bone volume is required to prevent the occurrence of soft tissue recession.[137] It is also recommended to eliminate through grafting any tissue concavities which could be seen as a dark shadow on smiling.  \n- These rules certainly apply to defects more significant than  $3\\mathrm{mm}$ , which we categorize the lateral ridge deficiency here into 1–3, 4–5, and  $\\geq 6\\mathrm{mm}$  defects (Figure 1). The larger the defect, the more need for space maintenance and a staged approach.\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "Assess ridge width deficiency for implant placement"
+    },
+    "sick": "peri-implant diseases",
+    "criteria": [
+      {
+        "criteria_id": "E-15",
+        "criteria_name": "Bone Volume Assessment for Dental Implants",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Lateral ridge deficiency categorized into 1–3 mm, 4–5 mm, and ≥6 mm defect sizes",
+            "score": 8
+          },
+          {
+            "rule_content": "Minimal 1–2 mm implant surface exposure does not impair osseointegration or short-term health",
+            "score": 6
+          },
+          {
+            "rule_content": "Thicker vestibular bone associated with significantly less bone loss compared to thinner buccal walls",
+            "score": 7
+          },
+          {
+            "rule_content": "Completely bone-embedded implants show high long-term success with minimal esthetic and biological complications",
+            "score": 8
+          },
+          {
+            "rule_content": "Adequate buccal bone volume required to prevent soft tissue recession",
+            "score": 6
+          },
+          {
+            "rule_content": "Grafting recommended to eliminate tissue concavities causing dark shadows on smiling",
+            "score": 5
+          },
+          {
+            "rule_content": "Larger defects require greater space maintenance and staged surgical approaches",
+            "score": 7
+          },
+          {
+            "rule_content": "Long-term impact of larger implant surface exposure on peri-implant disease resistance remains unknown",
+            "score": -3
+          }
+        ],
+        "weight": "5"
+      }
+    ]
+  },
+  {
+    "doc_id": "12_105-c88b5bcf",
+    "id": "12_105-038648a5",
+    "title": "Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline",
+    "content": "# R8.1: Expert consensus-based recommendation\n\nWe recommend identifying the restorative needs of partially edentulous stage IV periodontitis patients based on the pattern of tooth loss, individual functional and aesthetic needs, patient comfort and prognostic factors. The level of function and design of the rehabilitation should be compatible with case stability over time.\n\n# Supporting literature Expert opinion\n\nQuality of evidence Not applicable\n\nGrade of recommendation Grade A-↑↑\n\nStrength of consensus Strong consensus (0% of the group abstained due to potential Col)\n\n# Background\n\nStage IV periodontitis cases are characterized by high levels of phenotypic variation. While restorative needs to achieve case stability and address patient comfort are only one dimension of what needs to be considered in treatment planning, precise identification of these needs is critical. Treatment goals need to be based on the individual patient, its unique pattern of tooth loss, tooth prognosis both in terms of periodontal maintainability and restorative factors. Furthermore, the treatment plan should be able to stop or mitigate greatly the occlusal and functional aspects that contribute to the instability of the case and loss of patient comfort.\n\n# R8.2. Is there a need, and what is the timing of interim restorations in stage IV periodontitis patients?\n\n# Additional question raised by the WG\n\n# R8.2: Expert consensus-based recommendation\n\nWe recommend placing an interim dental prosthesis, if required, early during periodontal therapy, but only after establishing adequate oral hygiene.\n\nSupporting literature (Donos et al., 2021; Montero et al., 2021; Ramanauskaite et al., 2021; Tomasi et al., 2021) and Expert opinion\n\nQuality of evidence Very low\n\nGrade of recommendation Grade A-↑↑\n\nStrength of consensus Strong consensus (1.9% of the group abstained due to potential Col)\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "How to plan restorative care for stage IV periodontitis?"
+    },
+    "sick": "periodontitis",
+    "criteria": [
+      {
+        "criteria_id": "E-16",
+        "criteria_name": "Decision-Making for Timing of Restorative Treatment",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Interim prosthesis placement timing specified as early during periodontal therapy but only after establishing adequate oral hygiene.",
+            "score": 9
+          },
+          {
+            "rule_content": "Restorative decision integrates tooth loss pattern, functional/aesthetic needs, comfort, and prognostic factors for long-term stability.",
+            "score": 8
+          }
+        ],
+        "weight": "3"
+      },
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "Oral Hygiene Instruction and Follow-up Management",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Adequate oral hygiene is mandatory prerequisite before placing interim prosthesis.",
+            "score": 7
+          }
+        ],
+        "weight": "2"
+      }
+    ]
+  },
+  {
+    "doc_id": "12_148-c88b5bcf",
+    "id": "12_148-ddb0c59a",
+    "title": "Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline",
+    "content": "# Background\n\n# Intervention\n\nSPC is the fourth step of therapy (Sanz, Herrera, et al., 2020). It is a complex intervention that elicits key questions relevant to both oral healthcare providers and patients and is crucial to the long-term stability of the periodontium. Important aspects of SPC are documented below:\n\n(a) Specific interventions to include in an SPC programme.\n\nIn designing an SPC programme, it is important to regularly consider a number of components which include:\n\n- Interview: elicit information on periodontal health symptoms, medical and social history, risk factors including tobacco use, stress, diabetes and reported plaque control regime, patient motivation towards continuous risk factor control and PMPR/subgingival instrumentation;  \n- Assessment: plaque and calculus deposits, periodontal health including inflammation, PPDs, and bleeding pockets;  \n- Evaluation: of intervention needs, including risk factor management, oral hygiene and re-treatment;  \n- Communicating: findings to patients to enhance their ownership of periodontal health and agreement on required interventions  \n- Practical Intervention: oral hygiene coaching, instrumentation of supra- and sub-gingival plaque and calculus, treatment of sites with recurrence or residual periodontitis.  \n- Planning: interval before next SPC visit.\n\n(b) The specific oral healthcare professional that undertakes/oversees the SPC programme.\n\nA variety of qualified and trained oral healthcare professionals can carry out the components of an SPC programme. Nine prospective cohort studies included in the systematic review (Leow et al., 2021) utilized undergraduate dental students, dental hygienists and periodontists.\n\nThe SPC programme should be overseen by a suitably qualified and trained general dentist or specialist. Effective\n\ncommunication is essential should the operator carrying out the components of the SPC programme differ from the person overseeing the SPC programme.\n\n(c) Key communication steps to undertake for long-term patient benefit?\n\n",
+    "language": "en",
+    "conversation": {
+      "question": "What SPC components ensure long-term periodontal stability?"
+    },
+    "sick": "periodontitis",
+    "criteria": [
+      {
+        "criteria_id": "E-17",
+        "criteria_name": "Oral Hygiene Instruction and Follow-up Management",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Includes oral hygiene coaching as a practical intervention component",
+            "score": 9
+          },
+          {
+            "rule_content": "Plans interval before next SPC visit for follow-up management",
+            "score": 8
+          },
+          {
+            "rule_content": "Assesses reported plaque control regime and patient motivation",
+            "score": 6
+          }
+        ],
+        "weight": "2"
+      },
+      {
+        "criteria_id": "E-18",
+        "criteria_name": "Effective Patient Communication and Informed Consent Essentials",
+        "scoring_type": "dynamic",
+        "rule_criteria_list": [
+          {
+            "rule_content": "Communicates findings to patients to enhance ownership and agreement on interventions",
+            "score": 10
+          },
+          {
+            "rule_content": "Requires effective communication if operator differs from overseer",
+            "score": 7
+          },
+          {
+            "rule_content": "Interview includes eliciting patient-reported information on health and behavior",
+            "score": 5
+          }
+        ],
+        "weight": "4"
+      }
+    ]
+  }
+]
